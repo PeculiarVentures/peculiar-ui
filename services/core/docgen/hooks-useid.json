@@ -1,0 +1,22 @@
+{
+  "components": {
+    "hooks-useid": {
+      "id": "hooks-useid",
+      "path": "./src/hooks/use_id.stories.tsx",
+      "name": "useId",
+      "description": "React hook for generate unique id.",
+      "jsDocTags": {
+        "param": [
+          "defaultValue The default id value."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "useId",
+        "exportName": "useId",
+        "filePath": "src/hooks/index.ts",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

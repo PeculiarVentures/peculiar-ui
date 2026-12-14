@@ -1,0 +1,156 @@
+{
+  "components": {
+    "components-menulist": {
+      "id": "components-menulist",
+      "path": "./src/MenuList/menu_list.stories.tsx",
+      "name": "MenuList",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MenuList",
+        "exportName": "MenuList",
+        "filePath": "src/MenuList/index.ts",
+        "props": {
+          "component": {
+            "name": "component",
+            "required": true,
+            "type": {
+              "name": "ElementType<any, keyof IntrinsicElements>"
+            },
+            "description": "The component used for the root node.\nEither a string to use a HTML element or a component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IOverridableComponent",
+              "fileName": "src/OverridableComponent.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/OverridableComponent.ts"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactElement<any, string | JSXElementConstructor<any>>[]",
+              "element": {
+                "name": "ReactElement<any, string | JSXElementConstructor<any>>"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IMenuListOwnProps",
+              "fileName": "src/MenuList/menu_list.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IMenuListOwnProps",
+                "fileName": "src/MenuList/menu_list.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The className of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICommonProps",
+              "fileName": "src/OverridableComponent.ts"
+            },
+            "declarations": [
+              {
+                "name": "ICommonProps",
+                "fileName": "src/OverridableComponent.ts"
+              }
+            ]
+          },
+          "data-testid": {
+            "name": "data-testid",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICommonProps",
+              "fileName": "src/OverridableComponent.ts"
+            },
+            "declarations": [
+              {
+                "name": "ICommonProps",
+                "fileName": "src/OverridableComponent.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "component": {
+          "name": "component",
+          "description": "The component used for the root node.\nEither a string to use a HTML element or a component.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ElementType<any, keyof IntrinsicElements>"
+          },
+          "table": {
+            "type": {
+              "summary": "ElementType<any, keyof IntrinsicElements>"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "ReactElement<any, string | JSXElementConstructor<any>>[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ReactElement<any, string | JSXElementConstructor<any>>"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<any, string | JSXElementConstructor<any>>[]"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The className of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

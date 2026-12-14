@@ -1,0 +1,38 @@
+{
+  "components": {
+    "components-chip": {
+      "id": "components-chip",
+      "name": "Chip",
+      "path": "./src/Chip/chip.stories.tsx",
+      "import": "import { Chip } from '@peculiar/react-components';",
+      "stories": {
+        "components-chip--playground": {
+          "id": "components-chip--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <Chip>John Doe</Chip>;",
+          "template": [
+            "const Playground = () => <Chip",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "John Doe"
+            },
+            "</Chip>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

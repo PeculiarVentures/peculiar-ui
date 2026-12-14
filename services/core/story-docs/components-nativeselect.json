@@ -1,0 +1,45 @@
+{
+  "components": {
+    "components-nativeselect": {
+      "id": "components-nativeselect",
+      "name": "NativeSelect",
+      "path": "./src/NativeSelect/native_select.stories.tsx",
+      "import": "import { NativeSelect } from '@peculiar/react-components';",
+      "stories": {
+        "components-nativeselect--playground": {
+          "id": "components-nativeselect--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <NativeSelect\n    options={[\n      {\n        value: '10',\n        label: 'Ten',\n      },\n      {\n        value: '20',\n        label: 'Twenty',\n      },\n      {\n        value: '30',\n        label: 'Thirty',\n      },\n    ]}\n    placeholder=\"Select a movie\"\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <NativeSelect",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      {\n        value: '10',\n        label: 'Ten',\n      },\n      {\n        value: '20',\n        label: 'Twenty',\n      },\n      {\n        value: '30',\n        label: 'Thirty',\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Select a movie\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

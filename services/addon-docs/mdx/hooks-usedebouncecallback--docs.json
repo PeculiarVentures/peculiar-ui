@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-usedebouncecallback--docs": {
+      "id": "hooks-usedebouncecallback--docs",
+      "name": "hooks-usedebouncecallback--docs",
+      "docs": {
+        "hooks-usedebouncecallback--docs": {
+          "id": "hooks-usedebouncecallback--docs",
+          "name": "Docs",
+          "path": "./src/hooks/use_debounce_callback.mdx",
+          "title": "Hooks/useDebounceCallback",
+          "content": "import { Meta, Canvas } from '@storybook/addon-docs/blocks';\nimport * as Stories from './use_debounce_callback.stories';\n\n<Meta title=\"Hooks/useDebounceCallback\" />\n\n## Overview\n\nReact hook that makes passed function debounced, otherwise acts like `useCallback`.\n\n## Usage\n\n```jsx\nimport { useDebounceCallback } from '@peculiar/react-components';\n\nexport const Demo = () => {\n  const [value, setValue] = React.useState('');\n  const setValueDebounced = useDebounceCallback(setValue, 300);\n\n  return (\n    <>\n      <p>Below state will update 300ms after last change.</p>\n      <p>The input&apos;s value is: {value}</p>\n      <input\n        type=\"text\"\n        onChange={(event) => {\n          setValueDebounced(event.target.value);\n        }}\n      />\n    </>\n  );\n};\n```\n\n## Demo\n\n<Canvas of={Stories.DemoExample} />\n",
+          "summary": "## Overview React hook that makes passed function debounced, otherwise acts like `useCallb..."
+        }
+      }
+    }
+  }
+}

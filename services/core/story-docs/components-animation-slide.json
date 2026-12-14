@@ -1,0 +1,39 @@
+{
+  "components": {
+    "components-animation-slide": {
+      "id": "components-animation-slide",
+      "name": "Slide",
+      "path": "./src/Slide/slide.stories.tsx",
+      "import": "import { Slide, Typography } from '@peculiar/react-components';",
+      "stories": {
+        "components-animation-slide--playground": {
+          "id": "components-animation-slide--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Slide>\n    <Typography variant=\"h1\">\n      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>\n  </Slide>\n);",
+          "template": [
+            "const Playground = () => (\n  <Slide",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Typography variant=\"h1\">\n      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>",
+              "space": "\n    "
+            },
+            "\n  </Slide>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

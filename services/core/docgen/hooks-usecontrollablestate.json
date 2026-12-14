@@ -1,0 +1,156 @@
+{
+  "components": {
+    "hooks-usecontrollablestate": {
+      "id": "hooks-usecontrollablestate",
+      "path": "./src/hooks/use_controllable.stories.tsx",
+      "name": "useControllableState",
+      "description": "React hook for using controlling component state.",
+      "jsDocTags": {
+        "param": [
+          "props"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "useControllableState",
+        "exportName": "useControllableState",
+        "filePath": "src/hooks/index.ts",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "T"
+            },
+            "description": "The value to used in controlled mode",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseControllableStateProps",
+              "fileName": "src/hooks/use_controllable.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseControllableStateProps",
+                "fileName": "src/hooks/use_controllable.ts"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "T | (() => T)"
+            },
+            "description": "The initial value to be used, in uncontrolled mode",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseControllableStateProps",
+              "fileName": "src/hooks/use_controllable.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseControllableStateProps",
+                "fileName": "src/hooks/use_controllable.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: T) => void"
+            },
+            "description": "The callback fired when the value changes",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseControllableStateProps",
+              "fileName": "src/hooks/use_controllable.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseControllableStateProps",
+                "fileName": "src/hooks/use_controllable.ts"
+              }
+            ]
+          },
+          "shouldUpdate": {
+            "name": "shouldUpdate",
+            "required": false,
+            "type": {
+              "name": "(prev: T, next: T) => boolean"
+            },
+            "description": "The function that determines if the state should be updated",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseControllableStateProps",
+              "fileName": "src/hooks/use_controllable.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseControllableStateProps",
+                "fileName": "src/hooks/use_controllable.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "The value to used in controlled mode",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "T"
+          },
+          "table": {
+            "type": {
+              "summary": "T"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "The initial value to be used, in uncontrolled mode",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "T | (() => T)"
+          },
+          "table": {
+            "type": {
+              "summary": "T | (() => T)"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "The callback fired when the value changes",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: T) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: T) => void"
+            }
+          }
+        },
+        "shouldUpdate": {
+          "name": "shouldUpdate",
+          "description": "The function that determines if the state should be updated",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(prev: T, next: T) => boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "(prev: T, next: T) => boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

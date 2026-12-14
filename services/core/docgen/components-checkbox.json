@@ -1,0 +1,452 @@
+{
+  "components": {
+    "components-checkbox": {
+      "id": "components-checkbox",
+      "path": "./src/Checkbox/checkbox.stories.tsx",
+      "name": "Checkbox",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Checkbox",
+        "exportName": "Checkbox",
+        "filePath": "src/Checkbox/index.ts",
+        "props": {
+          "checked": {
+            "name": "checked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is checked.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICheckboxOwnProps",
+              "fileName": "src/Checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ICheckboxOwnProps",
+                "fileName": "src/Checkbox/checkbox.tsx"
+              }
+            ]
+          },
+          "defaultChecked": {
+            "name": "defaultChecked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is checked by default.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICheckboxOwnProps",
+              "fileName": "src/Checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ICheckboxOwnProps",
+                "fileName": "src/Checkbox/checkbox.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                }
+              ]
+            },
+            "description": "The color of the component.",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "ICheckboxOwnProps",
+              "fileName": "src/Checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ICheckboxOwnProps",
+                "fileName": "src/Checkbox/checkbox.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "indeterminate": {
+            "name": "indeterminate",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component appears indeterminate. This does not set the native\ninput element to indeterminate due to inconsistent behavior across browsers.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ICheckboxOwnProps",
+              "fileName": "src/Checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ICheckboxOwnProps",
+                "fileName": "src/Checkbox/checkbox.tsx"
+              }
+            ]
+          },
+          "inputProps": {
+            "name": "inputProps",
+            "required": false,
+            "type": {
+              "name": "Omit<InputHTMLAttributes<HTMLInputElement>, \"className\" | \"type\">"
+            },
+            "description": "Attributes applied to the input element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICheckboxOwnProps",
+              "fileName": "src/Checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ICheckboxOwnProps",
+                "fileName": "src/Checkbox/checkbox.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The content of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICheckboxOwnProps",
+              "fileName": "src/Checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ICheckboxOwnProps",
+                "fileName": "src/Checkbox/checkbox.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the checkbox will be disabled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICheckboxOwnProps",
+              "fileName": "src/Checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ICheckboxOwnProps",
+                "fileName": "src/Checkbox/checkbox.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The `id` of the input element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICheckboxOwnProps",
+              "fileName": "src/Checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ICheckboxOwnProps",
+                "fileName": "src/Checkbox/checkbox.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the `input` element will be required.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICheckboxOwnProps",
+              "fileName": "src/Checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ICheckboxOwnProps",
+                "fileName": "src/Checkbox/checkbox.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Name attribute of the `input` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICheckboxOwnProps",
+              "fileName": "src/Checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ICheckboxOwnProps",
+                "fileName": "src/Checkbox/checkbox.tsx"
+              }
+            ]
+          },
+          "checkedIcon": {
+            "name": "checkedIcon",
+            "required": false,
+            "type": {
+              "name": "ElementType<any, keyof IntrinsicElements>"
+            },
+            "description": "The icon to display when the component is checked.",
+            "defaultValue": {
+              "value": "(props) => (\n  <svg\n    {...props}\n    xmlns=\"http://www.w3.org/2000/svg\"\n    fill=\"none\"\n    viewBox=\"0 0 20 20\"\n    width=\"20px\"\n    height=\"20px\"\n  >\n    <path\n      stroke=\"currentColor\"\n      strokeWidth=\"1.5\"\n      d=\"m5 11 3 3 8-8\"\n    />\n  </svg>\n)"
+            },
+            "parent": {
+              "name": "ICheckboxOwnProps",
+              "fileName": "src/Checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ICheckboxOwnProps",
+                "fileName": "src/Checkbox/checkbox.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(event: ChangeEvent<HTMLInputElement>) => void"
+            },
+            "description": "Callback fired when the state is changed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICheckboxOwnProps",
+              "fileName": "src/Checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ICheckboxOwnProps",
+                "fileName": "src/Checkbox/checkbox.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "checked": {
+          "name": "checked",
+          "description": "If `true`, the component is checked.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultChecked": {
+          "name": "defaultChecked",
+          "description": "If `true`, the component is checked by default.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "indeterminate": {
+          "name": "indeterminate",
+          "description": "If `true`, the component appears indeterminate. This does not set the native\ninput element to indeterminate due to inconsistent behavior across browsers.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "inputProps": {
+          "name": "inputProps",
+          "description": "Attributes applied to the input element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Omit<InputHTMLAttributes<HTMLInputElement>, \"className\" | \"type\">"
+          },
+          "table": {
+            "type": {
+              "summary": "Omit<InputHTMLAttributes<HTMLInputElement>, \"className\" | \"type\">"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The content of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "If `true`, the checkbox will be disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "The `id` of the input element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "If `true`, the `input` element will be required.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Name attribute of the `input` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "checkedIcon": {
+          "name": "checkedIcon",
+          "description": "The icon to display when the component is checked.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ElementType<any, keyof IntrinsicElements>"
+          },
+          "table": {
+            "type": {
+              "summary": "ElementType<any, keyof IntrinsicElements>"
+            },
+            "defaultValue": {
+              "summary": "element",
+              "detail": "(props) => (\n  <svg\n    {...props}\n    xmlns=\"http://www.w3.org/2000/svg\"\n    fill=\"none\"\n    viewBox=\"0 0 20 20\"\n    width=\"20px\"\n    height=\"20px\"\n  >\n    <path\n      stroke=\"currentColor\"\n      strokeWidth=\"1.5\"\n      d=\"m5 11 3 3 8-8\"\n    />\n  </svg>\n)"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Callback fired when the state is changed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: ChangeEvent<HTMLInputElement>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: ChangeEvent<HTMLInputElement>) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

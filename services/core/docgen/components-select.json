@@ -1,0 +1,1311 @@
+{
+  "components": {
+    "components-select": {
+      "id": "components-select",
+      "path": "./src/Select/select.stories.tsx",
+      "name": "Select",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Select",
+        "exportName": "Select",
+        "filePath": "src/Select/index.ts",
+        "props": {
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "This prop is used to help implement the accessibility logic.\nIf you don't provide an id it will fall back to a randomly generated one.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              }
+            ]
+          },
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "readonly T[]",
+              "element": {
+                "name": "T"
+              }
+            },
+            "description": "Array of options.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "TAutocompleteValue<T, Multiple>"
+            },
+            "description": "The default value. Use when the component is not controlled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "TAutocompleteValue<T, Multiple>"
+            },
+            "description": "The value of the select.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              }
+            ]
+          },
+          "disableCloseOnSelect": {
+            "name": "disableCloseOnSelect",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the popup won't close when a value is selected.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the autocomplete will be disabled.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "multiple": {
+            "name": "multiple",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, `value` must be an array and the menu will support multiple selections.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "It prevents the user from changing the value of\nthe field (not from interacting with the field).",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              }
+            ]
+          },
+          "popoverProps": {
+            "name": "popoverProps",
+            "required": false,
+            "type": {
+              "name": "Omit<HTMLAttributes<HTMLDivElement>, \"children\">"
+            },
+            "description": "Props applied to the `Popover` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              }
+            ]
+          },
+          "groupBy": {
+            "name": "groupBy",
+            "required": false,
+            "type": {
+              "name": "(option: T) => string"
+            },
+            "description": "If provided, the options will be grouped under the returned string.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              }
+            ]
+          },
+          "getOptionLabel": {
+            "name": "getOptionLabel",
+            "required": false,
+            "type": {
+              "name": "(option: T) => string"
+            },
+            "description": "Used to determine the string value for a given option. It's used to fill the input.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              }
+            ]
+          },
+          "getOptionKey": {
+            "name": "getOptionKey",
+            "required": false,
+            "type": {
+              "name": "(option: T) => string"
+            },
+            "description": "Used to determine the key value for a given option.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              }
+            ]
+          },
+          "filterOptions": {
+            "name": "filterOptions",
+            "required": false,
+            "type": {
+              "name": "TAutocompleteFilterOptionsType<T, Multiple>"
+            },
+            "description": "A filter function that determines the options that are eligible.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              }
+            ]
+          },
+          "isOptionEqualToValue": {
+            "name": "isOptionEqualToValue",
+            "required": false,
+            "type": {
+              "name": "(option: T, value: T) => boolean"
+            },
+            "description": "Used to determine if the option represents the given value. Uses strict equality by default.\n⚠️ Both arguments need to be handled, an option can only match with one value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "(event: SyntheticEvent<Element, Event>) => void"
+            },
+            "description": "Callback fired when the popup requests to be closed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              }
+            ]
+          },
+          "onOpen": {
+            "name": "onOpen",
+            "required": false,
+            "type": {
+              "name": "(event: SyntheticEvent<Element, Event>) => void"
+            },
+            "description": "Callback fired when the popup requests to be opened.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(event: SyntheticEvent<Element, Event>, value: TAutocompleteValue<T, Multiple>, details: IAutocompleteChangeDetails<T>, reason: TAutocompleteChangeReason) => void"
+            },
+            "description": "Callback fired when the value changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              }
+            ]
+          },
+          "onInputChange": {
+            "name": "onInputChange",
+            "required": false,
+            "type": {
+              "name": "(event: SyntheticEvent<Element, Event>, value: string) => void"
+            },
+            "description": "Callback fired when the input value changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IUseAutocompleteProps",
+              "fileName": "src/hooks/use_autocomplete.ts"
+            },
+            "declarations": [
+              {
+                "name": "IUseAutocompleteProps",
+                "fileName": "src/hooks/use_autocomplete.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The className of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"small\" | \"medium\" | \"large\"",
+              "value": [
+                {
+                  "value": "\"small\""
+                },
+                {
+                  "value": "\"medium\""
+                },
+                {
+                  "value": "\"large\""
+                }
+              ]
+            },
+            "description": "The size of the root component.",
+            "defaultValue": {
+              "value": "'medium'"
+            },
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The short hint displayed in the `input` before the user enters a value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The label content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "noOptionsText": {
+            "name": "noOptionsText",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Text to display when there are no options.",
+            "defaultValue": {
+              "value": "'No options'"
+            },
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is in a loading state.\nThis shows the `loadingText` in place of suggestions (only if there are no\nsuggestions to show, e.g. `options` are empty).",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "loadingText": {
+            "name": "loadingText",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Text to display when in a loading state.",
+            "defaultValue": {
+              "value": "'Loading...'"
+            },
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "limitTags": {
+            "name": "limitTags",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The maximum number of tags that will be visible when not focused.",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "disableSearch": {
+            "name": "disableSearch",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the popup search input will be hidden.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Name attribute of the `input` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the `input` element is required.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "createOptionText": {
+            "name": "createOptionText",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text to display when in the create button element.",
+            "defaultValue": {
+              "value": "'Create \"{{value}}\"'"
+            },
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "allowCreateOption": {
+            "name": "allowCreateOption",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the create button element will be shown.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the `input` will indicate an error.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "errorText": {
+            "name": "errorText",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The content of the error message.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "renderRoot": {
+            "name": "renderRoot",
+            "required": false,
+            "type": {
+              "name": "(props: object, value: TAutocompleteValue<T, Multiple>, getTagProps: (option: T, index: number) => { key: number; 'data-tag-index': number; tabIndex: -1; onDelete?: (event: SyntheticEvent<Element, Event>) => void; }) => ReactNode"
+            },
+            "description": "Render the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "renderOption": {
+            "name": "renderOption",
+            "required": false,
+            "type": {
+              "name": "(props: { key: string; tabIndex: number; role: string; id: string; 'data-option-index': number; 'aria-selected': boolean; onClick: (event: SyntheticEvent<Element, Event>) => void; }, option: T) => ReactNode"
+            },
+            "description": "Render the option, use `getOptionLabel` by default.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "getLimitTagsText": {
+            "name": "getLimitTagsText",
+            "required": false,
+            "type": {
+              "name": "(more: number) => string"
+            },
+            "description": "The label to display when the tags are truncated (`limitTags`).",
+            "defaultValue": {
+              "value": "(more) => `${more} more`"
+            },
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          },
+          "onCreate": {
+            "name": "onCreate",
+            "required": false,
+            "type": {
+              "name": "(event: SyntheticEvent<Element, Event>, value: string) => void"
+            },
+            "description": "Callback fired when the create button clicked.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TSelectOwnProps",
+              "fileName": "src/Select/select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/Select/select.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "id": {
+          "name": "id",
+          "description": "This prop is used to help implement the accessibility logic.\nIf you don't provide an id it will fall back to a randomly generated one.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "Array of options.",
+          "type": {
+            "required": true,
+            "raw": "readonly T[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "T"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "readonly T[]"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "The default value. Use when the component is not controlled.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TAutocompleteValue<T, Multiple>"
+          },
+          "table": {
+            "type": {
+              "summary": "TAutocompleteValue<T, Multiple>"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The value of the select.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TAutocompleteValue<T, Multiple>"
+          },
+          "table": {
+            "type": {
+              "summary": "TAutocompleteValue<T, Multiple>"
+            }
+          }
+        },
+        "disableCloseOnSelect": {
+          "name": "disableCloseOnSelect",
+          "description": "If `true`, the popup won't close when a value is selected.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "If `true`, the autocomplete will be disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "multiple": {
+          "name": "multiple",
+          "description": "If `true`, `value` must be an array and the menu will support multiple selections.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "It prevents the user from changing the value of\nthe field (not from interacting with the field).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "popoverProps": {
+          "name": "popoverProps",
+          "description": "Props applied to the `Popover` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Omit<HTMLAttributes<HTMLDivElement>, \"children\">"
+          },
+          "table": {
+            "type": {
+              "summary": "Omit<HTMLAttributes<HTMLDivElement>, \"children\">"
+            }
+          }
+        },
+        "groupBy": {
+          "name": "groupBy",
+          "description": "If provided, the options will be grouped under the returned string.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(option: T) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(option: T) => string"
+            }
+          }
+        },
+        "getOptionLabel": {
+          "name": "getOptionLabel",
+          "description": "Used to determine the string value for a given option. It's used to fill the input.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(option: T) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(option: T) => string"
+            }
+          }
+        },
+        "getOptionKey": {
+          "name": "getOptionKey",
+          "description": "Used to determine the key value for a given option.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(option: T) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(option: T) => string"
+            }
+          }
+        },
+        "filterOptions": {
+          "name": "filterOptions",
+          "description": "A filter function that determines the options that are eligible.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TAutocompleteFilterOptionsType<T, Multiple>"
+          },
+          "table": {
+            "type": {
+              "summary": "TAutocompleteFilterOptionsType<T, Multiple>"
+            }
+          }
+        },
+        "isOptionEqualToValue": {
+          "name": "isOptionEqualToValue",
+          "description": "Used to determine if the option represents the given value. Uses strict equality by default.\n⚠️ Both arguments need to be handled, an option can only match with one value.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(option: T, value: T) => boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "(option: T, value: T) => boolean"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "Callback fired when the popup requests to be closed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: SyntheticEvent<Element, Event>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: SyntheticEvent<Element, Event>) => void"
+            }
+          }
+        },
+        "onOpen": {
+          "name": "onOpen",
+          "description": "Callback fired when the popup requests to be opened.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: SyntheticEvent<Element, Event>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: SyntheticEvent<Element, Event>) => void"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Callback fired when the value changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: SyntheticEvent<Element, Event>, value: TAutocompleteValue<T, Multiple>, details: IAutocompleteChangeDetails<T>, reason: TAutocompleteChangeReason) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: SyntheticEvent<Element, Event>, value: TAutocompleteValue<T, Multiple>, details: IAutocompleteChangeDetails<T>, reason: TAutocompleteChangeReason) => void"
+            }
+          }
+        },
+        "onInputChange": {
+          "name": "onInputChange",
+          "description": "Callback fired when the input value changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: SyntheticEvent<Element, Event>, value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: SyntheticEvent<Element, Event>, value: string) => void"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The className of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "The size of the root component.",
+          "type": {
+            "required": false,
+            "raw": "\"small\" | \"medium\" | \"large\"",
+            "name": "enum",
+            "value": [
+              "small",
+              "medium",
+              "large"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"small\" | \"medium\" | \"large\""
+            },
+            "defaultValue": {
+              "summary": "'medium'"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "The short hint displayed in the `input` before the user enters a value.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The label content.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "noOptionsText": {
+          "name": "noOptionsText",
+          "description": "Text to display when there are no options.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            },
+            "defaultValue": {
+              "summary": "'No options'"
+            }
+          }
+        },
+        "loading": {
+          "name": "loading",
+          "description": "If `true`, the component is in a loading state.\nThis shows the `loadingText` in place of suggestions (only if there are no\nsuggestions to show, e.g. `options` are empty).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "loadingText": {
+          "name": "loadingText",
+          "description": "Text to display when in a loading state.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            },
+            "defaultValue": {
+              "summary": "'Loading...'"
+            }
+          }
+        },
+        "limitTags": {
+          "name": "limitTags",
+          "description": "The maximum number of tags that will be visible when not focused.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        },
+        "disableSearch": {
+          "name": "disableSearch",
+          "description": "If `true`, the popup search input will be hidden.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Name attribute of the `input` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "If `true`, the `input` element is required.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "createOptionText": {
+          "name": "createOptionText",
+          "description": "Text to display when in the create button element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'Create \"{{value}}\"'"
+            }
+          }
+        },
+        "allowCreateOption": {
+          "name": "allowCreateOption",
+          "description": "If `true`, the create button element will be shown.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "If `true`, the `input` will indicate an error.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "errorText": {
+          "name": "errorText",
+          "description": "The content of the error message.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "renderRoot": {
+          "name": "renderRoot",
+          "description": "Render the root element.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(props: object, value: TAutocompleteValue<T, Multiple>, getTagProps: (option: T, index: number) => { key: number; 'data-tag-index': number; tabIndex: -1; onDelete?: (event: SyntheticEvent<Element, Event>) => void; }) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(props: object, value: TAutocompleteValue<T, Multiple>, getTagProps: (option: T, index: number) => { key: number; 'data-tag-index': number; tabIndex: -1; onDelete?: (event: SyntheticEvent<Element, Event>) => void; }) => ReactNode"
+            }
+          }
+        },
+        "renderOption": {
+          "name": "renderOption",
+          "description": "Render the option, use `getOptionLabel` by default.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(props: { key: string; tabIndex: number; role: string; id: string; 'data-option-index': number; 'aria-selected': boolean; onClick: (event: SyntheticEvent<Element, Event>) => void; }, option: T) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(props: { key: string; tabIndex: number; role: string; id: string; 'data-option-index': number; 'aria-selected': boolean; onClick: (event: SyntheticEvent<Element, Event>) => void; }, option: T) => ReactNode"
+            }
+          }
+        },
+        "getLimitTagsText": {
+          "name": "getLimitTagsText",
+          "description": "The label to display when the tags are truncated (`limitTags`).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(more: number) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(more: number) => string"
+            },
+            "defaultValue": {
+              "summary": "more => `${ more } more`"
+            }
+          }
+        },
+        "onCreate": {
+          "name": "onCreate",
+          "description": "Callback fired when the create button clicked.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: SyntheticEvent<Element, Event>, value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: SyntheticEvent<Element, Event>, value: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

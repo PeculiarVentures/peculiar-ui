@@ -1,0 +1,17 @@
+{
+  "components": {
+    "hooks-usewindoweventlistener": {
+      "id": "hooks-usewindoweventlistener",
+      "path": "./src/hooks/use_window_event_listener.stories.tsx",
+      "name": "useWindowEventListener",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "useWindowEventListener",
+        "exportName": "useWindowEventListener",
+        "filePath": "src/hooks/index.ts",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

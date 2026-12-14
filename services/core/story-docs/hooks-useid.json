@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-useid": {
+      "id": "hooks-useid",
+      "name": "useId",
+      "path": "./src/hooks/use_id.stories.tsx",
+      "import": "import { useId } from '@peculiar/react-components';",
+      "stories": {
+        "hooks-useid--demo-example": {
+          "id": "hooks-useid--demo-example",
+          "name": "Demo Example",
+          "snippet": "const DemoExample = () => {\n  const id = useId();\n\n  return <div>ID is: {id}</div>;\n};",
+          "template": [
+            "const DemoExample = () => {\n  const id = useId();\n\n  return <div>ID is: {id}</div>;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

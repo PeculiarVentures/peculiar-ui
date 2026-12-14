@@ -1,0 +1,944 @@
+{
+  "components": {
+    "components-avatar": {
+      "id": "components-avatar",
+      "path": "./src/Avatar/avatar.stories.tsx",
+      "name": "Avatar",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Avatar",
+        "exportName": "Avatar",
+        "filePath": "src/Avatar/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Used to render badge inside the avatar.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IAvatarOwnProps",
+              "fileName": "src/Avatar/avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IAvatarOwnProps",
+                "fileName": "src/Avatar/avatar.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The name of the person in the avatar.\n\n- If `src` has loaded, the name will be used as the `alt` attribute of the `img`.\n- If `src` is not loaded, the name will be used to create the initials.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IAvatarOwnProps",
+              "fileName": "src/Avatar/avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IAvatarOwnProps",
+                "fileName": "src/Avatar/avatar.tsx"
+              }
+            ]
+          },
+          "src": {
+            "name": "src",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The `src` attribute for the `img` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IAvatarOwnProps",
+              "fileName": "src/Avatar/avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IAvatarOwnProps",
+                "fileName": "src/Avatar/avatar.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The className of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IAvatarOwnProps",
+              "fileName": "src/Avatar/avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IAvatarOwnProps",
+                "fileName": "src/Avatar/avatar.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"small\" | \"medium\" | \"large\"",
+              "value": [
+                {
+                  "value": "\"small\""
+                },
+                {
+                  "value": "\"medium\""
+                },
+                {
+                  "value": "\"large\""
+                }
+              ]
+            },
+            "description": "The size of the avatar.",
+            "defaultValue": {
+              "value": "'medium'"
+            },
+            "parent": {
+              "name": "IAvatarOwnProps",
+              "fileName": "src/Avatar/avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IAvatarOwnProps",
+                "fileName": "src/Avatar/avatar.tsx"
+              }
+            ]
+          },
+          "background": {
+            "name": "background",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary-tint-5\" | \"primary-tint-4\" | \"primary-tint-3\" | \"primary-tint-2\" | \"primary-tint-1\" | \"primary\" | \"primary-shade-1\" | \"primary-shade-2\" | \"primary-shade-3\" | \"primary-shade-4\" | \"primary-shade-5\" | \"primary-contrast\" | \"secondary-tint-5\" | \"secondary-tint-4\" | \"secondary-tint-3\" | \"secondary-tint-2\" | \"secondary-tint-1\" | \"secondary\" | \"secondary-shade-1\" | \"secondary-shade-2\" | \"secondary-shade-3\" | \"secondary-shade-4\" | \"secondary-shade-5\" | \"secondary-contrast\" | \"wrong-tint-5\" | \"wrong-tint-4\" | \"wrong-tint-3\" | \"wrong-tint-2\" | \"wrong-tint-1\" | \"wrong\" | \"wrong-shade-1\" | \"wrong-shade-2\" | \"wrong-shade-3\" | \"wrong-shade-4\" | \"wrong-shade-5\" | \"wrong-contrast\" | \"attention-tint-5\" | \"attention-tint-4\" | \"attention-tint-3\" | \"attention-tint-2\" | \"attention-tint-1\" | \"attention\" | \"attention-shade-1\" | \"attention-shade-2\" | \"attention-shade-3\" | \"attention-shade-4\" | \"attention-shade-5\" | \"success-tint-5\" | \"success-tint-4\" | \"success-tint-3\" | \"success-tint-2\" | \"success-tint-1\" | \"success\" | \"success-shade-1\" | \"success-shade-2\" | \"success-shade-3\" | \"success-shade-4\" | \"success-shade-5\" | \"black\" | \"gray-10\" | \"gray-9\" | \"gray-8\" | \"gray-7\" | \"gray-6\" | \"gray-5\" | \"gray-4\" | \"gray-3\" | \"gray-2\" | \"gray-1\" | \"white\" | \"extra-1\" | \"extra-2\"",
+              "value": [
+                {
+                  "value": "\"primary-tint-5\""
+                },
+                {
+                  "value": "\"primary-tint-4\""
+                },
+                {
+                  "value": "\"primary-tint-3\""
+                },
+                {
+                  "value": "\"primary-tint-2\""
+                },
+                {
+                  "value": "\"primary-tint-1\""
+                },
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"primary-shade-1\""
+                },
+                {
+                  "value": "\"primary-shade-2\""
+                },
+                {
+                  "value": "\"primary-shade-3\""
+                },
+                {
+                  "value": "\"primary-shade-4\""
+                },
+                {
+                  "value": "\"primary-shade-5\""
+                },
+                {
+                  "value": "\"primary-contrast\""
+                },
+                {
+                  "value": "\"secondary-tint-5\""
+                },
+                {
+                  "value": "\"secondary-tint-4\""
+                },
+                {
+                  "value": "\"secondary-tint-3\""
+                },
+                {
+                  "value": "\"secondary-tint-2\""
+                },
+                {
+                  "value": "\"secondary-tint-1\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"secondary-shade-1\""
+                },
+                {
+                  "value": "\"secondary-shade-2\""
+                },
+                {
+                  "value": "\"secondary-shade-3\""
+                },
+                {
+                  "value": "\"secondary-shade-4\""
+                },
+                {
+                  "value": "\"secondary-shade-5\""
+                },
+                {
+                  "value": "\"secondary-contrast\""
+                },
+                {
+                  "value": "\"wrong-tint-5\""
+                },
+                {
+                  "value": "\"wrong-tint-4\""
+                },
+                {
+                  "value": "\"wrong-tint-3\""
+                },
+                {
+                  "value": "\"wrong-tint-2\""
+                },
+                {
+                  "value": "\"wrong-tint-1\""
+                },
+                {
+                  "value": "\"wrong\""
+                },
+                {
+                  "value": "\"wrong-shade-1\""
+                },
+                {
+                  "value": "\"wrong-shade-2\""
+                },
+                {
+                  "value": "\"wrong-shade-3\""
+                },
+                {
+                  "value": "\"wrong-shade-4\""
+                },
+                {
+                  "value": "\"wrong-shade-5\""
+                },
+                {
+                  "value": "\"wrong-contrast\""
+                },
+                {
+                  "value": "\"attention-tint-5\""
+                },
+                {
+                  "value": "\"attention-tint-4\""
+                },
+                {
+                  "value": "\"attention-tint-3\""
+                },
+                {
+                  "value": "\"attention-tint-2\""
+                },
+                {
+                  "value": "\"attention-tint-1\""
+                },
+                {
+                  "value": "\"attention\""
+                },
+                {
+                  "value": "\"attention-shade-1\""
+                },
+                {
+                  "value": "\"attention-shade-2\""
+                },
+                {
+                  "value": "\"attention-shade-3\""
+                },
+                {
+                  "value": "\"attention-shade-4\""
+                },
+                {
+                  "value": "\"attention-shade-5\""
+                },
+                {
+                  "value": "\"success-tint-5\""
+                },
+                {
+                  "value": "\"success-tint-4\""
+                },
+                {
+                  "value": "\"success-tint-3\""
+                },
+                {
+                  "value": "\"success-tint-2\""
+                },
+                {
+                  "value": "\"success-tint-1\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"success-shade-1\""
+                },
+                {
+                  "value": "\"success-shade-2\""
+                },
+                {
+                  "value": "\"success-shade-3\""
+                },
+                {
+                  "value": "\"success-shade-4\""
+                },
+                {
+                  "value": "\"success-shade-5\""
+                },
+                {
+                  "value": "\"black\""
+                },
+                {
+                  "value": "\"gray-10\""
+                },
+                {
+                  "value": "\"gray-9\""
+                },
+                {
+                  "value": "\"gray-8\""
+                },
+                {
+                  "value": "\"gray-7\""
+                },
+                {
+                  "value": "\"gray-6\""
+                },
+                {
+                  "value": "\"gray-5\""
+                },
+                {
+                  "value": "\"gray-4\""
+                },
+                {
+                  "value": "\"gray-3\""
+                },
+                {
+                  "value": "\"gray-2\""
+                },
+                {
+                  "value": "\"gray-1\""
+                },
+                {
+                  "value": "\"white\""
+                },
+                {
+                  "value": "\"extra-1\""
+                },
+                {
+                  "value": "\"extra-2\""
+                }
+              ]
+            },
+            "description": "The color of component background.",
+            "defaultValue": {
+              "value": "'gray-7'"
+            },
+            "parent": {
+              "name": "IAvatarOwnProps",
+              "fileName": "src/Avatar/avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IAvatarOwnProps",
+                "fileName": "src/Avatar/avatar.tsx"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary-tint-5\" | \"primary-tint-4\" | \"primary-tint-3\" | \"primary-tint-2\" | \"primary-tint-1\" | \"primary\" | \"primary-shade-1\" | \"primary-shade-2\" | \"primary-shade-3\" | \"primary-shade-4\" | \"primary-shade-5\" | \"primary-contrast\" | \"secondary-tint-5\" | \"secondary-tint-4\" | \"secondary-tint-3\" | \"secondary-tint-2\" | \"secondary-tint-1\" | \"secondary\" | \"secondary-shade-1\" | \"secondary-shade-2\" | \"secondary-shade-3\" | \"secondary-shade-4\" | \"secondary-shade-5\" | \"secondary-contrast\" | \"wrong-tint-5\" | \"wrong-tint-4\" | \"wrong-tint-3\" | \"wrong-tint-2\" | \"wrong-tint-1\" | \"wrong\" | \"wrong-shade-1\" | \"wrong-shade-2\" | \"wrong-shade-3\" | \"wrong-shade-4\" | \"wrong-shade-5\" | \"wrong-contrast\" | \"attention-tint-5\" | \"attention-tint-4\" | \"attention-tint-3\" | \"attention-tint-2\" | \"attention-tint-1\" | \"attention\" | \"attention-shade-1\" | \"attention-shade-2\" | \"attention-shade-3\" | \"attention-shade-4\" | \"attention-shade-5\" | \"success-tint-5\" | \"success-tint-4\" | \"success-tint-3\" | \"success-tint-2\" | \"success-tint-1\" | \"success\" | \"success-shade-1\" | \"success-shade-2\" | \"success-shade-3\" | \"success-shade-4\" | \"success-shade-5\" | \"black\" | \"gray-10\" | \"gray-9\" | \"gray-8\" | \"gray-7\" | \"gray-6\" | \"gray-5\" | \"gray-4\" | \"gray-3\" | \"gray-2\" | \"gray-1\" | \"white\" | \"extra-1\" | \"extra-2\"",
+              "value": [
+                {
+                  "value": "\"primary-tint-5\""
+                },
+                {
+                  "value": "\"primary-tint-4\""
+                },
+                {
+                  "value": "\"primary-tint-3\""
+                },
+                {
+                  "value": "\"primary-tint-2\""
+                },
+                {
+                  "value": "\"primary-tint-1\""
+                },
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"primary-shade-1\""
+                },
+                {
+                  "value": "\"primary-shade-2\""
+                },
+                {
+                  "value": "\"primary-shade-3\""
+                },
+                {
+                  "value": "\"primary-shade-4\""
+                },
+                {
+                  "value": "\"primary-shade-5\""
+                },
+                {
+                  "value": "\"primary-contrast\""
+                },
+                {
+                  "value": "\"secondary-tint-5\""
+                },
+                {
+                  "value": "\"secondary-tint-4\""
+                },
+                {
+                  "value": "\"secondary-tint-3\""
+                },
+                {
+                  "value": "\"secondary-tint-2\""
+                },
+                {
+                  "value": "\"secondary-tint-1\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"secondary-shade-1\""
+                },
+                {
+                  "value": "\"secondary-shade-2\""
+                },
+                {
+                  "value": "\"secondary-shade-3\""
+                },
+                {
+                  "value": "\"secondary-shade-4\""
+                },
+                {
+                  "value": "\"secondary-shade-5\""
+                },
+                {
+                  "value": "\"secondary-contrast\""
+                },
+                {
+                  "value": "\"wrong-tint-5\""
+                },
+                {
+                  "value": "\"wrong-tint-4\""
+                },
+                {
+                  "value": "\"wrong-tint-3\""
+                },
+                {
+                  "value": "\"wrong-tint-2\""
+                },
+                {
+                  "value": "\"wrong-tint-1\""
+                },
+                {
+                  "value": "\"wrong\""
+                },
+                {
+                  "value": "\"wrong-shade-1\""
+                },
+                {
+                  "value": "\"wrong-shade-2\""
+                },
+                {
+                  "value": "\"wrong-shade-3\""
+                },
+                {
+                  "value": "\"wrong-shade-4\""
+                },
+                {
+                  "value": "\"wrong-shade-5\""
+                },
+                {
+                  "value": "\"wrong-contrast\""
+                },
+                {
+                  "value": "\"attention-tint-5\""
+                },
+                {
+                  "value": "\"attention-tint-4\""
+                },
+                {
+                  "value": "\"attention-tint-3\""
+                },
+                {
+                  "value": "\"attention-tint-2\""
+                },
+                {
+                  "value": "\"attention-tint-1\""
+                },
+                {
+                  "value": "\"attention\""
+                },
+                {
+                  "value": "\"attention-shade-1\""
+                },
+                {
+                  "value": "\"attention-shade-2\""
+                },
+                {
+                  "value": "\"attention-shade-3\""
+                },
+                {
+                  "value": "\"attention-shade-4\""
+                },
+                {
+                  "value": "\"attention-shade-5\""
+                },
+                {
+                  "value": "\"success-tint-5\""
+                },
+                {
+                  "value": "\"success-tint-4\""
+                },
+                {
+                  "value": "\"success-tint-3\""
+                },
+                {
+                  "value": "\"success-tint-2\""
+                },
+                {
+                  "value": "\"success-tint-1\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"success-shade-1\""
+                },
+                {
+                  "value": "\"success-shade-2\""
+                },
+                {
+                  "value": "\"success-shade-3\""
+                },
+                {
+                  "value": "\"success-shade-4\""
+                },
+                {
+                  "value": "\"success-shade-5\""
+                },
+                {
+                  "value": "\"black\""
+                },
+                {
+                  "value": "\"gray-10\""
+                },
+                {
+                  "value": "\"gray-9\""
+                },
+                {
+                  "value": "\"gray-8\""
+                },
+                {
+                  "value": "\"gray-7\""
+                },
+                {
+                  "value": "\"gray-6\""
+                },
+                {
+                  "value": "\"gray-5\""
+                },
+                {
+                  "value": "\"gray-4\""
+                },
+                {
+                  "value": "\"gray-3\""
+                },
+                {
+                  "value": "\"gray-2\""
+                },
+                {
+                  "value": "\"gray-1\""
+                },
+                {
+                  "value": "\"white\""
+                },
+                {
+                  "value": "\"extra-1\""
+                },
+                {
+                  "value": "\"extra-2\""
+                }
+              ]
+            },
+            "description": "The color of initials text.",
+            "defaultValue": {
+              "value": "'white'"
+            },
+            "parent": {
+              "name": "IAvatarOwnProps",
+              "fileName": "src/Avatar/avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IAvatarOwnProps",
+                "fileName": "src/Avatar/avatar.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "renderInitials": {
+            "name": "renderInitials",
+            "required": false,
+            "type": {
+              "name": "(props: TAvatarInitialsProps) => ReactNode"
+            },
+            "description": "Render the initials element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IAvatarOwnProps",
+              "fileName": "src/Avatar/avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IAvatarOwnProps",
+                "fileName": "src/Avatar/avatar.tsx"
+              }
+            ]
+          },
+          "getInitials": {
+            "name": "getInitials",
+            "required": false,
+            "type": {
+              "name": "(name: string) => string"
+            },
+            "description": "Function to get the initials to display.",
+            "defaultValue": {
+              "value": "initials"
+            },
+            "parent": {
+              "name": "IAvatarOwnProps",
+              "fileName": "src/Avatar/avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IAvatarOwnProps",
+                "fileName": "src/Avatar/avatar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Used to render badge inside the avatar.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "The name of the person in the avatar.\n\n- If `src` has loaded, the name will be used as the `alt` attribute of the `img`.\n- If `src` is not loaded, the name will be used to create the initials.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "src": {
+          "name": "src",
+          "description": "The `src` attribute for the `img` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The className of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "The size of the avatar.",
+          "type": {
+            "required": false,
+            "raw": "\"small\" | \"medium\" | \"large\"",
+            "name": "enum",
+            "value": [
+              "small",
+              "medium",
+              "large"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"small\" | \"medium\" | \"large\""
+            },
+            "defaultValue": {
+              "summary": "'medium'"
+            }
+          }
+        },
+        "background": {
+          "name": "background",
+          "description": "The color of component background.",
+          "type": {
+            "required": false,
+            "raw": "\"primary-tint-5\" | \"primary-tint-4\" | \"primary-tint-3\" | \"primary-tint-2\" | \"primary-tint-1\" | \"primary\" | \"primary-shade-1\" | \"primary-shade-2\" | \"primary-shade-3\" | \"primary-shade-4\" | \"primary-shade-5\" | \"primary-contrast\" | \"secondary-tint-5\" | \"secondary-tint-4\" | \"secondary-tint-3\" | \"secondary-tint-2\" | \"secondary-tint-1\" | \"secondary\" | \"secondary-shade-1\" | \"secondary-shade-2\" | \"secondary-shade-3\" | \"secondary-shade-4\" | \"secondary-shade-5\" | \"secondary-contrast\" | \"wrong-tint-5\" | \"wrong-tint-4\" | \"wrong-tint-3\" | \"wrong-tint-2\" | \"wrong-tint-1\" | \"wrong\" | \"wrong-shade-1\" | \"wrong-shade-2\" | \"wrong-shade-3\" | \"wrong-shade-4\" | \"wrong-shade-5\" | \"wrong-contrast\" | \"attention-tint-5\" | \"attention-tint-4\" | \"attention-tint-3\" | \"attention-tint-2\" | \"attention-tint-1\" | \"attention\" | \"attention-shade-1\" | \"attention-shade-2\" | \"attention-shade-3\" | \"attention-shade-4\" | \"attention-shade-5\" | \"success-tint-5\" | \"success-tint-4\" | \"success-tint-3\" | \"success-tint-2\" | \"success-tint-1\" | \"success\" | \"success-shade-1\" | \"success-shade-2\" | \"success-shade-3\" | \"success-shade-4\" | \"success-shade-5\" | \"black\" | \"gray-10\" | \"gray-9\" | \"gray-8\" | \"gray-7\" | \"gray-6\" | \"gray-5\" | \"gray-4\" | \"gray-3\" | \"gray-2\" | \"gray-1\" | \"white\" | \"extra-1\" | \"extra-2\"",
+            "name": "enum",
+            "value": [
+              "primary-tint-5",
+              "primary-tint-4",
+              "primary-tint-3",
+              "primary-tint-2",
+              "primary-tint-1",
+              "primary",
+              "primary-shade-1",
+              "primary-shade-2",
+              "primary-shade-3",
+              "primary-shade-4",
+              "primary-shade-5",
+              "primary-contrast",
+              "secondary-tint-5",
+              "secondary-tint-4",
+              "secondary-tint-3",
+              "secondary-tint-2",
+              "secondary-tint-1",
+              "secondary",
+              "secondary-shade-1",
+              "secondary-shade-2",
+              "secondary-shade-3",
+              "secondary-shade-4",
+              "secondary-shade-5",
+              "secondary-contrast",
+              "wrong-tint-5",
+              "wrong-tint-4",
+              "wrong-tint-3",
+              "wrong-tint-2",
+              "wrong-tint-1",
+              "wrong",
+              "wrong-shade-1",
+              "wrong-shade-2",
+              "wrong-shade-3",
+              "wrong-shade-4",
+              "wrong-shade-5",
+              "wrong-contrast",
+              "attention-tint-5",
+              "attention-tint-4",
+              "attention-tint-3",
+              "attention-tint-2",
+              "attention-tint-1",
+              "attention",
+              "attention-shade-1",
+              "attention-shade-2",
+              "attention-shade-3",
+              "attention-shade-4",
+              "attention-shade-5",
+              "success-tint-5",
+              "success-tint-4",
+              "success-tint-3",
+              "success-tint-2",
+              "success-tint-1",
+              "success",
+              "success-shade-1",
+              "success-shade-2",
+              "success-shade-3",
+              "success-shade-4",
+              "success-shade-5",
+              "black",
+              "gray-10",
+              "gray-9",
+              "gray-8",
+              "gray-7",
+              "gray-6",
+              "gray-5",
+              "gray-4",
+              "gray-3",
+              "gray-2",
+              "gray-1",
+              "white",
+              "extra-1",
+              "extra-2"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary-tint-5\" | \"primary-tint-4\" | \"primary-tint-3\" | \"primary-tint-2\" | \"primary-tint-1\" | \"primary\" | \"primary-shade-1\" | \"primary-shade-2\" | \"primary-shade-3\" | \"primary-shade-4\" | \"primary-shade-5\" | \"primary-contrast\" | \"secondary-tint-5\" | \"secondary-tint-4\" | \"secondary-tint-3\" | \"secondary-tint-2\" | \"secondary-tint-1\" | \"secondary\" | \"secondary-shade-1\" | \"secondary-shade-2\" | \"secondary-shade-3\" | \"secondary-shade-4\" | \"secondary-shade-5\" | \"secondary-contrast\" | \"wrong-tint-5\" | \"wrong-tint-4\" | \"wrong-tint-3\" | \"wrong-tint-2\" | \"wrong-tint-1\" | \"wrong\" | \"wrong-shade-1\" | \"wrong-shade-2\" | \"wrong-shade-3\" | \"wrong-shade-4\" | \"wrong-shade-5\" | \"wrong-contrast\" | \"attention-tint-5\" | \"attention-tint-4\" | \"attention-tint-3\" | \"attention-tint-2\" | \"attention-tint-1\" | \"attention\" | \"attention-shade-1\" | \"attention-shade-2\" | \"attention-shade-3\" | \"attention-shade-4\" | \"attention-shade-5\" | \"success-tint-5\" | \"success-tint-4\" | \"success-tint-3\" | \"success-tint-2\" | \"success-tint-1\" | \"success\" | \"success-shade-1\" | \"success-shade-2\" | \"success-shade-3\" | \"success-shade-4\" | \"success-shade-5\" | \"black\" | \"gray-10\" | \"gray-9\" | \"gray-8\" | \"gray-7\" | \"gray-6\" | \"gray-5\" | \"gray-4\" | \"gray-3\" | \"gray-2\" | \"gray-1\" | \"white\" | \"extra-1\" | \"extra-2\""
+            },
+            "defaultValue": {
+              "summary": "'gray-7'"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of initials text.",
+          "type": {
+            "required": false,
+            "raw": "\"primary-tint-5\" | \"primary-tint-4\" | \"primary-tint-3\" | \"primary-tint-2\" | \"primary-tint-1\" | \"primary\" | \"primary-shade-1\" | \"primary-shade-2\" | \"primary-shade-3\" | \"primary-shade-4\" | \"primary-shade-5\" | \"primary-contrast\" | \"secondary-tint-5\" | \"secondary-tint-4\" | \"secondary-tint-3\" | \"secondary-tint-2\" | \"secondary-tint-1\" | \"secondary\" | \"secondary-shade-1\" | \"secondary-shade-2\" | \"secondary-shade-3\" | \"secondary-shade-4\" | \"secondary-shade-5\" | \"secondary-contrast\" | \"wrong-tint-5\" | \"wrong-tint-4\" | \"wrong-tint-3\" | \"wrong-tint-2\" | \"wrong-tint-1\" | \"wrong\" | \"wrong-shade-1\" | \"wrong-shade-2\" | \"wrong-shade-3\" | \"wrong-shade-4\" | \"wrong-shade-5\" | \"wrong-contrast\" | \"attention-tint-5\" | \"attention-tint-4\" | \"attention-tint-3\" | \"attention-tint-2\" | \"attention-tint-1\" | \"attention\" | \"attention-shade-1\" | \"attention-shade-2\" | \"attention-shade-3\" | \"attention-shade-4\" | \"attention-shade-5\" | \"success-tint-5\" | \"success-tint-4\" | \"success-tint-3\" | \"success-tint-2\" | \"success-tint-1\" | \"success\" | \"success-shade-1\" | \"success-shade-2\" | \"success-shade-3\" | \"success-shade-4\" | \"success-shade-5\" | \"black\" | \"gray-10\" | \"gray-9\" | \"gray-8\" | \"gray-7\" | \"gray-6\" | \"gray-5\" | \"gray-4\" | \"gray-3\" | \"gray-2\" | \"gray-1\" | \"white\" | \"extra-1\" | \"extra-2\"",
+            "name": "enum",
+            "value": [
+              "primary-tint-5",
+              "primary-tint-4",
+              "primary-tint-3",
+              "primary-tint-2",
+              "primary-tint-1",
+              "primary",
+              "primary-shade-1",
+              "primary-shade-2",
+              "primary-shade-3",
+              "primary-shade-4",
+              "primary-shade-5",
+              "primary-contrast",
+              "secondary-tint-5",
+              "secondary-tint-4",
+              "secondary-tint-3",
+              "secondary-tint-2",
+              "secondary-tint-1",
+              "secondary",
+              "secondary-shade-1",
+              "secondary-shade-2",
+              "secondary-shade-3",
+              "secondary-shade-4",
+              "secondary-shade-5",
+              "secondary-contrast",
+              "wrong-tint-5",
+              "wrong-tint-4",
+              "wrong-tint-3",
+              "wrong-tint-2",
+              "wrong-tint-1",
+              "wrong",
+              "wrong-shade-1",
+              "wrong-shade-2",
+              "wrong-shade-3",
+              "wrong-shade-4",
+              "wrong-shade-5",
+              "wrong-contrast",
+              "attention-tint-5",
+              "attention-tint-4",
+              "attention-tint-3",
+              "attention-tint-2",
+              "attention-tint-1",
+              "attention",
+              "attention-shade-1",
+              "attention-shade-2",
+              "attention-shade-3",
+              "attention-shade-4",
+              "attention-shade-5",
+              "success-tint-5",
+              "success-tint-4",
+              "success-tint-3",
+              "success-tint-2",
+              "success-tint-1",
+              "success",
+              "success-shade-1",
+              "success-shade-2",
+              "success-shade-3",
+              "success-shade-4",
+              "success-shade-5",
+              "black",
+              "gray-10",
+              "gray-9",
+              "gray-8",
+              "gray-7",
+              "gray-6",
+              "gray-5",
+              "gray-4",
+              "gray-3",
+              "gray-2",
+              "gray-1",
+              "white",
+              "extra-1",
+              "extra-2"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary-tint-5\" | \"primary-tint-4\" | \"primary-tint-3\" | \"primary-tint-2\" | \"primary-tint-1\" | \"primary\" | \"primary-shade-1\" | \"primary-shade-2\" | \"primary-shade-3\" | \"primary-shade-4\" | \"primary-shade-5\" | \"primary-contrast\" | \"secondary-tint-5\" | \"secondary-tint-4\" | \"secondary-tint-3\" | \"secondary-tint-2\" | \"secondary-tint-1\" | \"secondary\" | \"secondary-shade-1\" | \"secondary-shade-2\" | \"secondary-shade-3\" | \"secondary-shade-4\" | \"secondary-shade-5\" | \"secondary-contrast\" | \"wrong-tint-5\" | \"wrong-tint-4\" | \"wrong-tint-3\" | \"wrong-tint-2\" | \"wrong-tint-1\" | \"wrong\" | \"wrong-shade-1\" | \"wrong-shade-2\" | \"wrong-shade-3\" | \"wrong-shade-4\" | \"wrong-shade-5\" | \"wrong-contrast\" | \"attention-tint-5\" | \"attention-tint-4\" | \"attention-tint-3\" | \"attention-tint-2\" | \"attention-tint-1\" | \"attention\" | \"attention-shade-1\" | \"attention-shade-2\" | \"attention-shade-3\" | \"attention-shade-4\" | \"attention-shade-5\" | \"success-tint-5\" | \"success-tint-4\" | \"success-tint-3\" | \"success-tint-2\" | \"success-tint-1\" | \"success\" | \"success-shade-1\" | \"success-shade-2\" | \"success-shade-3\" | \"success-shade-4\" | \"success-shade-5\" | \"black\" | \"gray-10\" | \"gray-9\" | \"gray-8\" | \"gray-7\" | \"gray-6\" | \"gray-5\" | \"gray-4\" | \"gray-3\" | \"gray-2\" | \"gray-1\" | \"white\" | \"extra-1\" | \"extra-2\""
+            },
+            "defaultValue": {
+              "summary": "'white'"
+            }
+          }
+        },
+        "renderInitials": {
+          "name": "renderInitials",
+          "description": "Render the initials element.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(props: TAvatarInitialsProps) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(props: TAvatarInitialsProps) => ReactNode"
+            }
+          }
+        },
+        "getInitials": {
+          "name": "getInitials",
+          "description": "Function to get the initials to display.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(name: string) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(name: string) => string"
+            },
+            "defaultValue": {
+              "summary": "initials"
+            }
+          }
+        }
+      }
+    }
+  }
+}

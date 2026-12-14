@@ -1,0 +1,260 @@
+{
+  "components": {
+    "components-drawer": {
+      "id": "components-drawer",
+      "path": "./src/Drawer/drawer.stories.tsx",
+      "name": "Drawer",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Drawer",
+        "exportName": "Drawer",
+        "filePath": "src/Drawer/index.ts",
+        "props": {
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is shown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IDrawerOwnProps",
+              "fileName": "src/Drawer/drawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IDrawerOwnProps",
+                "fileName": "src/Drawer/drawer.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The content of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IDrawerOwnProps",
+              "fileName": "src/Drawer/drawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IDrawerOwnProps",
+                "fileName": "src/Drawer/drawer.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The className of Drawer container.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IDrawerOwnProps",
+              "fileName": "src/Drawer/drawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IDrawerOwnProps",
+                "fileName": "src/Drawer/drawer.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "transitionDuration": {
+            "name": "transitionDuration",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The duration for the transition, in milliseconds.",
+            "defaultValue": {
+              "value": "225"
+            },
+            "parent": {
+              "name": "IDrawerOwnProps",
+              "fileName": "src/Drawer/drawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IDrawerOwnProps",
+                "fileName": "src/Drawer/drawer.tsx"
+              }
+            ]
+          },
+          "modalProps": {
+            "name": "modalProps",
+            "required": false,
+            "type": {
+              "name": "Partial<Omit<TModalProps, \"onClose\" | \"open\" | \"transitionDuration\" | \"keepMounted\">>"
+            },
+            "description": "Props applied to the `Modal` element.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "IDrawerOwnProps",
+              "fileName": "src/Drawer/drawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IDrawerOwnProps",
+                "fileName": "src/Drawer/drawer.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Callback fired when the component requests to be closed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IDrawerOwnProps",
+              "fileName": "src/Drawer/drawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IDrawerOwnProps",
+                "fileName": "src/Drawer/drawer.tsx"
+              }
+            ]
+          },
+          "data-testid": {
+            "name": "data-testid",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IDrawerOwnProps",
+              "fileName": "src/Drawer/drawer.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IDrawerOwnProps",
+                "fileName": "src/Drawer/drawer.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "open": {
+          "name": "open",
+          "description": "If `true`, the component is shown.",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The content of the component.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The className of Drawer container.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "transitionDuration": {
+          "name": "transitionDuration",
+          "description": "The duration for the transition, in milliseconds.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "225"
+            }
+          }
+        },
+        "modalProps": {
+          "name": "modalProps",
+          "description": "Props applied to the `Modal` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Omit<TModalProps, \"onClose\" | \"open\" | \"transitionDuration\" | \"keepMounted\">>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Omit<TModalProps, \"onClose\" | \"open\" | \"transitionDuration\" | \"keepMounted\">>"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "Callback fired when the component requests to be closed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-box": {
+      "id": "components-box",
+      "name": "components-box",
+      "docs": {
+        "components-box--docs": {
+          "id": "components-box--docs",
+          "name": "Docs",
+          "path": "./src/Box/box.mdx",
+          "title": "Components/Box",
+          "content": "import { Meta, ArgTypes, Canvas } from '@storybook/addon-docs/blocks';\nimport * as Stories from './box.stories';\nimport { Box } from './index';\n\n<Meta of={Stories} />\n\n# Box\n\nThe Box component serves as a wrapper component for quickly change `background` and `border` properties.\n\n## Background\n\nUse the `background` prop to change the color of the Box background color (see [props](#component-api) section).\n\n<Canvas of={Stories.BackgroundColorExample} />\n\n## Border\n\n#### Border color\n\nUse the `borderColor` prop to change the color of the Box border (see [props](#component-api) section).\n\n<Canvas of={Stories.BorderColorExample} />\n\n#### Border style\n\n<Canvas of={Stories.BorderStyleExample} />\n\n#### Border position\n\n<Canvas of={Stories.BorderPositionExample} />\n\n## Shadow\n\nUse the `boxShadow` prop to change the shadow of the Box (see [props](#component-api) section).\n\n<Canvas of={Stories.BoxShadowExample} />\n\n## Component API\n\n<ArgTypes of={Box} />\n",
+          "summary": "# Box The Box component serves as a wrapper component for quickly change `background` and ..."
+        }
+      }
+    }
+  }
+}

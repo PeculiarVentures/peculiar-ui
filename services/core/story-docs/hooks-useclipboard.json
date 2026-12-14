@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-useclipboard": {
+      "id": "hooks-useclipboard",
+      "name": "useClipboard",
+      "path": "./src/hooks/use_clipboard.stories.tsx",
+      "import": "import { useClipboard } from '@peculiar/react-components';",
+      "stories": {
+        "hooks-useclipboard--demo-example": {
+          "id": "hooks-useclipboard--demo-example",
+          "name": "Demo Example",
+          "snippet": "const DemoExample = () => {\n  const { copy, isCopied } = useClipboard();\n\n  return (\n    <button\n      type=\"button\"\n      onClick={() => copy('Text to copy')}\n    >\n      {isCopied ? 'Copied' : 'Click to copy'}\n    </button>\n  );\n};",
+          "template": [
+            "const DemoExample = () => {\n  const { copy, isCopied } = useClipboard();\n\n  return (\n    <button\n      type=\"button\"\n      onClick={() => copy('Text to copy')}\n    >\n      {isCopied ? 'Copied' : 'Click to copy'}\n    </button>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

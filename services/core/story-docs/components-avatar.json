@@ -1,0 +1,30 @@
+{
+  "components": {
+    "components-avatar": {
+      "id": "components-avatar",
+      "name": "Avatar",
+      "path": "./src/Avatar/avatar.stories.tsx",
+      "import": "import { Avatar } from '@peculiar/react-components';",
+      "stories": {
+        "components-avatar--playground": {
+          "id": "components-avatar--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <Avatar />;",
+          "template": [
+            "const Playground = () => <Avatar",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

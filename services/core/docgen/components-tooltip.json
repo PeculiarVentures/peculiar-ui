@@ -1,0 +1,690 @@
+{
+  "components": {
+    "components-tooltip": {
+      "id": "components-tooltip",
+      "path": "./src/Tooltip/tooltip.stories.tsx",
+      "name": "Tooltip",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tooltip",
+        "exportName": "Tooltip",
+        "filePath": "src/Tooltip/index.ts",
+        "props": {
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is shown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ITooltipOwnProps",
+              "fileName": "src/Tooltip/tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITooltipOwnProps",
+                "fileName": "src/Tooltip/tooltip.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactElement<any, string | JSXElementConstructor<any>>"
+            },
+            "description": "Tooltip reference element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ITooltipOwnProps",
+              "fileName": "src/Tooltip/tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITooltipOwnProps",
+                "fileName": "src/Tooltip/tooltip.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Tooltip title.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ITooltipOwnProps",
+              "fileName": "src/Tooltip/tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITooltipOwnProps",
+                "fileName": "src/Tooltip/tooltip.tsx"
+              }
+            ]
+          },
+          "placement": {
+            "name": "placement",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"auto\" | \"auto-start\" | \"auto-end\" | \"top-start\" | \"top-end\" | \"bottom-start\" | \"bottom-end\" | \"right-start\" | \"right-end\" | \"left-start\" | \"left-end\" | \"bottom\" | \"left\" | \"right\" | \"top\"",
+              "value": [
+                {
+                  "value": "\"auto\""
+                },
+                {
+                  "value": "\"auto-start\""
+                },
+                {
+                  "value": "\"auto-end\""
+                },
+                {
+                  "value": "\"top-start\""
+                },
+                {
+                  "value": "\"top-end\""
+                },
+                {
+                  "value": "\"bottom-start\""
+                },
+                {
+                  "value": "\"bottom-end\""
+                },
+                {
+                  "value": "\"right-start\""
+                },
+                {
+                  "value": "\"right-end\""
+                },
+                {
+                  "value": "\"left-start\""
+                },
+                {
+                  "value": "\"left-end\""
+                },
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"top\""
+                }
+              ]
+            },
+            "description": "Tooltip placement.",
+            "defaultValue": {
+              "value": "'bottom'"
+            },
+            "parent": {
+              "name": "ITooltipOwnProps",
+              "fileName": "src/Tooltip/tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITooltipOwnProps",
+                "fileName": "src/Tooltip/tooltip.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The className of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ITooltipOwnProps",
+              "fileName": "src/Tooltip/tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITooltipOwnProps",
+                "fileName": "src/Tooltip/tooltip.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "disableFocusListener": {
+            "name": "disableFocusListener",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Do not respond to focus events.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ITooltipOwnProps",
+              "fileName": "src/Tooltip/tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITooltipOwnProps",
+                "fileName": "src/Tooltip/tooltip.tsx"
+              }
+            ]
+          },
+          "disableHoverListener": {
+            "name": "disableHoverListener",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Do not respond to hover events.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ITooltipOwnProps",
+              "fileName": "src/Tooltip/tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITooltipOwnProps",
+                "fileName": "src/Tooltip/tooltip.tsx"
+              }
+            ]
+          },
+          "disableTouchListener": {
+            "name": "disableTouchListener",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Do not respond to long press touch events.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ITooltipOwnProps",
+              "fileName": "src/Tooltip/tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITooltipOwnProps",
+                "fileName": "src/Tooltip/tooltip.tsx"
+              }
+            ]
+          },
+          "interactive": {
+            "name": "interactive",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Makes a tooltip interactive, i.e. will not close when the user hovers over the tooltip.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ITooltipOwnProps",
+              "fileName": "src/Tooltip/tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITooltipOwnProps",
+                "fileName": "src/Tooltip/tooltip.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"small\" | \"large\"",
+              "value": [
+                {
+                  "value": "\"small\""
+                },
+                {
+                  "value": "\"large\""
+                }
+              ]
+            },
+            "description": "The size of the tooltip.",
+            "defaultValue": {
+              "value": "'small'"
+            },
+            "parent": {
+              "name": "ITooltipOwnProps",
+              "fileName": "src/Tooltip/tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITooltipOwnProps",
+                "fileName": "src/Tooltip/tooltip.tsx"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"black\" | \"white\"",
+              "value": [
+                {
+                  "value": "\"black\""
+                },
+                {
+                  "value": "\"white\""
+                }
+              ]
+            },
+            "description": "The color of the tooltip.",
+            "defaultValue": {
+              "value": "'white'"
+            },
+            "parent": {
+              "name": "ITooltipOwnProps",
+              "fileName": "src/Tooltip/tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITooltipOwnProps",
+                "fileName": "src/Tooltip/tooltip.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "disablePortal": {
+            "name": "disablePortal",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disable the portal behavior. The children stay within it's parent DOM hierarchy.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ITooltipOwnProps",
+              "fileName": "src/Tooltip/tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITooltipOwnProps",
+                "fileName": "src/Tooltip/tooltip.tsx"
+              }
+            ]
+          },
+          "enterDelay": {
+            "name": "enterDelay",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Add delay in showing the tooltip.",
+            "defaultValue": {
+              "value": "100"
+            },
+            "parent": {
+              "name": "ITooltipOwnProps",
+              "fileName": "src/Tooltip/tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITooltipOwnProps",
+                "fileName": "src/Tooltip/tooltip.tsx"
+              }
+            ]
+          },
+          "leaveDelay": {
+            "name": "leaveDelay",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Add delay in hiding the tooltip.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "ITooltipOwnProps",
+              "fileName": "src/Tooltip/tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITooltipOwnProps",
+                "fileName": "src/Tooltip/tooltip.tsx"
+              }
+            ]
+          },
+          "arrow": {
+            "name": "arrow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, adds an arrow to the tooltip.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ITooltipOwnProps",
+              "fileName": "src/Tooltip/tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITooltipOwnProps",
+                "fileName": "src/Tooltip/tooltip.tsx"
+              }
+            ]
+          },
+          "offset": {
+            "name": "offset",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "This can be useful if you need to apply some margin between them\nor if you need to fine tune the position according to some custom logic.",
+            "defaultValue": {
+              "value": "15"
+            },
+            "parent": {
+              "name": "ITooltipOwnProps",
+              "fileName": "src/Tooltip/tooltip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITooltipOwnProps",
+                "fileName": "src/Tooltip/tooltip.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "open": {
+          "name": "open",
+          "description": "If `true`, the component is shown.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Tooltip reference element.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactElement<any, string | JSXElementConstructor<any>>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<any, string | JSXElementConstructor<any>>"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Tooltip title.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "placement": {
+          "name": "placement",
+          "description": "Tooltip placement.",
+          "type": {
+            "required": false,
+            "raw": "\"auto\" | \"auto-start\" | \"auto-end\" | \"top-start\" | \"top-end\" | \"bottom-start\" | \"bottom-end\" | \"right-start\" | \"right-end\" | \"left-start\" | \"left-end\" | \"bottom\" | \"left\" | \"right\" | \"top\"",
+            "name": "enum",
+            "value": [
+              "auto",
+              "auto-start",
+              "auto-end",
+              "top-start",
+              "top-end",
+              "bottom-start",
+              "bottom-end",
+              "right-start",
+              "right-end",
+              "left-start",
+              "left-end",
+              "bottom",
+              "left",
+              "right",
+              "top"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"auto\" | \"auto-start\" | \"auto-end\" | \"top-start\" | \"top-end\" | \"bottom-start\" | \"bottom-end\" | \"right-start\" | \"right-end\" | \"left-start\" | \"left-end\" | \"bottom\" | \"left\" | \"right\" | \"top\""
+            },
+            "defaultValue": {
+              "summary": "'bottom'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The className of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "disableFocusListener": {
+          "name": "disableFocusListener",
+          "description": "Do not respond to focus events.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableHoverListener": {
+          "name": "disableHoverListener",
+          "description": "Do not respond to hover events.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableTouchListener": {
+          "name": "disableTouchListener",
+          "description": "Do not respond to long press touch events.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "interactive": {
+          "name": "interactive",
+          "description": "Makes a tooltip interactive, i.e. will not close when the user hovers over the tooltip.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "The size of the tooltip.",
+          "type": {
+            "required": false,
+            "raw": "\"small\" | \"large\"",
+            "name": "enum",
+            "value": [
+              "small",
+              "large"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"small\" | \"large\""
+            },
+            "defaultValue": {
+              "summary": "'small'"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the tooltip.",
+          "type": {
+            "required": false,
+            "raw": "\"black\" | \"white\"",
+            "name": "enum",
+            "value": [
+              "black",
+              "white"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"black\" | \"white\""
+            },
+            "defaultValue": {
+              "summary": "'white'"
+            }
+          }
+        },
+        "disablePortal": {
+          "name": "disablePortal",
+          "description": "Disable the portal behavior. The children stay within it's parent DOM hierarchy.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "enterDelay": {
+          "name": "enterDelay",
+          "description": "Add delay in showing the tooltip.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "100"
+            }
+          }
+        },
+        "leaveDelay": {
+          "name": "leaveDelay",
+          "description": "Add delay in hiding the tooltip.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "arrow": {
+          "name": "arrow",
+          "description": "If `true`, adds an arrow to the tooltip.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "offset": {
+          "name": "offset",
+          "description": "This can be useful if you need to apply some margin between them\nor if you need to fine tune the position according to some custom logic.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "15"
+            }
+          }
+        }
+      }
+    }
+  }
+}

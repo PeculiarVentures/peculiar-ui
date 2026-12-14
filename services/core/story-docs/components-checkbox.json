@@ -1,0 +1,30 @@
+{
+  "components": {
+    "components-checkbox": {
+      "id": "components-checkbox",
+      "name": "Checkbox",
+      "path": "./src/Checkbox/checkbox.stories.tsx",
+      "import": "import { Checkbox } from '@peculiar/react-components';",
+      "stories": {
+        "components-checkbox--playground": {
+          "id": "components-checkbox--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <Checkbox />;",
+          "template": [
+            "const Playground = () => <Checkbox",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,593 @@
+{
+  "components": {
+    "hooks-createdialog": {
+      "id": "hooks-createdialog",
+      "path": "./src/hooks/create_dialog.stories.tsx",
+      "name": "createDialog",
+      "description": "Generic hook factory for managing dialog state.\n\nAccepts an inline arrow function component that receives IDialogRef<T> as props.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\ninterface IDeleteDialogParams {\n  itemId: string;\n  onSuccess: VoidFunction;\n}\n\nexport const useDeleteDialog = createDialog<IDeleteDialogParams>(({\n  openParams,\n  close,\n}) => {\n  const handleSubmit = () => {\n    fetch(`/api/items/${openParams.itemId}`, {\n      method: 'DELETE',\n    }).then(() => {\n      openParams.onSuccess();\n      close();\n    }).catch(() => {\n      // Handle error\n    });\n  };\n\n  return (\n    <ConfirmationDialog=\n        onClose={close}\n        onSubmit={handleSubmit}\n      >\n        Are you sure you want to delete this item?\n      </ConfirmationDialog>\n  );\n});\n\n// Usage:\nfunction MyComponent() {\n  const deleteDialog = useDeleteDialog();\n\n  return (\n    <>\n      <button\n        onClick={() => {\n          deleteDialog.open({\n            itemId: '123',\n            onSuccess: () => {\n              console.log('Item deleted');\n            },\n          })\n        }}\n      >\n        Delete\n      </button>\n      {deleteDialog.dialog}\n    </>\n  );\n}\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "createDialog",
+        "exportName": "createDialog",
+        "filePath": "src/hooks/create_dialog.ts",
+        "props": {
+          "propTypes": {
+            "name": "propTypes",
+            "required": false,
+            "type": {
+              "name": "WeakValidationMap<IDialogRef<T>>"
+            },
+            "description": "Used to declare the types of the props accepted by the\ncomponent. These types will be checked during rendering\nand in development only.\n\nWe recommend using TypeScript instead of checking prop\ntypes at runtime.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ComponentClass",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "ComponentClass",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "contextType": {
+            "name": "contextType",
+            "required": false,
+            "type": {
+              "name": "Context<any>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ComponentClass",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "ComponentClass",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "contextTypes": {
+            "name": "contextTypes",
+            "required": false,
+            "type": {
+              "name": "ValidationMap<any>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ComponentClass",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "ComponentClass",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "childContextTypes": {
+            "name": "childContextTypes",
+            "required": false,
+            "type": {
+              "name": "ValidationMap<any>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ComponentClass",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "ComponentClass",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "defaultProps": {
+            "name": "defaultProps",
+            "required": false,
+            "type": {
+              "name": "Partial<IDialogRef<T>>"
+            },
+            "description": "Used to define default values for the props accepted by\nthe component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ComponentClass",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "ComponentClass",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "displayName": {
+            "name": "displayName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Used in debugging messages. You might want to set it\nexplicitly if you want to display a different name for\ndebugging purposes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ComponentClass",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "ComponentClass",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "getDerivedStateFromProps": {
+            "name": "getDerivedStateFromProps",
+            "required": false,
+            "type": {
+              "name": "GetDerivedStateFromProps<IDialogRef<T>, any>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StaticLifecycle",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StaticLifecycle",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "getDerivedStateFromError": {
+            "name": "getDerivedStateFromError",
+            "required": false,
+            "type": {
+              "name": "GetDerivedStateFromError<IDialogRef<T>, any>"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "StaticLifecycle",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "StaticLifecycle",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "apply": {
+            "name": "apply",
+            "required": true,
+            "type": {
+              "name": "{ <T>(this: new () => T, thisArg: T): void; <T, A extends any[]>(this: new (...args: A) => T, thisArg: T, args: A): void; } | { <T, R>(this: (this: T) => R, thisArg: T): R; <T, A extends any[], R>(this: (this: T, ...args: A) => R, thisArg: T, args: A): R; }"
+            },
+            "description": "Calls the function with the specified object as the this value and the elements of specified array as the arguments.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewableFunction",
+              "fileName": "../../node_modules/typescript/lib/lib.es5.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "NewableFunction",
+                "fileName": "../../node_modules/typescript/lib/lib.es5.d.ts"
+              },
+              {
+                "name": "NewableFunction",
+                "fileName": "../../node_modules/typescript/lib/lib.es5.d.ts"
+              }
+            ]
+          },
+          "call": {
+            "name": "call",
+            "required": true,
+            "type": {
+              "name": "(<T, A extends any[]>(this: new (...args: A) => T, thisArg: T, ...args: A) => void) | (<T, A extends any[], R>(this: (this: T, ...args: A) => R, thisArg: T, ...args: A) => R)"
+            },
+            "description": "Calls the function with the specified object as the this value and the specified rest arguments as the arguments.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewableFunction",
+              "fileName": "../../node_modules/typescript/lib/lib.es5.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "NewableFunction",
+                "fileName": "../../node_modules/typescript/lib/lib.es5.d.ts"
+              }
+            ]
+          },
+          "bind": {
+            "name": "bind",
+            "required": true,
+            "type": {
+              "name": "{ <T>(this: T, thisArg: any): T; <A extends any[], B extends any[], R>(this: new (...args: [...A, ...B]) => R, thisArg: any, ...args: A): new (...args: B) => R; } | { <T>(this: T, thisArg: ThisParameterType<T>): OmitThisParameter<T>; <T, A extends any[], B extends any[], R>(this: (this: T, ...args: [...A, ...B]) => R, thisArg: T, ...args: A): (...args: B) => R; }"
+            },
+            "description": "For a given function, creates a bound function that has the same body as the original function.\nThe this object of the bound function is associated with the specified object, and has the specified initial parameters.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NewableFunction",
+              "fileName": "../../node_modules/typescript/lib/lib.es5.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "NewableFunction",
+                "fileName": "../../node_modules/typescript/lib/lib.es5.d.ts"
+              },
+              {
+                "name": "NewableFunction",
+                "fileName": "../../node_modules/typescript/lib/lib.es5.d.ts"
+              }
+            ]
+          },
+          "toString": {
+            "name": "toString",
+            "required": true,
+            "type": {
+              "name": "() => string"
+            },
+            "description": "Returns a string representation of a function.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Function",
+              "fileName": "../../node_modules/typescript/lib/lib.es5.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Function",
+                "fileName": "../../node_modules/typescript/lib/lib.es5.d.ts"
+              }
+            ]
+          },
+          "length": {
+            "name": "length",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Function",
+              "fileName": "../../node_modules/typescript/lib/lib.es5.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Function",
+                "fileName": "../../node_modules/typescript/lib/lib.es5.d.ts"
+              }
+            ]
+          },
+          "arguments": {
+            "name": "arguments",
+            "required": true,
+            "type": {
+              "name": "any"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Function",
+              "fileName": "../../node_modules/typescript/lib/lib.es5.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Function",
+                "fileName": "../../node_modules/typescript/lib/lib.es5.d.ts"
+              }
+            ]
+          },
+          "caller": {
+            "name": "caller",
+            "required": true,
+            "type": {
+              "name": "Function"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Function",
+              "fileName": "../../node_modules/typescript/lib/lib.es5.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Function",
+                "fileName": "../../node_modules/typescript/lib/lib.es5.d.ts"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Returns the name of the function. Function names are read-only and can not be changed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Function",
+              "fileName": "../../node_modules/typescript/lib/lib.es2015.core.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Function",
+                "fileName": "../../node_modules/typescript/lib/lib.es2015.core.d.ts"
+              }
+            ]
+          },
+          "__@hasInstance@383": {
+            "name": "__@hasInstance@383",
+            "required": true,
+            "type": {
+              "name": "(value: any) => boolean"
+            },
+            "description": "Determines whether the given value inherits from this function if this function was used\nas a constructor function.\n\nA constructor function can control which objects are recognized as its instances by\n'instanceof' by overriding this method.",
+            "defaultValue": null,
+            "parent": {
+              "name": "Function",
+              "fileName": "../../node_modules/typescript/lib/lib.es2015.symbol.wellknown.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Function",
+                "fileName": "../../node_modules/typescript/lib/lib.es2015.symbol.wellknown.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "propTypes": {
+          "name": "propTypes",
+          "description": "Used to declare the types of the props accepted by the\ncomponent. These types will be checked during rendering\nand in development only.\n\nWe recommend using TypeScript instead of checking prop\ntypes at runtime.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "WeakValidationMap<IDialogRef<T>>"
+          },
+          "table": {
+            "type": {
+              "summary": "WeakValidationMap<IDialogRef<T>>"
+            }
+          }
+        },
+        "contextType": {
+          "name": "contextType",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Context<any>"
+          },
+          "table": {
+            "type": {
+              "summary": "Context<any>"
+            }
+          }
+        },
+        "contextTypes": {
+          "name": "contextTypes",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ValidationMap<any>"
+          },
+          "table": {
+            "type": {
+              "summary": "ValidationMap<any>"
+            }
+          }
+        },
+        "childContextTypes": {
+          "name": "childContextTypes",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ValidationMap<any>"
+          },
+          "table": {
+            "type": {
+              "summary": "ValidationMap<any>"
+            }
+          }
+        },
+        "defaultProps": {
+          "name": "defaultProps",
+          "description": "Used to define default values for the props accepted by\nthe component.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<IDialogRef<T>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<IDialogRef<T>>"
+            }
+          }
+        },
+        "displayName": {
+          "name": "displayName",
+          "description": "Used in debugging messages. You might want to set it\nexplicitly if you want to display a different name for\ndebugging purposes.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "getDerivedStateFromProps": {
+          "name": "getDerivedStateFromProps",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GetDerivedStateFromProps<IDialogRef<T>, any>"
+          },
+          "table": {
+            "type": {
+              "summary": "GetDerivedStateFromProps<IDialogRef<T>, any>"
+            }
+          }
+        },
+        "getDerivedStateFromError": {
+          "name": "getDerivedStateFromError",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "GetDerivedStateFromError<IDialogRef<T>, any>"
+          },
+          "table": {
+            "type": {
+              "summary": "GetDerivedStateFromError<IDialogRef<T>, any>"
+            }
+          }
+        },
+        "apply": {
+          "name": "apply",
+          "description": "Calls the function with the specified object as the this value and the elements of specified array as the arguments.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ <T>(this: new () => T, thisArg: T): void; <T, A extends any[]>(this: new (...args: A) => T, thisArg: T, args: A): void; } | { <T, R>(this: (this: T) => R, thisArg: T): R; <T, A extends any[], R>(this: (this: T, ...args: A) => R, thisArg: T, args: A): R; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ <T>(this: new () => T, thisArg: T): void; <T, A extends any[]>(this: new (...args: A) => T, thisArg: T, args: A): void; } | { <T, R>(this: (this: T) => R, thisArg: T): R; <T, A extends any[], R>(this: (this: T, ...args: A) => R, thisArg: T, args: A): R; }"
+            }
+          }
+        },
+        "call": {
+          "name": "call",
+          "description": "Calls the function with the specified object as the this value and the specified rest arguments as the arguments.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(<T, A extends any[]>(this: new (...args: A) => T, thisArg: T, ...args: A) => void) | (<T, A extends any[], R>(this: (this: T, ...args: A) => R, thisArg: T, ...args: A) => R)"
+          },
+          "table": {
+            "type": {
+              "summary": "(<T, A extends any[]>(this: new (...args: A) => T, thisArg: T, ...args: A) => void) | (<T, A extends any[], R>(this: (this: T, ...args: A) => R, thisArg: T, ...args: A) => R)"
+            }
+          }
+        },
+        "bind": {
+          "name": "bind",
+          "description": "For a given function, creates a bound function that has the same body as the original function.\nThe this object of the bound function is associated with the specified object, and has the specified initial parameters.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "{ <T>(this: T, thisArg: any): T; <A extends any[], B extends any[], R>(this: new (...args: [...A, ...B]) => R, thisArg: any, ...args: A): new (...args: B) => R; } | { <T>(this: T, thisArg: ThisParameterType<T>): OmitThisParameter<T>; <T, A extends any[], B extends any[], R>(this: (this: T, ...args: [...A, ...B]) => R, thisArg: T, ...args: A): (...args: B) => R; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ <T>(this: T, thisArg: any): T; <A extends any[], B extends any[], R>(this: new (...args: [...A, ...B]) => R, thisArg: any, ...args: A): new (...args: B) => R; } | { <T>(this: T, thisArg: ThisParameterType<T>): OmitThisParameter<T>; <T, A extends any[], B extends any[], R>(this: (this: T, ...args: [...A, ...B]) => R, thisArg: T, ...args: A): (...args: B) => R; }"
+            }
+          }
+        },
+        "toString": {
+          "name": "toString",
+          "description": "Returns a string representation of a function.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => string"
+          },
+          "table": {
+            "type": {
+              "summary": "() => string"
+            },
+            "defaultValue": {
+              "summary": "func"
+            }
+          }
+        },
+        "length": {
+          "name": "length",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "arguments": {
+          "name": "arguments",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        },
+        "caller": {
+          "name": "caller",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "Function"
+          },
+          "table": {
+            "type": {
+              "summary": "Function"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Returns the name of the function. Function names are read-only and can not be changed.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "__@hasInstance@383": {
+          "name": "__@hasInstance@383",
+          "description": "Determines whether the given value inherits from this function if this function was used\nas a constructor function.\n\nA constructor function can control which objects are recognized as its instances by\n'instanceof' by overriding this method.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(value: any) => boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: any) => boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

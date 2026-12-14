@@ -1,0 +1,201 @@
+{
+  "components": {
+    "components-menu": {
+      "id": "components-menu",
+      "path": "./src/Menu/menu.stories.tsx",
+      "name": "Menu",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Menu",
+        "exportName": "Menu",
+        "filePath": "src/Menu/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactElement<any, string | JSXElementConstructor<any>>"
+            },
+            "description": "Menu reference element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IMenuOwnProps",
+              "fileName": "src/Menu/menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IMenuOwnProps",
+                "fileName": "src/Menu/menu.tsx"
+              }
+            ]
+          },
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "(TMenuOptionProps | \"divider\")[]",
+              "element": {
+                "name": "TMenuOptionProps | \"divider\""
+              }
+            },
+            "description": "Menu contents.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IMenuOwnProps",
+              "fileName": "src/Menu/menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IMenuOwnProps",
+                "fileName": "src/Menu/menu.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Callback fired when the component requests to be closed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IMenuOwnProps",
+              "fileName": "src/Menu/menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IMenuOwnProps",
+                "fileName": "src/Menu/menu.tsx"
+              }
+            ]
+          },
+          "popoverProps": {
+            "name": "popoverProps",
+            "required": false,
+            "type": {
+              "name": "Partial<TPopoverProps>"
+            },
+            "description": "Props applied to the `Popover` element.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "IMenuOwnProps",
+              "fileName": "src/Menu/menu.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IMenuOwnProps",
+                "fileName": "src/Menu/menu.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "LegacyRef<HTMLDivElement>"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Menu reference element.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactElement<any, string | JSXElementConstructor<any>>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<any, string | JSXElementConstructor<any>>"
+            }
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "Menu contents.",
+          "type": {
+            "required": true,
+            "raw": "(TMenuOptionProps | \"divider\")[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TMenuOptionProps | \"divider\""
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "(TMenuOptionProps | \"divider\")[]"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "Callback fired when the component requests to be closed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "popoverProps": {
+          "name": "popoverProps",
+          "description": "Props applied to the `Popover` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<TPopoverProps>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<TPopoverProps>"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

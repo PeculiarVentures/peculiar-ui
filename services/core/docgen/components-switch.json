@@ -1,0 +1,376 @@
+{
+  "components": {
+    "components-switch": {
+      "id": "components-switch",
+      "path": "./src/Switch/switch.stories.tsx",
+      "name": "Switch",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Switch",
+        "exportName": "Switch",
+        "filePath": "src/Switch/index.ts",
+        "props": {
+          "checked": {
+            "name": "checked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is checked.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISwitchOwnProps",
+              "fileName": "src/Switch/switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISwitchOwnProps",
+                "fileName": "src/Switch/switch.tsx"
+              }
+            ]
+          },
+          "defaultChecked": {
+            "name": "defaultChecked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is checked by default.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISwitchOwnProps",
+              "fileName": "src/Switch/switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISwitchOwnProps",
+                "fileName": "src/Switch/switch.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                }
+              ]
+            },
+            "description": "The color of the component.",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "ISwitchOwnProps",
+              "fileName": "src/Switch/switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISwitchOwnProps",
+                "fileName": "src/Switch/switch.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "inputProps": {
+            "name": "inputProps",
+            "required": false,
+            "type": {
+              "name": "Omit<InputHTMLAttributes<HTMLInputElement>, \"className\" | \"type\">"
+            },
+            "description": "Attributes applied to the input element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISwitchOwnProps",
+              "fileName": "src/Switch/switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISwitchOwnProps",
+                "fileName": "src/Switch/switch.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The content of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISwitchOwnProps",
+              "fileName": "src/Switch/switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISwitchOwnProps",
+                "fileName": "src/Switch/switch.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the Switch will be disabled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISwitchOwnProps",
+              "fileName": "src/Switch/switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISwitchOwnProps",
+                "fileName": "src/Switch/switch.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The `id` of the input element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISwitchOwnProps",
+              "fileName": "src/Switch/switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISwitchOwnProps",
+                "fileName": "src/Switch/switch.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the `input` element will be required.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISwitchOwnProps",
+              "fileName": "src/Switch/switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISwitchOwnProps",
+                "fileName": "src/Switch/switch.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Name attribute of the `input` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISwitchOwnProps",
+              "fileName": "src/Switch/switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISwitchOwnProps",
+                "fileName": "src/Switch/switch.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(event: ChangeEvent<HTMLInputElement>) => void"
+            },
+            "description": "Callback fired when the state is changed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISwitchOwnProps",
+              "fileName": "src/Switch/switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISwitchOwnProps",
+                "fileName": "src/Switch/switch.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "checked": {
+          "name": "checked",
+          "description": "If `true`, the component is checked.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultChecked": {
+          "name": "defaultChecked",
+          "description": "If `true`, the component is checked by default.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "inputProps": {
+          "name": "inputProps",
+          "description": "Attributes applied to the input element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Omit<InputHTMLAttributes<HTMLInputElement>, \"className\" | \"type\">"
+          },
+          "table": {
+            "type": {
+              "summary": "Omit<InputHTMLAttributes<HTMLInputElement>, \"className\" | \"type\">"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The content of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "If `true`, the Switch will be disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "The `id` of the input element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "If `true`, the `input` element will be required.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Name attribute of the `input` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Callback fired when the state is changed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: ChangeEvent<HTMLInputElement>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: ChangeEvent<HTMLInputElement>) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

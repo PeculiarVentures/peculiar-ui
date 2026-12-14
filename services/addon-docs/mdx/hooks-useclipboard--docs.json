@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-useclipboard--docs": {
+      "id": "hooks-useclipboard--docs",
+      "name": "hooks-useclipboard--docs",
+      "docs": {
+        "hooks-useclipboard--docs": {
+          "id": "hooks-useclipboard--docs",
+          "name": "Docs",
+          "path": "./src/hooks/use_clipboard.mdx",
+          "title": "Hooks/useClipboard",
+          "content": "import { Meta, Canvas } from '@storybook/addon-docs/blocks';\nimport * as Stories from './use_clipboard.stories';\n\n<Meta title=\"Hooks/useClipboard\" />\n\n## Overview\n\nReact hook that provides copy to clipboard functionality.\n\n## Usage\n\n```jsx\nimport { useClipboard } from '@peculiar/react-components';\n\nexport const Demo = () => {\n  const { copy, isCopied } = useClipboard();\n\n  return (\n    <button\n      type=\"button\"\n      onClick={() => copy('Text to copy')}\n    >\n      {isCopied ? 'Copied' : 'Click to copy'}\n    </button>\n  );\n};\n```\n\n## Demo\n\n<Canvas of={Stories.DemoExample} />\n",
+          "summary": "## Overview React hook that provides copy to clipboard functionality. ## Usage ```jsx expo..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "components": {
+    "components-image": {
+      "id": "components-image",
+      "path": "./src/Image/image.stories.tsx",
+      "name": "Image",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Image",
+        "exportName": "Image",
+        "filePath": "src/Image/index.ts",
+        "props": {
+          "src": {
+            "name": "src",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "The `src` attribute for the `img` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IImageOwnProps",
+              "fileName": "src/Image/image.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IImageOwnProps",
+                "fileName": "src/Image/image.tsx"
+              },
+              {
+                "name": "ImgHTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "ReactElement<any, string | JSXElementConstructor<any>>"
+            },
+            "description": "Fallback element to show if image is loading.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IImageOwnProps",
+              "fileName": "src/Image/image.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IImageOwnProps",
+                "fileName": "src/Image/image.tsx"
+              }
+            ]
+          },
+          "fallback": {
+            "name": "fallback",
+            "required": false,
+            "type": {
+              "name": "ReactElement<any, string | JSXElementConstructor<any>>"
+            },
+            "description": "Fallback element to show if image fails.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IImageOwnProps",
+              "fileName": "src/Image/image.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IImageOwnProps",
+                "fileName": "src/Image/image.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The className of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IImageOwnProps",
+              "fileName": "src/Image/image.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IImageOwnProps",
+                "fileName": "src/Image/image.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "src": {
+          "name": "src",
+          "description": "The `src` attribute for the `img` element.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "loading": {
+          "name": "loading",
+          "description": "Fallback element to show if image is loading.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactElement<any, string | JSXElementConstructor<any>>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<any, string | JSXElementConstructor<any>>"
+            }
+          }
+        },
+        "fallback": {
+          "name": "fallback",
+          "description": "Fallback element to show if image fails.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactElement<any, string | JSXElementConstructor<any>>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<any, string | JSXElementConstructor<any>>"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The className of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

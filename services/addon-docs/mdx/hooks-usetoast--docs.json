@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-usetoast--docs": {
+      "id": "hooks-usetoast--docs",
+      "name": "hooks-usetoast--docs",
+      "docs": {
+        "hooks-usetoast--docs": {
+          "id": "hooks-usetoast--docs",
+          "name": "Docs",
+          "path": "./src/Toast/use_toast.mdx",
+          "title": "Hooks/useToast",
+          "content": "import { Meta, Canvas } from '@storybook/addon-docs/blocks';\nimport * as Stories from './use_toast.stories';\n\n<Meta title=\"Hooks/useToast\" />\n\n## Overview\n\nThe `useToast` hook is a React hook that allows components to easily display toast notifications. It provides a simple interface to add toast notifications with customizable messages, variants, and options like enabling/disabling icons and making the toast closable.\n\n**Warning**: Make sure to include `ToastProvider` at the root of your component tree to enable toast notifications throughout your application.\n\n## Usage\n\n```jsx\nimport { useToast, ToastProvider } from '@peculiar/react-components';\n\nconst ToastStatusExample = () => {\n  const { addToast, removeAllToasts } = useToast();\n  const statuses = ['success', 'wrong', 'attention', 'pending'];\n\n  return (\n    <div\n      style={{\n        display: 'flex',\n        flexDirection: 'column',\n        alignItems: 'baseline',\n        gap: 10,\n      }}\n    >\n      {statuses.map((status) => (\n        <button\n          key={status}\n          type=\"button\"\n          onClick={() => {\n            addToast({\n              message: `${status} toast`,\n              variant: status,\n              disableIcon: false,\n              isClosable: true,\n            });\n          }}\n        >\n          Show {status} toast\n        </button>\n      ))}\n      <button\n        type=\"button\"\n        onClick={removeAllToasts}\n      >\n        Remove all toasts\n      </button>\n    </div>\n  );\n};\n\nexport const Demo = () => (\n  <ToastProvider maxToasts={4}>\n    <ToastStatusExample />\n  </ToastProvider>\n);\n```\n\n## Demo\n\n<Canvas of={Stories.DemoExample} />\n",
+          "summary": "## Overview The `useToast` hook is a React hook that allows components to easily display t..."
+        }
+      }
+    }
+  }
+}

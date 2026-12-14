@@ -1,0 +1,46 @@
+{
+  "components": {
+    "components-tabs": {
+      "id": "components-tabs",
+      "name": "Tabs",
+      "path": "./src/Tabs/tabs.stories.tsx",
+      "import": "import { Tab, Tabs } from '@peculiar/react-components';",
+      "stories": {
+        "components-tabs--playground": {
+          "id": "components-tabs--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Tabs value=\"home\">\n    {[\n      <Tab\n        key=\"1\"\n        id=\"home\"\n      >\n        Home\n      </Tab>,\n      <Tab\n        key=\"2\"\n        id=\"files\"\n      >\n        Files\n      </Tab>,\n      <Tab\n        key=\"3\"\n        id=\"builds\"\n        disabled\n      >\n        Builds\n      </Tab>,\n    ]}\n  </Tabs>\n);",
+          "template": [
+            "const Playground = () => (\n  <Tabs",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"home\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <Tab\n        key=\"1\"\n        id=\"home\"\n      >\n        Home\n      </Tab>,\n      <Tab\n        key=\"2\"\n        id=\"files\"\n      >\n        Files\n      </Tab>,\n      <Tab\n        key=\"3\"\n        id=\"builds\"\n        disabled\n      >\n        Builds\n      </Tab>,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </Tabs>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

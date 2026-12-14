@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-createdialog--docs": {
+      "id": "hooks-createdialog--docs",
+      "name": "hooks-createdialog--docs",
+      "docs": {
+        "hooks-createdialog--docs": {
+          "id": "hooks-createdialog--docs",
+          "name": "Docs",
+          "path": "./src/hooks/create_dialog.mdx",
+          "title": "Hooks/createDialog",
+          "content": "import { Meta, Canvas } from '@storybook/addon-docs/blocks';\nimport * as Stories from './create_dialog.stories';\n\n<Meta title=\"Hooks/createDialog\" />\n\n## Overview\n\nGeneric hook factory for managing dialog state. The `createDialog` function creates a reusable hook that manages the open/close state of a dialog component and provides parameters to the dialog when opened.\n\n## Usage\n\nThe `createDialog` function is a factory that accepts a component function and returns a hook. The component function receives `openParams` (the parameters passed when opening the dialog) and a `close` function.\n\n```tsx\nimport {\n  Dialog,\n  DialogTitle,\n  DialogContent,\n  DialogActions,\n  Button,\n  createDialog,\n} from '@peculiar/react-components';\n\ninterface IConfirmDialogParams {\n  message: string;\n  onConfirm: VoidFunction;\n}\n\nconst useConfirmDialog = createDialog<IConfirmDialogParams>(({ openParams, close }) => {\n  const handleConfirm = () => {\n    openParams.onConfirm();\n    close();\n  };\n\n  return (\n    <Dialog\n      open\n      onClose={close}\n    >\n      <DialogTitle>Confirm Action</DialogTitle>\n      <DialogContent dividers={false}>{openParams.message}</DialogContent>\n      <DialogActions>\n        <Button onClick={close}>Cancel</Button>\n        <Button\n          variant=\"contained\"\n          onClick={handleConfirm}\n        >\n          Confirm\n        </Button>\n      </DialogActions>\n    </Dialog>\n  );\n});\n\n// Usage in component\nfunction MyComponent() {\n  const confirmDialog = useConfirmDialog();\n\n  return (\n    <>\n      <Button\n        onClick={() => {\n          confirmDialog.open({\n            message: 'Are you sure?',\n            onConfirm: () => {\n              console.log('Confirmed!');\n            },\n          });\n        }}\n      >\n        Open Dialog\n      </Button>\n      {confirmDialog.dialog}\n    </>\n  );\n}\n```\n\n## Demo\n\n<Canvas of={Stories.ConfirmDialogExample} />\n",
+          "summary": "## Overview Generic hook factory for managing dialog state. The `createDialog` function cr..."
+        }
+      }
+    }
+  }
+}

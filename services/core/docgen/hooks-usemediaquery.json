@@ -1,0 +1,22 @@
+{
+  "components": {
+    "hooks-usemediaquery": {
+      "id": "hooks-usemediaquery",
+      "path": "./src/hooks/use_media_query.stories.tsx",
+      "name": "useMediaQuery",
+      "description": "A hook that returns `true` if the media query matched and `false` if not. This\nhook will always return `false` when rendering on the server.",
+      "jsDocTags": {
+        "param": [
+          "query The media query you want to match against e.g. `\"only screen and (min-width: 12em)\"`"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "useMediaQuery",
+        "exportName": "useMediaQuery",
+        "filePath": "src/hooks/index.ts",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

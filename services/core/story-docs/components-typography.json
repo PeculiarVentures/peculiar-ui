@@ -1,0 +1,63 @@
+{
+  "components": {
+    "components-typography": {
+      "id": "components-typography",
+      "name": "Typography",
+      "path": "./src/Typography/typography.stories.tsx",
+      "import": "import { Typography } from '@peculiar/react-components';",
+      "stories": {
+        "components-typography--playground": {
+          "id": "components-typography--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Typography>\n    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n  </Typography>\n);",
+          "template": [
+            "const Playground = () => (\n  <Typography",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur",
+              "space": "\n    "
+            },
+            "\n  </Typography>\n);"
+          ]
+        },
+        "components-typography--variant-example": {
+          "id": "components-typography--variant-example",
+          "name": "Variant Example",
+          "snippet": "const VariantExample = () => (\n  <>\n    <Typography variant=\"h1\">h1. Heading</Typography>\n    <Typography variant=\"h2\">h2. Heading</Typography>\n    <Typography variant=\"h3\">h3. Heading</Typography>\n    <Typography variant=\"h4\">h4. Heading</Typography>\n    <Typography variant=\"h5\">h5. Heading</Typography>\n    <Typography variant=\"s1\">\n      s1. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>\n    <Typography variant=\"s2\">\n      s2. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>\n    <Typography variant=\"b1\">\n      b1. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>\n    <Typography variant=\"b2\">\n      b2. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>\n    <Typography variant=\"b3\">\n      b3. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>\n    <Typography variant=\"c1\">\n      c1. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>\n    <Typography variant=\"c2\">\n      c2. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>\n    <Typography variant=\"btn1\">btn1. Button text</Typography>\n    <Typography variant=\"btn2\">btn2. Button text</Typography>\n  </>\n);",
+          "template": [
+            "const VariantExample = () => (\n  <>\n    <Typography variant=\"h1\">h1. Heading</Typography>\n    <Typography variant=\"h2\">h2. Heading</Typography>\n    <Typography variant=\"h3\">h3. Heading</Typography>\n    <Typography variant=\"h4\">h4. Heading</Typography>\n    <Typography variant=\"h5\">h5. Heading</Typography>\n    <Typography variant=\"s1\">\n      s1. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>\n    <Typography variant=\"s2\">\n      s2. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>\n    <Typography variant=\"b1\">\n      b1. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>\n    <Typography variant=\"b2\">\n      b2. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>\n    <Typography variant=\"b3\">\n      b3. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>\n    <Typography variant=\"c1\">\n      c1. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>\n    <Typography variant=\"c2\">\n      c2. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>\n    <Typography variant=\"btn1\">btn1. Button text</Typography>\n    <Typography variant=\"btn2\">btn2. Button text</Typography>\n  </>\n);"
+          ]
+        },
+        "components-typography--color-example": {
+          "id": "components-typography--color-example",
+          "name": "Color Example",
+          "snippet": "const ColorExample = () => (\n  <>\n    <Typography\n      color=\"primary\"\n      variant=\"h5\"\n    >\n      Heading\n    </Typography>\n    <Typography\n      color=\"secondary\"\n      variant=\"h5\"\n    >\n      Heading\n    </Typography>\n    <Typography\n      color=\"wrong\"\n      variant=\"h5\"\n    >\n      Heading\n    </Typography>\n    <Typography\n      color=\"attention\"\n      variant=\"h5\"\n    >\n      Heading\n    </Typography>\n  </>\n);",
+          "template": [
+            "const ColorExample = () => (\n  <>\n    <Typography\n      color=\"primary\"\n      variant=\"h5\"\n    >\n      Heading\n    </Typography>\n    <Typography\n      color=\"secondary\"\n      variant=\"h5\"\n    >\n      Heading\n    </Typography>\n    <Typography\n      color=\"wrong\"\n      variant=\"h5\"\n    >\n      Heading\n    </Typography>\n    <Typography\n      color=\"attention\"\n      variant=\"h5\"\n    >\n      Heading\n    </Typography>\n  </>\n);"
+          ]
+        },
+        "components-typography--truncate-example": {
+          "id": "components-typography--truncate-example",
+          "name": "Truncate Example",
+          "snippet": "const TruncateExample = () => (\n  <Typography noWrap>\n    Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries\n    for previewing layouts and visual mockups.\n  </Typography>\n);",
+          "template": [
+            "const TruncateExample = () => (\n  <Typography noWrap>\n    Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries\n    for previewing layouts and visual mockups.\n  </Typography>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

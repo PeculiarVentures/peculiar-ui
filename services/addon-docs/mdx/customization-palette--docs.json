@@ -1,0 +1,18 @@
+{
+  "components": {
+    "customization-palette--docs": {
+      "id": "customization-palette--docs",
+      "name": "customization-palette--docs",
+      "docs": {
+        "customization-palette--docs": {
+          "id": "customization-palette--docs",
+          "name": "Docs",
+          "path": "./src/styles/palette.mdx",
+          "title": "Customization/Palette",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { ColorItemExample } from './palette.stories';\nimport { colors } from './foundations';\n\n<Meta title=\"Customization/Palette\" />\n\n# Palette\n\nThe palette enables you to modify the color of the components to suit your brand.\n\n## Colors\n\n<ColorItemExample\n  title=\"Primary\"\n  colors={colors.primary}\n/>\n<ColorItemExample\n  title=\"Secondary\"\n  colors={colors.secondary}\n/>\n<ColorItemExample\n  title=\"Wrong\"\n  colors={colors.wrong}\n/>\n<ColorItemExample\n  title=\"Attention\"\n  colors={colors.attention}\n/>\n<ColorItemExample\n  title=\"Success\"\n  colors={colors.success}\n/>\n<ColorItemExample\n  title=\"Grayscale\"\n  colors={colors.grayscale}\n/>\n<ColorItemExample\n  title=\"Additional\"\n  colors={colors.additional}\n/>\n",
+          "summary": "# Palette The palette enables you to modify the color of the components to suit your brand..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "components": {
+    "components-box": {
+      "id": "components-box",
+      "name": "Box",
+      "path": "./src/Box/box.stories.tsx",
+      "import": "import { Box } from '@peculiar/react-components';",
+      "stories": {
+        "components-box--playground": {
+          "id": "components-box--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Box\n    borderWidth={4}\n    borderRadius={4}\n    borderStyle=\"solid\"\n    background=\"primary-tint-3\"\n    borderColor=\"secondary-tint-3\"\n  >\n    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n  </Box>\n);",
+          "template": [
+            "const Playground = () => (\n  <Box",
+            {
+              "kind": "attr",
+              "arg": "borderWidth",
+              "text": "\n    borderWidth={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "borderRadius",
+              "text": "\n    borderRadius={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "borderStyle",
+              "text": "\n    borderStyle=\"solid\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "background",
+              "text": "\n    background=\"primary-tint-3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "borderColor",
+              "text": "\n    borderColor=\"secondary-tint-3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "borderWidth",
+                "borderRadius",
+                "borderStyle",
+                "background",
+                "borderColor",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur",
+              "space": "\n    "
+            },
+            "\n  </Box>\n);"
+          ]
+        },
+        "components-box--background-color-example": {
+          "id": "components-box--background-color-example",
+          "name": "Background Color Example",
+          "snippet": "const BackgroundColorExample = () => (\n  <>\n    <Box background=\"attention\">Attention</Box>\n    <Box background=\"gray-6\">Gray 6</Box>\n  </>\n);",
+          "template": [
+            "const BackgroundColorExample = () => (\n  <>\n    <Box background=\"attention\">Attention</Box>\n    <Box background=\"gray-6\">Gray 6</Box>\n  </>\n);"
+          ]
+        },
+        "components-box--border-color-example": {
+          "id": "components-box--border-color-example",
+          "name": "Border Color Example",
+          "snippet": "const BorderColorExample = () => (\n  <>\n    <Box\n      borderColor=\"secondary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n    >\n      Secondary\n    </Box>\n    <Box\n      borderColor=\"wrong\"\n      borderStyle=\"solid\"\n      borderWidth={4}\n    >\n      Wrong\n    </Box>\n  </>\n);",
+          "template": [
+            "const BorderColorExample = () => (\n  <>\n    <Box\n      borderColor=\"secondary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n    >\n      Secondary\n    </Box>\n    <Box\n      borderColor=\"wrong\"\n      borderStyle=\"solid\"\n      borderWidth={4}\n    >\n      Wrong\n    </Box>\n  </>\n);"
+          ]
+        },
+        "components-box--border-style-example": {
+          "id": "components-box--border-style-example",
+          "name": "Border Style Example",
+          "snippet": "const BorderStyleExample = () => (\n  <>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n    >\n      Solid\n    </Box>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"dashed\"\n      borderWidth={1}\n    >\n      Dashed\n    </Box>\n  </>\n);",
+          "template": [
+            "const BorderStyleExample = () => (\n  <>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n    >\n      Solid\n    </Box>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"dashed\"\n      borderWidth={1}\n    >\n      Dashed\n    </Box>\n  </>\n);"
+          ]
+        },
+        "components-box--border-position-example": {
+          "id": "components-box--border-position-example",
+          "name": "Border Position Example",
+          "snippet": "const BorderPositionExample = () => (\n  <>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n    >\n      Default\n    </Box>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n      borderPosition=\"horizontal\"\n    >\n      Horizontal\n    </Box>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n      borderPosition=\"vertical\"\n    >\n      Vertical\n    </Box>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n      borderPosition=\"top\"\n    >\n      Top\n    </Box>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n      borderPosition=\"bottom\"\n    >\n      Bottom\n    </Box>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n      borderPosition=\"left\"\n    >\n      Left\n    </Box>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n      borderPosition=\"right\"\n    >\n      Right\n    </Box>\n  </>\n);",
+          "template": [
+            "const BorderPositionExample = () => (\n  <>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n    >\n      Default\n    </Box>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n      borderPosition=\"horizontal\"\n    >\n      Horizontal\n    </Box>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n      borderPosition=\"vertical\"\n    >\n      Vertical\n    </Box>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n      borderPosition=\"top\"\n    >\n      Top\n    </Box>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n      borderPosition=\"bottom\"\n    >\n      Bottom\n    </Box>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n      borderPosition=\"left\"\n    >\n      Left\n    </Box>\n    <Box\n      borderColor=\"primary\"\n      borderStyle=\"solid\"\n      borderWidth={1}\n      borderPosition=\"right\"\n    >\n      Right\n    </Box>\n  </>\n);"
+          ]
+        },
+        "components-box--box-shadow-example": {
+          "id": "components-box--box-shadow-example",
+          "name": "Box Shadow Example",
+          "snippet": "const BoxShadowExample = () => (\n  <>\n    <Box boxShadow=\"light-low\">Light-low</Box>\n    <Box boxShadow=\"light-medium\">Light-medium</Box>\n    <Box boxShadow=\"light-hight\">Light-hight</Box>\n    <Box boxShadow=\"light-soft\">Light-soft</Box>\n    <Box boxShadow=\"dark-medium\">Dark-medium</Box>\n    <Box boxShadow=\"dark-hight\">Dark-hight</Box>\n  </>\n);",
+          "template": [
+            "const BoxShadowExample = () => (\n  <>\n    <Box boxShadow=\"light-low\">Light-low</Box>\n    <Box boxShadow=\"light-medium\">Light-medium</Box>\n    <Box boxShadow=\"light-hight\">Light-hight</Box>\n    <Box boxShadow=\"light-soft\">Light-soft</Box>\n    <Box boxShadow=\"dark-medium\">Dark-medium</Box>\n    <Box boxShadow=\"dark-hight\">Dark-hight</Box>\n  </>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

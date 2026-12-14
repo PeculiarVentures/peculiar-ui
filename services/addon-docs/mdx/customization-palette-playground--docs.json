@@ -1,0 +1,18 @@
+{
+  "components": {
+    "customization-palette-playground--docs": {
+      "id": "customization-palette-playground--docs",
+      "name": "customization-palette-playground--docs",
+      "docs": {
+        "customization-palette-playground--docs": {
+          "id": "customization-palette-playground--docs",
+          "name": "Docs",
+          "path": "./src/styles/palette_playground.mdx",
+          "title": "Customization/Palette Playground",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { PalettePlaygroundExample } from './palette.stories';\n\n<Meta title=\"Customization/Palette Playground\" />\n\n# Palette Playground\n\n<PalettePlaygroundExample />\n",
+          "summary": "# Palette Playground"
+        }
+      }
+    }
+  }
+}

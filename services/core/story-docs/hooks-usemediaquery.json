@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-usemediaquery": {
+      "id": "hooks-usemediaquery",
+      "name": "useMediaQuery",
+      "path": "./src/hooks/use_media_query.stories.tsx",
+      "import": "import { useMediaQuery } from '@peculiar/react-components';",
+      "stories": {
+        "hooks-usemediaquery--demo-example": {
+          "id": "hooks-usemediaquery--demo-example",
+          "name": "Demo Example",
+          "snippet": "const DemoExample = () => {\n  const isWide = useMediaQuery('(min-width: 480px)');\n\n  return <div>Screen is wide: {isWide ? 'Yes' : 'No'}</div>;\n};",
+          "template": [
+            "const DemoExample = () => {\n  const isWide = useMediaQuery('(min-width: 480px)');\n\n  return <div>Screen is wide: {isWide ? 'Yes' : 'No'}</div>;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

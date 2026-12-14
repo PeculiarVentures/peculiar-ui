@@ -1,0 +1,30 @@
+{
+  "components": {
+    "components-linearprogress": {
+      "id": "components-linearprogress",
+      "name": "LinearProgress",
+      "path": "./src/LinearProgress/linear_progress.stories.tsx",
+      "import": "import { LinearProgress } from '@peculiar/react-components';",
+      "stories": {
+        "components-linearprogress--playground": {
+          "id": "components-linearprogress--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <LinearProgress />;",
+          "template": [
+            "const Playground = () => <LinearProgress",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

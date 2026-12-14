@@ -1,0 +1,46 @@
+{
+  "components": {
+    "components-segmentedcontrols": {
+      "id": "components-segmentedcontrols",
+      "name": "SegmentedControls",
+      "path": "./src/SegmentedControls/segmented_controls.stories.tsx",
+      "import": "import { SegmentedControl, SegmentedControls } from '@peculiar/react-components';",
+      "stories": {
+        "components-segmentedcontrols--playground": {
+          "id": "components-segmentedcontrols--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <SegmentedControls value=\"home\">\n    {[\n      <SegmentedControl\n        key=\"1\"\n        id=\"home\"\n      >\n        Home\n      </SegmentedControl>,\n      <SegmentedControl\n        key=\"2\"\n        id=\"files\"\n      >\n        Files\n      </SegmentedControl>,\n      <SegmentedControl\n        key=\"3\"\n        id=\"settings\"\n      >\n        Settings\n      </SegmentedControl>,\n      <SegmentedControl\n        key=\"4\"\n        id=\"builds\"\n        disabled\n      >\n        Builds\n      </SegmentedControl>,\n    ]}\n  </SegmentedControls>\n);",
+          "template": [
+            "const Playground = () => (\n  <SegmentedControls",
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value=\"home\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <SegmentedControl\n        key=\"1\"\n        id=\"home\"\n      >\n        Home\n      </SegmentedControl>,\n      <SegmentedControl\n        key=\"2\"\n        id=\"files\"\n      >\n        Files\n      </SegmentedControl>,\n      <SegmentedControl\n        key=\"3\"\n        id=\"settings\"\n      >\n        Settings\n      </SegmentedControl>,\n      <SegmentedControl\n        key=\"4\"\n        id=\"builds\"\n        disabled\n      >\n        Builds\n      </SegmentedControl>,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </SegmentedControls>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

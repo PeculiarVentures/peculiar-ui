@@ -1,0 +1,38 @@
+{
+  "components": {
+    "components-iconbutton": {
+      "id": "components-iconbutton",
+      "name": "IconButton",
+      "path": "./src/IconButton/icon_button.stories.tsx",
+      "import": "import { CheckIcon, IconButton } from '@peculiar/react-components';",
+      "stories": {
+        "components-iconbutton--playground": {
+          "id": "components-iconbutton--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <IconButton><CheckIcon /></IconButton>;",
+          "template": [
+            "const Playground = () => <IconButton",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "<CheckIcon />"
+            },
+            "</IconButton>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

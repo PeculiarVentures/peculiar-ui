@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-usemount": {
+      "id": "hooks-usemount",
+      "name": "useMount",
+      "path": "./src/hooks/use_mount.stories.tsx",
+      "import": "import { useMount } from '@peculiar/react-components';",
+      "stories": {
+        "hooks-usemount--demo-example": {
+          "id": "hooks-usemount--demo-example",
+          "name": "Demo Example",
+          "snippet": "const DemoExample = () => {\n  const [mounted, setMounted] = useState(false);\n\n  return (\n    <div>\n      <button\n        type=\"button\"\n        onClick={() => setMounted((b) => !b)}\n      >\n        {mounted ? 'Mounted' : 'UnMounted'}\n      </button>\n      {mounted ? <Child /> : null}\n    </div>\n  );\n};",
+          "template": [
+            "const DemoExample = () => {\n  const [mounted, setMounted] = useState(false);\n\n  return (\n    <div>\n      <button\n        type=\"button\"\n        onClick={() => setMounted((b) => !b)}\n      >\n        {mounted ? 'Mounted' : 'UnMounted'}\n      </button>\n      {mounted ? <Child /> : null}\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

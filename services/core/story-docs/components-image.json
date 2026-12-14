@@ -1,0 +1,45 @@
+{
+  "components": {
+    "components-image": {
+      "id": "components-image",
+      "name": "Image",
+      "path": "./src/Image/image.stories.tsx",
+      "import": "import { Image } from '@peculiar/react-components';",
+      "stories": {
+        "components-image--playground": {
+          "id": "components-image--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Image\n    src={'https://images.unsplash.com/photo-1667489022797-ab608913feeb?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHw5fHx8ZW58MHx8fHw%3D&auto=format&fit=crop&w=800&q=60'}\n    alt=\"Perfect Latte\"\n  />\n);",
+          "template": [
+            "const Playground = () => (\n  <Image",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": "\n    src={'https://images.unsplash.com/photo-1667489022797-ab608913feeb?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHw5fHx8ZW58MHx8fHw%3D&auto=format&fit=crop&w=800&q=60'}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "alt",
+              "text": "\n    alt=\"Perfect Latte\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "alt"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

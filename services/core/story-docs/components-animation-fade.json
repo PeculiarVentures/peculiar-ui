@@ -1,0 +1,39 @@
+{
+  "components": {
+    "components-animation-fade": {
+      "id": "components-animation-fade",
+      "name": "Fade",
+      "path": "./src/Fade/fade.stories.tsx",
+      "import": "import { Fade, Typography } from '@peculiar/react-components';",
+      "stories": {
+        "components-animation-fade--playground": {
+          "id": "components-animation-fade--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Fade>\n    <Typography variant=\"h1\">\n      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>\n  </Fade>\n);",
+          "template": [
+            "const Playground = () => (\n  <Fade",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Typography variant=\"h1\">\n      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>",
+              "space": "\n    "
+            },
+            "\n  </Fade>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,253 @@
+{
+  "components": {
+    "components-circularprogress": {
+      "id": "components-circularprogress",
+      "path": "./src/CircularProgress/circular_progress.stories.tsx",
+      "name": "CircularProgress",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CircularProgress",
+        "exportName": "CircularProgress",
+        "filePath": "src/CircularProgress/index.ts",
+        "props": {
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\" | \"white\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"white\""
+                }
+              ]
+            },
+            "description": "The color of the component. It supports those theme colors that make sense for this component.",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "ICircularProgressOwnProps",
+              "fileName": "src/CircularProgress/circular_progress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ICircularProgressOwnProps",
+                "fileName": "src/CircularProgress/circular_progress.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The className of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICircularProgressOwnProps",
+              "fileName": "src/CircularProgress/circular_progress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ICircularProgressOwnProps",
+                "fileName": "src/CircularProgress/circular_progress.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"small\" | \"large\"",
+              "value": [
+                {
+                  "value": "\"small\""
+                },
+                {
+                  "value": "\"large\""
+                }
+              ]
+            },
+            "description": "The size of the progress.",
+            "defaultValue": {
+              "value": "'large'"
+            },
+            "parent": {
+              "name": "ICircularProgressOwnProps",
+              "fileName": "src/CircularProgress/circular_progress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ICircularProgressOwnProps",
+                "fileName": "src/CircularProgress/circular_progress.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"determinate\" | \"indeterminate\"",
+              "value": [
+                {
+                  "value": "\"determinate\""
+                },
+                {
+                  "value": "\"indeterminate\""
+                }
+              ]
+            },
+            "description": "The variant to use.\nUse indeterminate when there is no progress value.",
+            "defaultValue": {
+              "value": "'indeterminate'"
+            },
+            "parent": {
+              "name": "ICircularProgressOwnProps",
+              "fileName": "src/CircularProgress/circular_progress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ICircularProgressOwnProps",
+                "fileName": "src/CircularProgress/circular_progress.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The value of the progress indicator for the determinate variant.\nValue between 0 and 100.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "ICircularProgressOwnProps",
+              "fileName": "src/CircularProgress/circular_progress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ICircularProgressOwnProps",
+                "fileName": "src/CircularProgress/circular_progress.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "color": {
+          "name": "color",
+          "description": "The color of the component. It supports those theme colors that make sense for this component.",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\" | \"white\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary",
+              "white"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\" | \"white\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The className of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "The size of the progress.",
+          "type": {
+            "required": false,
+            "raw": "\"small\" | \"large\"",
+            "name": "enum",
+            "value": [
+              "small",
+              "large"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"small\" | \"large\""
+            },
+            "defaultValue": {
+              "summary": "'large'"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "The variant to use.\nUse indeterminate when there is no progress value.",
+          "type": {
+            "required": false,
+            "raw": "\"determinate\" | \"indeterminate\"",
+            "name": "enum",
+            "value": [
+              "determinate",
+              "indeterminate"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"determinate\" | \"indeterminate\""
+            },
+            "defaultValue": {
+              "summary": "'indeterminate'"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The value of the progress indicator for the determinate variant.\nValue between 0 and 100.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        }
+      }
+    }
+  }
+}

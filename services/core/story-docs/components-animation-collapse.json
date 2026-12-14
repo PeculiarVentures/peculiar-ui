@@ -1,0 +1,39 @@
+{
+  "components": {
+    "components-animation-collapse": {
+      "id": "components-animation-collapse",
+      "name": "Collapse",
+      "path": "./src/Collapse/collapse.stories.tsx",
+      "import": "import { Collapse, Typography } from '@peculiar/react-components';",
+      "stories": {
+        "components-animation-collapse--playground": {
+          "id": "components-animation-collapse--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Collapse>\n    <Typography variant=\"h1\">\n      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>\n  </Collapse>\n);",
+          "template": [
+            "const Playground = () => (\n  <Collapse",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Typography variant=\"h1\">\n      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n    </Typography>",
+              "space": "\n    "
+            },
+            "\n  </Collapse>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

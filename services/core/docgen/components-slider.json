@@ -1,0 +1,336 @@
+{
+  "components": {
+    "components-slider": {
+      "id": "components-slider",
+      "path": "./src/Slider/slider.stories.tsx",
+      "name": "Slider",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Slider",
+        "exportName": "Slider",
+        "filePath": "src/Slider/index.ts",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISliderOwnProps",
+              "fileName": "src/Slider/slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISliderOwnProps",
+                "fileName": "src/Slider/slider.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The default element value. Use when the component is not controlled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISliderOwnProps",
+              "fileName": "src/Slider/slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISliderOwnProps",
+                "fileName": "src/Slider/slider.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The value of the slider.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISliderOwnProps",
+              "fileName": "src/Slider/slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISliderOwnProps",
+                "fileName": "src/Slider/slider.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the slider will be disabled.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ISliderOwnProps",
+              "fileName": "src/Slider/slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISliderOwnProps",
+                "fileName": "src/Slider/slider.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The maximum allowed value of the slider. Should not be equal to min.",
+            "defaultValue": {
+              "value": "100"
+            },
+            "parent": {
+              "name": "ISliderOwnProps",
+              "fileName": "src/Slider/slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISliderOwnProps",
+                "fileName": "src/Slider/slider.tsx"
+              }
+            ]
+          },
+          "min": {
+            "name": "min",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The minimum allowed value of the slider. Should not be equal to max.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "ISliderOwnProps",
+              "fileName": "src/Slider/slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISliderOwnProps",
+                "fileName": "src/Slider/slider.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Name attribute of the hidden `input` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISliderOwnProps",
+              "fileName": "src/Slider/slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISliderOwnProps",
+                "fileName": "src/Slider/slider.tsx"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The granularity with which the slider can step through values",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "ISliderOwnProps",
+              "fileName": "src/Slider/slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISliderOwnProps",
+                "fileName": "src/Slider/slider.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "((event: ChangeEvent<HTMLInputElement>) => void) & FormEventHandler<HTMLDivElement>"
+            },
+            "description": "Callback function that is fired when the slider's value changed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISliderOwnProps",
+              "fileName": "src/Slider/slider.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISliderOwnProps",
+                "fileName": "src/Slider/slider.tsx"
+              },
+              {
+                "name": "DOMAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "The default element value. Use when the component is not controlled.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The value of the slider.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "If `true`, the slider will be disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "The maximum allowed value of the slider. Should not be equal to min.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "100"
+            }
+          }
+        },
+        "min": {
+          "name": "min",
+          "description": "The minimum allowed value of the slider. Should not be equal to max.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Name attribute of the hidden `input` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "The granularity with which the slider can step through values",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Callback function that is fired when the slider's value changed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "((event: ChangeEvent<HTMLInputElement>) => void) & FormEventHandler<HTMLDivElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "((event: ChangeEvent<HTMLInputElement>) => void) & FormEventHandler<HTMLDivElement>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

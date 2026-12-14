@@ -1,0 +1,38 @@
+{
+  "components": {
+    "components-alert": {
+      "id": "components-alert",
+      "name": "Alert",
+      "path": "./src/Alert/alert.stories.tsx",
+      "import": "import { Alert } from '@peculiar/react-components';",
+      "stories": {
+        "components-alert--playground": {
+          "id": "components-alert--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <Alert>This is a message!</Alert>;",
+          "template": [
+            "const Playground = () => <Alert",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "This is a message!"
+            },
+            "</Alert>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

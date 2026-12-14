@@ -1,0 +1,38 @@
+{
+  "components": {
+    "components-textareafield": {
+      "id": "components-textareafield",
+      "name": "TextareaField",
+      "path": "./src/TextareaField/textarea_field.stories.tsx",
+      "import": "import { TextareaField } from '@peculiar/react-components';",
+      "stories": {
+        "components-textareafield--playground": {
+          "id": "components-textareafield--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <TextareaField placeholder=\"Placeholder\" />;",
+          "template": [
+            "const Playground = () => <TextareaField",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Placeholder\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

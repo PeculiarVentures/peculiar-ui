@@ -1,0 +1,506 @@
+{
+  "v": 1,
+  "components": {
+    "components-alert": {
+      "id": "components-alert",
+      "name": "Alert",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-alert.json#/components/components-alert"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-alert.json#/components/components-alert"
+      }
+    },
+    "components-animation-collapse": {
+      "id": "components-animation-collapse",
+      "name": "Collapse",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-animation-collapse.json#/components/components-animation-collapse"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-animation-collapse.json#/components/components-animation-collapse"
+      }
+    },
+    "components-animation-fade": {
+      "id": "components-animation-fade",
+      "name": "Fade",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-animation-fade.json#/components/components-animation-fade"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-animation-fade.json#/components/components-animation-fade"
+      }
+    },
+    "components-animation-slide": {
+      "id": "components-animation-slide",
+      "name": "Slide",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-animation-slide.json#/components/components-animation-slide"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-animation-slide.json#/components/components-animation-slide"
+      }
+    },
+    "components-autocomplete": {
+      "id": "components-autocomplete",
+      "name": "Autocomplete",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-autocomplete.json#/components/components-autocomplete"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-autocomplete.json#/components/components-autocomplete"
+      }
+    },
+    "components-avatar": {
+      "id": "components-avatar",
+      "name": "Avatar",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-avatar.json#/components/components-avatar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-avatar.json#/components/components-avatar"
+      }
+    },
+    "components-box": {
+      "id": "components-box",
+      "name": "Box",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-box.json#/components/components-box"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-box.json#/components/components-box"
+      },
+      "docs": {
+        "components-box--docs": {
+          "id": "components-box--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-box.json#/components/components-box/docs/components-box--docs"
+          },
+          "summary": "# Box The Box component serves as a wrapper component for quickly change `background` and ..."
+        }
+      }
+    },
+    "components-button": {
+      "id": "components-button",
+      "name": "Button",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-button.json#/components/components-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-button.json#/components/components-button"
+      },
+      "docs": {
+        "components-button--docs": {
+          "id": "components-button--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-button.json#/components/components-button/docs/components-button--docs"
+          },
+          "summary": "# Button Buttons allow users to take actions, and make choices, with a single tap. ## Vari..."
+        }
+      }
+    },
+    "components-checkbox": {
+      "id": "components-checkbox",
+      "name": "Checkbox",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-checkbox.json#/components/components-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-checkbox.json#/components/components-checkbox"
+      }
+    },
+    "components-chip": {
+      "id": "components-chip",
+      "name": "Chip",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-chip.json#/components/components-chip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-chip.json#/components/components-chip"
+      }
+    },
+    "components-circularprogress": {
+      "id": "components-circularprogress",
+      "name": "CircularProgress",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-circularprogress.json#/components/components-circularprogress"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-circularprogress.json#/components/components-circularprogress"
+      }
+    },
+    "components-dialog": {
+      "id": "components-dialog",
+      "name": "Dialog",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-dialog.json#/components/components-dialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-dialog.json#/components/components-dialog"
+      }
+    },
+    "components-drawer": {
+      "id": "components-drawer",
+      "name": "Drawer",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-drawer.json#/components/components-drawer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-drawer.json#/components/components-drawer"
+      }
+    },
+    "components-fab": {
+      "id": "components-fab",
+      "name": "Fab",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-fab.json#/components/components-fab"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-fab.json#/components/components-fab"
+      }
+    },
+    "components-flex": {
+      "id": "components-flex",
+      "name": "FlexContainer",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-flex.json#/components/components-flex"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-flex.json#/components/components-flex"
+      },
+      "docs": {
+        "components-flex--docs": {
+          "id": "components-flex--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-flex.json#/components/components-flex/docs/components-flex--docs"
+          },
+          "summary": "# Flex ## Auto-layout The auto-layout feature gives equal space to all items present. When..."
+        }
+      }
+    },
+    "components-iconbutton": {
+      "id": "components-iconbutton",
+      "name": "IconButton",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-iconbutton.json#/components/components-iconbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-iconbutton.json#/components/components-iconbutton"
+      }
+    },
+    "components-image": {
+      "id": "components-image",
+      "name": "Image",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-image.json#/components/components-image"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-image.json#/components/components-image"
+      }
+    },
+    "components-linearprogress": {
+      "id": "components-linearprogress",
+      "name": "LinearProgress",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-linearprogress.json#/components/components-linearprogress"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-linearprogress.json#/components/components-linearprogress"
+      }
+    },
+    "components-menu": {
+      "id": "components-menu",
+      "name": "Menu",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-menu.json#/components/components-menu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-menu.json#/components/components-menu"
+      }
+    },
+    "components-menulist": {
+      "id": "components-menulist",
+      "name": "MenuList",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-menulist.json#/components/components-menulist"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-menulist.json#/components/components-menulist"
+      }
+    },
+    "components-nativeselect": {
+      "id": "components-nativeselect",
+      "name": "NativeSelect",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-nativeselect.json#/components/components-nativeselect"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-nativeselect.json#/components/components-nativeselect"
+      }
+    },
+    "components-portal": {
+      "id": "components-portal",
+      "name": "Portal",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-portal.json#/components/components-portal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-portal.json#/components/components-portal"
+      }
+    },
+    "components-radio": {
+      "id": "components-radio",
+      "name": "Radio",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-radio.json#/components/components-radio"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-radio.json#/components/components-radio"
+      }
+    },
+    "components-segmentedcontrols": {
+      "id": "components-segmentedcontrols",
+      "name": "SegmentedControls",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-segmentedcontrols.json#/components/components-segmentedcontrols"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-segmentedcontrols.json#/components/components-segmentedcontrols"
+      }
+    },
+    "components-select": {
+      "id": "components-select",
+      "name": "Select",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-select.json#/components/components-select"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-select.json#/components/components-select"
+      }
+    },
+    "components-skeleton": {
+      "id": "components-skeleton",
+      "name": "Skeleton",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-skeleton.json#/components/components-skeleton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-skeleton.json#/components/components-skeleton"
+      }
+    },
+    "components-slider": {
+      "id": "components-slider",
+      "name": "Slider",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-slider.json#/components/components-slider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-slider.json#/components/components-slider"
+      }
+    },
+    "components-switch": {
+      "id": "components-switch",
+      "name": "Switch",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-switch.json#/components/components-switch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-switch.json#/components/components-switch"
+      }
+    },
+    "components-tabs": {
+      "id": "components-tabs",
+      "name": "Tabs",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-tabs.json#/components/components-tabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tabs.json#/components/components-tabs"
+      }
+    },
+    "components-textareafield": {
+      "id": "components-textareafield",
+      "name": "TextareaField",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-textareafield.json#/components/components-textareafield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-textareafield.json#/components/components-textareafield"
+      }
+    },
+    "components-textfield": {
+      "id": "components-textfield",
+      "name": "TextField",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-textfield.json#/components/components-textfield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-textfield.json#/components/components-textfield"
+      },
+      "docs": {
+        "components-textfield--docs": {
+          "id": "components-textfield--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-textfield.json#/components/components-textfield/docs/components-textfield--docs"
+          },
+          "summary": "# TextField Text fields let users enter and edit text. ## Form props ## Size Use the `size..."
+        }
+      }
+    },
+    "components-tooltip": {
+      "id": "components-tooltip",
+      "name": "Tooltip",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-tooltip.json#/components/components-tooltip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tooltip.json#/components/components-tooltip"
+      }
+    },
+    "components-typography": {
+      "id": "components-typography",
+      "name": "Typography",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-typography.json#/components/components-typography"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-typography.json#/components/components-typography"
+      },
+      "docs": {
+        "components-typography--docs": {
+          "id": "components-typography--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/components-typography.json#/components/components-typography/docs/components-typography--docs"
+          },
+          "summary": "# Typography Use typography to present your design and content as clearly and efficiently ..."
+        }
+      }
+    },
+    "hooks-createdialog": {
+      "id": "hooks-createdialog",
+      "name": "createDialog",
+      "description": "Generic hook factory for managing dialog state.\n\nAccepts an inline arrow function component that receives IDialogRef<T> as props.",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-createdialog.json#/components/hooks-createdialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-createdialog.json#/components/hooks-createdialog"
+      }
+    },
+    "hooks-useclipboard": {
+      "id": "hooks-useclipboard",
+      "name": "useClipboard",
+      "description": "React hook to copy content to clipboard.",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-useclipboard.json#/components/hooks-useclipboard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-useclipboard.json#/components/hooks-useclipboard"
+      }
+    },
+    "hooks-usecontrollablestate": {
+      "id": "hooks-usecontrollablestate",
+      "name": "useControllableState",
+      "description": "React hook for using controlling component state.",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usecontrollablestate.json#/components/hooks-usecontrollablestate"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usecontrollablestate.json#/components/hooks-usecontrollablestate"
+      }
+    },
+    "hooks-usedebouncecallback": {
+      "id": "hooks-usedebouncecallback",
+      "name": "useDebounceCallback",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usedebouncecallback.json#/components/hooks-usedebouncecallback"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usedebouncecallback.json#/components/hooks-usedebouncecallback"
+      }
+    },
+    "hooks-useid": {
+      "id": "hooks-useid",
+      "name": "useId",
+      "description": "React hook for generate unique id.",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-useid.json#/components/hooks-useid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-useid.json#/components/hooks-useid"
+      }
+    },
+    "hooks-useintersectionobserver": {
+      "id": "hooks-useintersectionobserver",
+      "name": "useIntersectionObserver",
+      "description": "React sensor hook that tracks the changes in\nthe intersection of a target element with an ancestor element\nor with a top-level document's viewport.",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-useintersectionobserver.json#/components/hooks-useintersectionobserver"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-useintersectionobserver.json#/components/hooks-useintersectionobserver"
+      }
+    },
+    "hooks-usemediaquery": {
+      "id": "hooks-usemediaquery",
+      "name": "useMediaQuery",
+      "description": "A hook that returns `true` if the media query matched and `false` if not. This\nhook will always return `false` when rendering on the server.",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usemediaquery.json#/components/hooks-usemediaquery"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usemediaquery.json#/components/hooks-usemediaquery"
+      }
+    },
+    "hooks-usemount": {
+      "id": "hooks-usemount",
+      "name": "useMount",
+      "description": "React hook that runs a callback only once when the component mounts.",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usemount.json#/components/hooks-usemount"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usemount.json#/components/hooks-usemount"
+      }
+    },
+    "hooks-usetoast": {
+      "id": "hooks-usetoast",
+      "name": "useToast",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usetoast.json#/components/hooks-usetoast"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usetoast.json#/components/hooks-usetoast"
+      }
+    },
+    "hooks-usewindoweventlistener": {
+      "id": "hooks-usewindoweventlistener",
+      "name": "useWindowEventListener",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usewindoweventlistener.json#/components/hooks-usewindoweventlistener"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usewindoweventlistener.json#/components/hooks-usewindoweventlistener"
+      }
+    },
+    "palette": {
+      "id": "palette",
+      "name": "Palette",
+      "docgen": {
+        "$ref": "../services/core/docgen/palette.json#/components/palette"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/palette.json#/components/palette"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

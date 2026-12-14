@@ -1,0 +1,30 @@
+{
+  "components": {
+    "components-skeleton": {
+      "id": "components-skeleton",
+      "name": "Skeleton",
+      "path": "./src/Skeleton/skeleton.stories.tsx",
+      "import": "import { Skeleton } from '@peculiar/react-components';",
+      "stories": {
+        "components-skeleton--playground": {
+          "id": "components-skeleton--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <Skeleton />;",
+          "template": [
+            "const Playground = () => <Skeleton",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,46 @@
+{
+  "components": {
+    "components-tooltip": {
+      "id": "components-tooltip",
+      "name": "Tooltip",
+      "path": "./src/Tooltip/tooltip.stories.tsx",
+      "import": "import { Button, Tooltip } from '@peculiar/react-components';",
+      "stories": {
+        "components-tooltip--playground": {
+          "id": "components-tooltip--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Tooltip title=\"Tooltip content\">\n    <Button>Action</Button>\n  </Tooltip>\n);",
+          "template": [
+            "const Playground = () => (\n  <Tooltip",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Tooltip content\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Button>Action</Button>",
+              "space": "\n    "
+            },
+            "\n  </Tooltip>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

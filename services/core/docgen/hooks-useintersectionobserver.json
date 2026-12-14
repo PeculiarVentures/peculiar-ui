@@ -1,0 +1,26 @@
+{
+  "components": {
+    "hooks-useintersectionobserver": {
+      "id": "hooks-useintersectionobserver",
+      "path": "./src/hooks/use_intersection_observer.stories.tsx",
+      "name": "useIntersectionObserver",
+      "description": "React sensor hook that tracks the changes in\nthe intersection of a target element with an ancestor element\nor with a top-level document's viewport.",
+      "jsDocTags": {
+        "returns": [
+          "the refCallback function to determine which item to observe",
+          "the isIntersecting value to detect observing item is intersecting"
+        ],
+        "example": [
+          "```jsx\nfunction App(){\n  const [refIntersecting, { isIntersecting }] = useIntersectionObserver();\n  return (\n     <div\n       ref={refIntersecting}\n     >\n       {isIntersecting ? 'I\\'m in the viewport' : null}\n     </div>\n  );\n}\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "useIntersectionObserver",
+        "exportName": "useIntersectionObserver",
+        "filePath": "src/hooks/index.ts",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

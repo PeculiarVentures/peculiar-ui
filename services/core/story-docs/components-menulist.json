@@ -1,0 +1,39 @@
+{
+  "components": {
+    "components-menulist": {
+      "id": "components-menulist",
+      "name": "MenuList",
+      "path": "./src/MenuList/menu_list.stories.tsx",
+      "import": "import { MenuItem, MenuList, WarningIcon } from '@peculiar/react-components';",
+      "stories": {
+        "components-menulist--playground": {
+          "id": "components-menulist--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <MenuList>\n    {[\n      <MenuItem\n        key=\"1\"\n        disabled\n        onClick={() => console.log('print')}\n      >\n        Print\n      </MenuItem>,\n      <MenuItem\n        key=\"2\"\n        onClick={() => console.log('copy')}\n      >\n        Copy\n      </MenuItem>,\n      <MenuItem\n        key=\"3\"\n        startIcon={<WarningIcon />}\n        onClick={() => console.log('delete')}\n      >\n        Delete\n      </MenuItem>,\n    ]}\n  </MenuList>\n);",
+          "template": [
+            "const Playground = () => (\n  <MenuList",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {[\n      <MenuItem\n        key=\"1\"\n        disabled\n        onClick={() => console.log('print')}\n      >\n        Print\n      </MenuItem>,\n      <MenuItem\n        key=\"2\"\n        onClick={() => console.log('copy')}\n      >\n        Copy\n      </MenuItem>,\n      <MenuItem\n        key=\"3\"\n        startIcon={<WarningIcon />}\n        onClick={() => console.log('delete')}\n      >\n        Delete\n      </MenuItem>,\n    ]}",
+              "space": "\n    "
+            },
+            "\n  </MenuList>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

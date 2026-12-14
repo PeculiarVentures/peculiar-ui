@@ -1,0 +1,18 @@
+{
+  "components": {
+    "customization-css-variables--docs": {
+      "id": "customization-css-variables--docs",
+      "name": "customization-css-variables--docs",
+      "docs": {
+        "customization-css-variables--docs": {
+          "id": "customization-css-variables--docs",
+          "name": "Docs",
+          "path": "./src/styles/css_variables.mdx",
+          "title": "Customization/CSS Variables",
+          "content": "import { Meta, ColorPalette, ColorItem } from '@storybook/addon-docs/blocks';\n\n<Meta title=\"Customization/CSS Variables\" />\n\n# CSS Variables\n\n`@peculiar/react-components` now converts theme tokens (colors, font sizes, etc) to CSS Custom Properties (also known as \"CSS variables\").\n\nCSS variables are now supported in all modern browsers, and we think they are useful to:\n\n- avoid prop interpolations;\n- avoid classname regeneration from [emotion](https://emotion.sh/docs/introduction);\n- reduce runtime evaluation of token values in Theme context;\n- use theme token outside components (embedded forms, markdown content, etc.)\n\n## Converting theme tokens to CSS variables\n\nBy default, `ThemeProvider` converts theme tokens defined in your theme (or our default theme) to CSS variables internally so you don't have to.\n\nGiven a theme object that looks like this:\n\n```tsx\nconst theme = {\n  color: {\n    black: '#293033',\n    primary: '#5ebc54',\n  },\n  text: {\n    h1: {\n      size: '30px',\n    },\n  },\n};\n```\n\nWhen you pass this theme to the `ThemeProvider`, we'll automatically generate CSS variables that look like:\n\n```css\nhtml {\n  --pv-color-black: #293033;\n  --pv-color-primary: #5ebc54;\n  --pv-text-h1-size: 30px;\n}\n```\n\n## Styling non-peculiar components\n\nYou can write custom CSS to style the components\n\n```css\n.button-custom {\n  background-color: var(--pv-color-primary);\n}\n```\n\n## Attaching the CSS variables\n\nBy default, `ThemeProvider` attaches the generated CSS variables to the `html, ::backdrop` element.\n\nTo change the root element, pass the `cssVarsRoot` prop to `ThemeProvider` and set its value to the css selector of the element you want.\n\n```tsx\n<ThemeProvider cssVarsRoot=\"#app\">\n  <App />\n</ThemeProvider>\n```\n",
+          "summary": "# CSS Variables `@peculiar/react-components` now converts theme tokens (colors, font sizes..."
+        }
+      }
+    }
+  }
+}

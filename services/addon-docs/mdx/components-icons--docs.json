@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-icons--docs": {
+      "id": "components-icons--docs",
+      "name": "components-icons--docs",
+      "docs": {
+        "components-icons--docs": {
+          "id": "components-icons--docs",
+          "name": "Docs",
+          "path": "./src/icons/icons.mdx",
+          "title": "Components/Icons",
+          "content": "import { Meta, IconGallery, IconItem } from '@storybook/addon-docs/blocks';\nimport {\n  ArrowDropDownIcon,\n  ArrowRightIcon,\n  CheckCircleIcon,\n  CheckIcon,\n  CloseCircleIcon,\n  CloseIcon,\n  CloseSmallIcon,\n  DotIcon,\n  MinusIcon,\n  PlusIcon,\n  WarningIcon,\n} from './index';\n\n<Meta title=\"Components/Icons\" />\n\n# Icons\n\n<IconGallery>\n  <IconItem name=\"ArrowDropDown\">\n    <ArrowDropDownIcon />\n  </IconItem>\n  <IconItem name=\"ArrowRight\">\n    <ArrowRightIcon />\n  </IconItem>\n  <IconItem name=\"CheckCircle\">\n    <CheckCircleIcon />\n  </IconItem>\n  <IconItem name=\"Check\">\n    <CheckIcon />\n  </IconItem>\n  <IconItem name=\"CloseCircle\">\n    <CloseCircleIcon />\n  </IconItem>\n  <IconItem name=\"Close\">\n    <CloseIcon />\n  </IconItem>\n  <IconItem name=\"CloseSmall\">\n    <CloseSmallIcon />\n  </IconItem>\n  <IconItem name=\"Dot\">\n    <DotIcon />\n  </IconItem>\n  <IconItem name=\"Minus\">\n    <MinusIcon />\n  </IconItem>\n  <IconItem name=\"Plus\">\n    <PlusIcon />\n  </IconItem>\n  <IconItem name=\"Warning\">\n    <WarningIcon />\n  </IconItem>\n</IconGallery>\n",
+          "summary": "# Icons"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "components": {
+    "components-textfield": {
+      "id": "components-textfield",
+      "name": "TextField",
+      "path": "./src/TextField/text_field.stories.tsx",
+      "import": "import { TextField } from '@peculiar/react-components';",
+      "stories": {
+        "components-textfield--playground": {
+          "id": "components-textfield--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <TextField placeholder=\"Placeholder\" />;",
+          "template": [
+            "const Playground = () => <TextField",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Placeholder\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "components-textfield--form-example": {
+          "id": "components-textfield--form-example",
+          "name": "Form Example",
+          "snippet": "const FormExample = () => (\n  <>\n    <TextField\n      defaultValue=\"Hello World\"\n      required\n      label=\"Required\"\n    />\n    <TextField\n      defaultValue=\"Hello World\"\n      type=\"password\"\n      label=\"Password\"\n    />\n    <TextField\n      type=\"number\"\n      label=\"Number\"\n    />\n    <TextField\n      defaultValue=\"Hello World\"\n      readOnly\n      label=\"Read Only\"\n    />\n    <TextField\n      defaultValue=\"Hello World\"\n      disabled\n      label=\"Disabled\"\n    />\n  </>\n);",
+          "template": [
+            "const FormExample = () => (\n  <>\n    <TextField\n      defaultValue=\"Hello World\"\n      required\n      label=\"Required\"\n    />\n    <TextField\n      defaultValue=\"Hello World\"\n      type=\"password\"\n      label=\"Password\"\n    />\n    <TextField\n      type=\"number\"\n      label=\"Number\"\n    />\n    <TextField\n      defaultValue=\"Hello World\"\n      readOnly\n      label=\"Read Only\"\n    />\n    <TextField\n      defaultValue=\"Hello World\"\n      disabled\n      label=\"Disabled\"\n    />\n  </>\n);"
+          ]
+        },
+        "components-textfield--size-example": {
+          "id": "components-textfield--size-example",
+          "name": "Size Example",
+          "snippet": "const SizeExample = () => (\n  <>\n    <TextField\n      size=\"small\"\n      defaultValue=\"Small\"\n      placeholder=\"Size\"\n    />\n    <TextField\n      size=\"medium\"\n      defaultValue=\"Medium\"\n      placeholder=\"Size\"\n    />\n    <TextField\n      size=\"large\"\n      defaultValue=\"Large\"\n      placeholder=\"Size\"\n    />\n  </>\n);",
+          "template": [
+            "const SizeExample = () => (\n  <>\n    <TextField\n      size=\"small\"\n      defaultValue=\"Small\"\n      placeholder=\"Size\"\n    />\n    <TextField\n      size=\"medium\"\n      defaultValue=\"Medium\"\n      placeholder=\"Size\"\n    />\n    <TextField\n      size=\"large\"\n      defaultValue=\"Large\"\n      placeholder=\"Size\"\n    />\n  </>\n);"
+          ]
+        },
+        "components-textfield--color-example": {
+          "id": "components-textfield--color-example",
+          "name": "Color Example",
+          "snippet": "const ColorExample = () => (\n  <TextField\n    placeholder=\"Color\"\n    defaultValue=\"Secondary\"\n  />\n);",
+          "template": [
+            "const ColorExample = () => (\n  <TextField\n    placeholder=\"Color\"\n    defaultValue=\"Secondary\"\n  />\n);"
+          ]
+        },
+        "components-textfield--validation-example": {
+          "id": "components-textfield--validation-example",
+          "name": "Validation Example",
+          "snippet": "const ValidationExample = () => (\n  <TextField\n    error\n    errorText=\"Incorrect entry.\"\n    placeholder=\"Error\"\n    defaultValue=\"Hello World\"\n  />\n);",
+          "template": [
+            "const ValidationExample = () => (\n  <TextField\n    error\n    errorText=\"Incorrect entry.\"\n    placeholder=\"Error\"\n    defaultValue=\"Hello World\"\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

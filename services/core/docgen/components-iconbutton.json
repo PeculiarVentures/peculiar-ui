@@ -1,0 +1,495 @@
+{
+  "components": {
+    "components-iconbutton": {
+      "id": "components-iconbutton",
+      "path": "./src/IconButton/icon_button.stories.tsx",
+      "name": "IconButton",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "IconButton",
+        "exportName": "IconButton",
+        "filePath": "src/IconButton/index.ts",
+        "props": {
+          "component": {
+            "name": "component",
+            "required": true,
+            "type": {
+              "name": "ElementType<any, keyof IntrinsicElements>"
+            },
+            "description": "The component used for the root node.\nEither a string to use a HTML element or a component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IOverridableComponent",
+              "fileName": "src/OverridableComponent.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/OverridableComponent.ts"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The text that applied to `aria-label` attribute and Tooltip content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IIconButtonOwnProps",
+              "fileName": "src/IconButton/icon_button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IIconButtonOwnProps",
+                "fileName": "src/IconButton/icon_button.tsx"
+              }
+            ]
+          },
+          "tooltipProps": {
+            "name": "tooltipProps",
+            "required": false,
+            "type": {
+              "name": "Omit<ITooltipOwnProps, \"children\" | \"title\" | \"open\">"
+            },
+            "description": "Props applied to the `Tooltip` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IIconButtonOwnProps",
+              "fileName": "src/IconButton/icon_button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IIconButtonOwnProps",
+                "fileName": "src/IconButton/icon_button.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The content of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IButtonBaseOwnProps",
+              "fileName": "src/ButtonBase/button_base.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IButtonBaseOwnProps",
+                "fileName": "src/ButtonBase/button_base.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the button will be disabled.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "IButtonBaseOwnProps",
+              "fileName": "src/ButtonBase/button_base.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IButtonBaseOwnProps",
+                "fileName": "src/ButtonBase/button_base.tsx"
+              }
+            ]
+          },
+          "textVariant": {
+            "name": "textVariant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"s1\" | \"s2\" | \"b1\" | \"b2\" | \"b3\" | \"btn1\" | \"btn2\" | \"c1\" | \"c2\"",
+              "value": [
+                {
+                  "value": "\"h1\""
+                },
+                {
+                  "value": "\"h2\""
+                },
+                {
+                  "value": "\"h3\""
+                },
+                {
+                  "value": "\"h4\""
+                },
+                {
+                  "value": "\"h5\""
+                },
+                {
+                  "value": "\"s1\""
+                },
+                {
+                  "value": "\"s2\""
+                },
+                {
+                  "value": "\"b1\""
+                },
+                {
+                  "value": "\"b2\""
+                },
+                {
+                  "value": "\"b3\""
+                },
+                {
+                  "value": "\"btn1\""
+                },
+                {
+                  "value": "\"btn2\""
+                },
+                {
+                  "value": "\"c1\""
+                },
+                {
+                  "value": "\"c2\""
+                }
+              ]
+            },
+            "description": "The variant of text to use.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IButtonBaseOwnProps",
+              "fileName": "src/ButtonBase/button_base.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IButtonBaseOwnProps",
+                "fileName": "src/ButtonBase/button_base.tsx"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\" | \"wrong\" | \"white\" | \"default\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"wrong\""
+                },
+                {
+                  "value": "\"white\""
+                },
+                {
+                  "value": "\"default\""
+                }
+              ]
+            },
+            "description": "The color of the component.",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "IButtonBaseOwnProps",
+              "fileName": "src/ButtonBase/button_base.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IButtonBaseOwnProps",
+                "fileName": "src/ButtonBase/button_base.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"small\" | \"medium\" | \"large\"",
+              "value": [
+                {
+                  "value": "\"small\""
+                },
+                {
+                  "value": "\"medium\""
+                },
+                {
+                  "value": "\"large\""
+                }
+              ]
+            },
+            "description": "The size of the button.",
+            "defaultValue": {
+              "value": "'medium'"
+            },
+            "parent": {
+              "name": "IButtonBaseOwnProps",
+              "fileName": "src/ButtonBase/button_base.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IButtonBaseOwnProps",
+                "fileName": "src/ButtonBase/button_base.tsx"
+              }
+            ]
+          },
+          "circled": {
+            "name": "circled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IButtonOwnProps",
+              "fileName": "src/Button/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IButtonOwnProps",
+                "fileName": "src/Button/button.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The className of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICommonProps",
+              "fileName": "src/OverridableComponent.ts"
+            },
+            "declarations": [
+              {
+                "name": "ICommonProps",
+                "fileName": "src/OverridableComponent.ts"
+              }
+            ]
+          },
+          "data-testid": {
+            "name": "data-testid",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICommonProps",
+              "fileName": "src/OverridableComponent.ts"
+            },
+            "declarations": [
+              {
+                "name": "ICommonProps",
+                "fileName": "src/OverridableComponent.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "component": {
+          "name": "component",
+          "description": "The component used for the root node.\nEither a string to use a HTML element or a component.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ElementType<any, keyof IntrinsicElements>"
+          },
+          "table": {
+            "type": {
+              "summary": "ElementType<any, keyof IntrinsicElements>"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "The text that applied to `aria-label` attribute and Tooltip content.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tooltipProps": {
+          "name": "tooltipProps",
+          "description": "Props applied to the `Tooltip` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Omit<ITooltipOwnProps, \"children\" | \"title\" | \"open\">"
+          },
+          "table": {
+            "type": {
+              "summary": "Omit<ITooltipOwnProps, \"children\" | \"title\" | \"open\">"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The content of the component.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "If `true`, the button will be disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "textVariant": {
+          "name": "textVariant",
+          "description": "The variant of text to use.",
+          "type": {
+            "required": false,
+            "raw": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"s1\" | \"s2\" | \"b1\" | \"b2\" | \"b3\" | \"btn1\" | \"btn2\" | \"c1\" | \"c2\"",
+            "name": "enum",
+            "value": [
+              "h1",
+              "h2",
+              "h3",
+              "h4",
+              "h5",
+              "s1",
+              "s2",
+              "b1",
+              "b2",
+              "b3",
+              "btn1",
+              "btn2",
+              "c1",
+              "c2"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"s1\" | \"s2\" | \"b1\" | \"b2\" | \"b3\" | \"btn1\" | \"btn2\" | \"c1\" | \"c2\""
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\" | \"wrong\" | \"white\" | \"default\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary",
+              "wrong",
+              "white",
+              "default"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\" | \"wrong\" | \"white\" | \"default\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "The size of the button.",
+          "type": {
+            "required": false,
+            "raw": "\"small\" | \"medium\" | \"large\"",
+            "name": "enum",
+            "value": [
+              "small",
+              "medium",
+              "large"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"small\" | \"medium\" | \"large\""
+            },
+            "defaultValue": {
+              "summary": "'medium'"
+            }
+          }
+        },
+        "circled": {
+          "name": "circled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The className of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

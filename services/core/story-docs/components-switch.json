@@ -1,0 +1,30 @@
+{
+  "components": {
+    "components-switch": {
+      "id": "components-switch",
+      "name": "Switch",
+      "path": "./src/Switch/switch.stories.tsx",
+      "import": "import { Switch } from '@peculiar/react-components';",
+      "stories": {
+        "components-switch--playground": {
+          "id": "components-switch--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <Switch />;",
+          "template": [
+            "const Playground = () => <Switch",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

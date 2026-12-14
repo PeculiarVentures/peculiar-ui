@@ -1,0 +1,18 @@
+{
+  "components": {
+    "components-button": {
+      "id": "components-button",
+      "name": "components-button",
+      "docs": {
+        "components-button--docs": {
+          "id": "components-button--docs",
+          "name": "Docs",
+          "path": "./src/Button/button.mdx",
+          "title": "Components/Button",
+          "content": "import { Meta, ArgTypes, Canvas } from '@storybook/addon-docs/blocks';\nimport * as Stories from './button.stories';\nimport { Button } from './index';\n\n<Meta of={Stories} />\n\n# Button\n\nButtons allow users to take actions, and make choices, with a single tap.\n\n## Variant\n\nThe `Button` comes with three variants: `text` (default), `contained`, and `outlined`.\n\n#### Text button\n\n<Canvas of={Stories.TextExample} />\n\n#### Contained button\n\n<Canvas of={Stories.ContainedExample} />\n\n#### Outlined button\n\n<Canvas of={Stories.OutlinedExample} />\n\n## Size\n\nUse the `size` prop to change the size of the button. You can set the value to `small`, `medium` (default) or `large`.\n\n<Canvas of={Stories.SizeExample} />\n\n## Color\n\nUse the `color` prop to change the color of the button. You can set the value to `default` (default), `primary`, `secondary`, `wrong` or `white`.\n\n#### Default color\n\n<Canvas of={Stories.DefaultColorExample} />\n\n#### Primary color\n\n<Canvas of={Stories.PrimaryColorExample} />\n\n#### Secondary color\n\n<Canvas of={Stories.SecondaryColorExample} />\n\n#### Wrong color\n\n<Canvas of={Stories.WrongColorExample} />\n\n#### White color\n\n<Canvas\n  of={Stories.WhiteColorExample}\n  className=\"bg-dark\"\n/>\n\n## Icon button\n\nSometimes you might want to have icons for certain buttons to enhance the UX of the application as we recognize logos more easily than plain text.\n\n<Canvas of={Stories.IconExample} />\n\n## Component API\n\n<ArgTypes of={Button} />\n",
+          "summary": "# Button Buttons allow users to take actions, and make choices, with a single tap. ## Vari..."
+        }
+      }
+    }
+  }
+}

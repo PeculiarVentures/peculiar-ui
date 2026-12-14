@@ -1,0 +1,14 @@
+{
+  "components": {
+    "palette": {
+      "id": "palette",
+      "path": "./src/styles/palette.stories.tsx",
+      "name": "Palette",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/styles/palette.stories.tsx: (8:0)\n> 8 | export default {\n    | ^\n\n./src/styles/palette.stories.tsx:\nimport React from 'react';\nimport { Color } from '@peculiar/color';\nimport { Typography } from '../Typography';\nimport { defaultThemeLight } from './default_theme';\nimport { colors as colorsTheme } from './foundations';\nimport { contrastThreshold } from './utils';\n\nexport default {\n  title: 'Palette',\n};\n\nexport const ColorItemExample: React.FC<{ title: string; colors: Record<string, string> }> = (\n  props,\n) => {\n  const { title, colors } = props;\n\n  return (\n    <div className=\"color_item_custom\">\n      <h3>{title}</h3>\n      <ul className=\"color_item_custom-list\">\n        {Object.keys(colors).map((key) => (\n          <li\n            key={key}\n            className=\"color_item_custom-item\"\n          >\n            <div\n              className=\"color_item_custom-bg\"\n              style={{\n                background: colors[key],\n              }}\n            />\n            <div>\n              <Typography>{key}</Typography>\n              <Typography\n                color=\"gray-9\"\n                variant=\"b3\"\n              >\n                {colors[key]}\n              </Typography>\n            </div>\n          </li>\n        ))}\n      </ul>\n    </div>\n  );\n};\n\nexport const PalettePlaygroundExample = () => {\n  const [color, setColor] = React.useState<string>(colorsTheme.primary.primary);\n  const palette = colorsTheme.generateColorPalette('custom', color);\n\n  const contrastColorRatio = new Color(color).getContrastRatio(defaultThemeLight.color.white);\n\n  const handleChange = (event: React.ChangeEvent<HTMLInputElement>) => {\n    setColor(event.target.value);\n  };\n\n  return (\n    <>\n      <div className=\"color_item_custom-picker\">\n        <input\n          type=\"color\"\n          defaultValue={color}\n          className=\"color_item_custom-picker_input\"\n          onChange={handleChange}\n        />\n        <h4\n          style={{\n            color:\n              contrastColorRatio > contrastThreshold\n                ? defaultThemeLight.color.white\n                : defaultThemeLight.color.black,\n          }}\n          className=\"color_item_custom-picker_text\"\n        >\n          {color}\n        </h4>\n      </div>\n      <ColorItemExample\n        title=\"Result\"\n        colors={palette}\n      />\n    </>\n  );\n};\n"
+      }
+    }
+  }
+}

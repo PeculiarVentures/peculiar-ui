@@ -1,0 +1,212 @@
+{
+  "components": {
+    "components-alert": {
+      "id": "components-alert",
+      "path": "./src/Alert/alert.stories.tsx",
+      "name": "Alert",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Alert",
+        "exportName": "Alert",
+        "filePath": "src/Alert/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The content of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IAlertOwnProps",
+              "fileName": "src/Alert/alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IAlertOwnProps",
+                "fileName": "src/Alert/alert.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The className of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IAlertOwnProps",
+              "fileName": "src/Alert/alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IAlertOwnProps",
+                "fileName": "src/Alert/alert.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"wrong\" | \"attention\" | \"success\" | \"pending\"",
+              "value": [
+                {
+                  "value": "\"wrong\""
+                },
+                {
+                  "value": "\"attention\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"pending\""
+                }
+              ]
+            },
+            "description": "The type of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IAlertOwnProps",
+              "fileName": "src/Alert/alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IAlertOwnProps",
+                "fileName": "src/Alert/alert.tsx"
+              }
+            ]
+          },
+          "disableIcon": {
+            "name": "disableIcon",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the start icon will be hidden.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "IAlertOwnProps",
+              "fileName": "src/Alert/alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IAlertOwnProps",
+                "fileName": "src/Alert/alert.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Callback fired when the component requests to be closed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IAlertOwnProps",
+              "fileName": "src/Alert/alert.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IAlertOwnProps",
+                "fileName": "src/Alert/alert.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "The content of the component.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The className of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "The type of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"wrong\" | \"attention\" | \"success\" | \"pending\"",
+            "name": "enum",
+            "value": [
+              "wrong",
+              "attention",
+              "success",
+              "pending"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"wrong\" | \"attention\" | \"success\" | \"pending\""
+            }
+          }
+        },
+        "disableIcon": {
+          "name": "disableIcon",
+          "description": "If `true`, the start icon will be hidden.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "Callback fired when the component requests to be closed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

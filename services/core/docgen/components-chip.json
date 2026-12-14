@@ -1,0 +1,430 @@
+{
+  "components": {
+    "components-chip": {
+      "id": "components-chip",
+      "path": "./src/Chip/chip.stories.tsx",
+      "name": "Chip",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Chip",
+        "exportName": "Chip",
+        "filePath": "src/Chip/index.ts",
+        "props": {
+          "component": {
+            "name": "component",
+            "required": true,
+            "type": {
+              "name": "ElementType<any, keyof IntrinsicElements>"
+            },
+            "description": "The component used for the root node.\nEither a string to use a HTML element or a component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IOverridableComponent",
+              "fileName": "src/OverridableComponent.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/OverridableComponent.ts"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The content of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IChipOwnProps",
+              "fileName": "src/Chip/chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IChipOwnProps",
+                "fileName": "src/Chip/chip.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the chip will be disabled.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "IChipOwnProps",
+              "fileName": "src/Chip/chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IChipOwnProps",
+                "fileName": "src/Chip/chip.tsx"
+              }
+            ]
+          },
+          "deleteIcon": {
+            "name": "deleteIcon",
+            "required": false,
+            "type": {
+              "name": "ElementType<any, keyof IntrinsicElements>"
+            },
+            "description": "Override the default delete icon element. Shown only if `onDelete` is set.",
+            "defaultValue": {
+              "value": "(props) => (\n  <svg\n    {...props}\n    xmlns=\"http://www.w3.org/2000/svg\"\n    fill=\"none\"\n    viewBox=\"0 0 20 20\"\n    width=\"20px\"\n    height=\"20px\"\n  >\n    <path\n      fillRule=\"evenodd\"\n      clipRule=\"evenodd\"\n      d=\"m10.913 10 3.628 3.627a.433.433 0 0 1 0 .609l-.305.305a.431.431 0 0 1-.61 0L10 10.914 6.373 14.54a.432.432 0 0 1-.61 0l-.304-.305a.432.432 0 0 1 0-.609L9.087 10 5.459 6.373a.432.432 0 0 1 0-.609l.304-.305a.432.432 0 0 1 .61 0L10 9.086l3.627-3.627a.431.431 0 0 1 .609 0l.305.305a.433.433 0 0 1 0 .609L10.913 10Z\"\n      fill=\"currentColor\"\n    />\n  </svg>\n)"
+            },
+            "parent": {
+              "name": "IChipOwnProps",
+              "fileName": "src/Chip/chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IChipOwnProps",
+                "fileName": "src/Chip/chip.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"contained\" | \"outlined\"",
+              "value": [
+                {
+                  "value": "\"contained\""
+                },
+                {
+                  "value": "\"outlined\""
+                }
+              ]
+            },
+            "description": "The variant to use.",
+            "defaultValue": {
+              "value": "'contained'"
+            },
+            "parent": {
+              "name": "IChipOwnProps",
+              "fileName": "src/Chip/chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IChipOwnProps",
+                "fileName": "src/Chip/chip.tsx"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"secondary\" | \"wrong\" | \"default\"",
+              "value": [
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"wrong\""
+                },
+                {
+                  "value": "\"default\""
+                }
+              ]
+            },
+            "description": "The color of the component.",
+            "defaultValue": {
+              "value": "'secondary'"
+            },
+            "parent": {
+              "name": "IChipOwnProps",
+              "fileName": "src/Chip/chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IChipOwnProps",
+                "fileName": "src/Chip/chip.tsx"
+              }
+            ]
+          },
+          "startContent": {
+            "name": "startContent",
+            "required": false,
+            "type": {
+              "name": "ReactElement<any, string | JSXElementConstructor<any>>"
+            },
+            "description": "Element placed before the children.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IChipOwnProps",
+              "fileName": "src/Chip/chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IChipOwnProps",
+                "fileName": "src/Chip/chip.tsx"
+              }
+            ]
+          },
+          "onDelete": {
+            "name": "onDelete",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<HTMLElement>"
+            },
+            "description": "Callback function fired when the delete icon is clicked. If set, the delete icon will be shown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IChipOwnProps",
+              "fileName": "src/Chip/chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IChipOwnProps",
+                "fileName": "src/Chip/chip.tsx"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<HTMLElement>"
+            },
+            "description": "Callback function fired when the component is clicked. If set, the component will be clickable.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IChipOwnProps",
+              "fileName": "src/Chip/chip.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IChipOwnProps",
+                "fileName": "src/Chip/chip.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The className of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICommonProps",
+              "fileName": "src/OverridableComponent.ts"
+            },
+            "declarations": [
+              {
+                "name": "ICommonProps",
+                "fileName": "src/OverridableComponent.ts"
+              }
+            ]
+          },
+          "data-testid": {
+            "name": "data-testid",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICommonProps",
+              "fileName": "src/OverridableComponent.ts"
+            },
+            "declarations": [
+              {
+                "name": "ICommonProps",
+                "fileName": "src/OverridableComponent.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "component": {
+          "name": "component",
+          "description": "The component used for the root node.\nEither a string to use a HTML element or a component.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ElementType<any, keyof IntrinsicElements>"
+          },
+          "table": {
+            "type": {
+              "summary": "ElementType<any, keyof IntrinsicElements>"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The content of the component.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "If `true`, the chip will be disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "deleteIcon": {
+          "name": "deleteIcon",
+          "description": "Override the default delete icon element. Shown only if `onDelete` is set.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ElementType<any, keyof IntrinsicElements>"
+          },
+          "table": {
+            "type": {
+              "summary": "ElementType<any, keyof IntrinsicElements>"
+            },
+            "defaultValue": {
+              "summary": "element",
+              "detail": "(props) => (\n  <svg\n    {...props}\n    xmlns=\"http://www.w3.org/2000/svg\"\n    fill=\"none\"\n    viewBox=\"0 0 20 20\"\n    width=\"20px\"\n    height=\"20px\"\n  >\n    <path\n      fillRule=\"evenodd\"\n      clipRule=\"evenodd\"\n      d=\"m10.913 10 3.628 3.627a.433.433 0 0 1 0 .609l-.305.305a.431.431 0 0 1-.61 0L10 10.914 6.373 14.54a.432.432 0 0 1-.61 0l-.304-.305a.432.432 0 0 1 0-.609L9.087 10 5.459 6.373a.432.432 0 0 1 0-.609l.304-.305a.432.432 0 0 1 .61 0L10 9.086l3.627-3.627a.431.431 0 0 1 .609 0l.305.305a.433.433 0 0 1 0 .609L10.913 10Z\"\n      fill=\"currentColor\"\n    />\n  </svg>\n)"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "The variant to use.",
+          "type": {
+            "required": false,
+            "raw": "\"contained\" | \"outlined\"",
+            "name": "enum",
+            "value": [
+              "contained",
+              "outlined"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"contained\" | \"outlined\""
+            },
+            "defaultValue": {
+              "summary": "'contained'"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"secondary\" | \"wrong\" | \"default\"",
+            "name": "enum",
+            "value": [
+              "secondary",
+              "wrong",
+              "default"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"secondary\" | \"wrong\" | \"default\""
+            },
+            "defaultValue": {
+              "summary": "'secondary'"
+            }
+          }
+        },
+        "startContent": {
+          "name": "startContent",
+          "description": "Element placed before the children.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactElement<any, string | JSXElementConstructor<any>>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<any, string | JSXElementConstructor<any>>"
+            }
+          }
+        },
+        "onDelete": {
+          "name": "onDelete",
+          "description": "Callback function fired when the delete icon is clicked. If set, the delete icon will be shown.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<HTMLElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<HTMLElement>"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "Callback function fired when the component is clicked. If set, the component will be clickable.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<HTMLElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<HTMLElement>"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The className of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

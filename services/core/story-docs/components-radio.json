@@ -1,0 +1,30 @@
+{
+  "components": {
+    "components-radio": {
+      "id": "components-radio",
+      "name": "Radio",
+      "path": "./src/Radio/radio.stories.tsx",
+      "import": "import { Radio } from '@peculiar/react-components';",
+      "stories": {
+        "components-radio--playground": {
+          "id": "components-radio--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <Radio />;",
+          "template": [
+            "const Playground = () => <Radio",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

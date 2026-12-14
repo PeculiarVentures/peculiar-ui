@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-usemediaquery--docs": {
+      "id": "hooks-usemediaquery--docs",
+      "name": "hooks-usemediaquery--docs",
+      "docs": {
+        "hooks-usemediaquery--docs": {
+          "id": "hooks-usemediaquery--docs",
+          "name": "Docs",
+          "path": "./src/hooks/use_media_query.mdx",
+          "title": "Hooks/useMediaQuery",
+          "content": "import { Meta, Canvas } from '@storybook/addon-docs/blocks';\nimport * as Stories from './use_media_query.stories';\n\n<Meta title=\"Hooks/useMediaQuery\" />\n\n## Overview\n\nReact hook that tracks state of a CSS media query.\n\n## Usage\n\n```jsx\nimport { useMediaQuery } from '@peculiar/react-components';\n\nconst Demo = () => {\n  const isWide = useMediaQuery('(min-width: 480px)');\n\n  return <div>Screen is wide: {isWide ? 'Yes' : 'No'}</div>;\n};\n```\n\n## Demo\n\n<Canvas of={Stories.DemoExample} />\n",
+          "summary": "## Overview React hook that tracks state of a CSS media query. ## Usage ```jsx const Demo ..."
+        }
+      }
+    }
+  }
+}

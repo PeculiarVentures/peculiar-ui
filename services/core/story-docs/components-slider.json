@@ -1,0 +1,30 @@
+{
+  "components": {
+    "components-slider": {
+      "id": "components-slider",
+      "name": "Slider",
+      "path": "./src/Slider/slider.stories.tsx",
+      "import": "import { Slider } from '@peculiar/react-components';",
+      "stories": {
+        "components-slider--playground": {
+          "id": "components-slider--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <Slider />;",
+          "template": [
+            "const Playground = () => <Slider",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

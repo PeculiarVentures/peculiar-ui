@@ -1,0 +1,17 @@
+{
+  "components": {
+    "hooks-usetoast": {
+      "id": "hooks-usetoast",
+      "path": "./src/Toast/use_toast.stories.tsx",
+      "name": "useToast",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "useToast",
+        "exportName": "useToast",
+        "filePath": "src/Toast/index.ts",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

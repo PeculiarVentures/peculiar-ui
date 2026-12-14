@@ -1,0 +1,85 @@
+{
+  "components": {
+    "components-portal": {
+      "id": "components-portal",
+      "path": "./src/Portal/portal.stories.tsx",
+      "name": "Portal",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Portal",
+        "exportName": "Portal",
+        "filePath": "src/Portal/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The content of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IBaseProps",
+              "fileName": "src/Portal/portal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IBaseProps",
+                "fileName": "src/Portal/portal.tsx"
+              }
+            ]
+          },
+          "container": {
+            "name": "container",
+            "required": false,
+            "type": {
+              "name": "Element | (() => Element)"
+            },
+            "description": "A HTML element, component instance, or function that returns either.\nThe `container` will have the portal children appended to it.\nBy default, it uses the body of the top-level document object,\nso it's simply `document.body` most of the time.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IBaseProps",
+              "fileName": "src/Portal/portal.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IBaseProps",
+                "fileName": "src/Portal/portal.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "The content of the component.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "container": {
+          "name": "container",
+          "description": "A HTML element, component instance, or function that returns either.\nThe `container` will have the portal children appended to it.\nBy default, it uses the body of the top-level document object,\nso it's simply `document.body` most of the time.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Element | (() => Element)"
+          },
+          "table": {
+            "type": {
+              "summary": "Element | (() => Element)"
+            }
+          }
+        }
+      }
+    }
+  }
+}

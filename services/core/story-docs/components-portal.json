@@ -1,0 +1,39 @@
+{
+  "components": {
+    "components-portal": {
+      "id": "components-portal",
+      "name": "Portal",
+      "path": "./src/Portal/portal.stories.tsx",
+      "import": "import { Portal } from '@peculiar/react-components';",
+      "stories": {
+        "components-portal--playground": {
+          "id": "components-portal--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Portal>\n    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n  </Portal>\n);",
+          "template": [
+            "const Playground = () => (\n  <Portal",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur",
+              "space": "\n    "
+            },
+            "\n  </Portal>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

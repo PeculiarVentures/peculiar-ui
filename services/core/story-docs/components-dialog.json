@@ -1,0 +1,39 @@
+{
+  "components": {
+    "components-dialog": {
+      "id": "components-dialog",
+      "name": "Dialog",
+      "path": "./src/Dialog/dialog.stories.tsx",
+      "import": "import { Button, Dialog, DialogActions, DialogContent, DialogTitle, TextField } from '@peculiar/react-components';",
+      "stories": {
+        "components-dialog--playground": {
+          "id": "components-dialog--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Dialog>\n    <>\n      <DialogTitle>Sign in</DialogTitle>\n      <DialogContent>\n        <div>\n          <TextField\n            label=\"Email\"\n            type=\"email\"\n            id=\"email\"\n          />\n        </div>\n        <div>\n          <TextField\n            label=\"Password\"\n            type=\"password\"\n            id=\"password\"\n          />\n        </div>\n      </DialogContent>\n      <DialogActions>\n        <Button>Cancel</Button>\n        <Button\n          variant=\"contained\"\n          color=\"secondary\"\n        >\n          Send\n        </Button>\n      </DialogActions>\n    </>\n  </Dialog>\n);",
+          "template": [
+            "const Playground = () => (\n  <Dialog",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <DialogTitle>Sign in</DialogTitle>\n      <DialogContent>\n        <div>\n          <TextField\n            label=\"Email\"\n            type=\"email\"\n            id=\"email\"\n          />\n        </div>\n        <div>\n          <TextField\n            label=\"Password\"\n            type=\"password\"\n            id=\"password\"\n          />\n        </div>\n      </DialogContent>\n      <DialogActions>\n        <Button>Cancel</Button>\n        <Button\n          variant=\"contained\"\n          color=\"secondary\"\n        >\n          Send\n        </Button>\n      </DialogActions>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Dialog>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

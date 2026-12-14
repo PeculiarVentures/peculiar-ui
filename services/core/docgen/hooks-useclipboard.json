@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-useclipboard": {
+      "id": "hooks-useclipboard",
+      "path": "./src/hooks/use_clipboard.stories.tsx",
+      "name": "useClipboard",
+      "description": "React hook to copy content to clipboard.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "useClipboard",
+        "exportName": "useClipboard",
+        "filePath": "src/hooks/index.ts",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

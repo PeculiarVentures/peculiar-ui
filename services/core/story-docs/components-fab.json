@@ -1,0 +1,38 @@
+{
+  "components": {
+    "components-fab": {
+      "id": "components-fab",
+      "name": "Fab",
+      "path": "./src/Fab/fab.stories.tsx",
+      "import": "import { Fab, PlusIcon } from '@peculiar/react-components';",
+      "stories": {
+        "components-fab--playground": {
+          "id": "components-fab--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <Fab><PlusIcon /></Fab>;",
+          "template": [
+            "const Playground = () => <Fab",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "<PlusIcon />"
+            },
+            "</Fab>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

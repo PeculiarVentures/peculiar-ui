@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-usetoast": {
+      "id": "hooks-usetoast",
+      "name": "useToast",
+      "path": "./src/Toast/use_toast.stories.tsx",
+      "import": "import { ToastProvider, useToast } from '@peculiar/react-components';",
+      "stories": {
+        "hooks-usetoast--demo-example": {
+          "id": "hooks-usetoast--demo-example",
+          "name": "Demo Example",
+          "snippet": "const DemoExample = () => (\n  <ToastProvider maxToasts={4}>\n    <ToastStatusExample />\n  </ToastProvider>\n);",
+          "template": [
+            "const DemoExample = () => (\n  <ToastProvider maxToasts={4}>\n    <ToastStatusExample />\n  </ToastProvider>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

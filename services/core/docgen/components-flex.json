@@ -1,0 +1,372 @@
+{
+  "components": {
+    "components-flex": {
+      "id": "components-flex",
+      "path": "./src/Flex/flex.stories.tsx",
+      "name": "FlexContainer",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FlexContainer",
+        "exportName": "FlexContainer",
+        "filePath": "src/Flex/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The content of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IFlexContainerOwnProps",
+              "fileName": "src/Flex/flex_container.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IFlexContainerOwnProps",
+                "fileName": "src/Flex/flex_container.tsx"
+              }
+            ]
+          },
+          "direction": {
+            "name": "direction",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"-moz-initial\" | \"inherit\" | \"initial\" | \"revert\" | \"revert-layer\" | \"unset\" | \"column\" | \"column-reverse\" | \"row\" | \"row-reverse\"",
+              "value": [
+                {
+                  "value": "\"-moz-initial\""
+                },
+                {
+                  "value": "\"inherit\""
+                },
+                {
+                  "value": "\"initial\""
+                },
+                {
+                  "value": "\"revert\""
+                },
+                {
+                  "value": "\"revert-layer\""
+                },
+                {
+                  "value": "\"unset\""
+                },
+                {
+                  "value": "\"column\""
+                },
+                {
+                  "value": "\"column-reverse\""
+                },
+                {
+                  "value": "\"row\""
+                },
+                {
+                  "value": "\"row-reverse\""
+                }
+              ]
+            },
+            "description": "Defines the `flex-direction` style property.",
+            "defaultValue": {
+              "value": "'row'"
+            },
+            "parent": {
+              "name": "IFlexContainerOwnProps",
+              "fileName": "src/Flex/flex_container.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IFlexContainerOwnProps",
+                "fileName": "src/Flex/flex_container.tsx"
+              }
+            ]
+          },
+          "wrap": {
+            "name": "wrap",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"-moz-initial\" | \"inherit\" | \"initial\" | \"revert\" | \"revert-layer\" | \"unset\" | \"nowrap\" | \"wrap\" | \"wrap-reverse\"",
+              "value": [
+                {
+                  "value": "\"-moz-initial\""
+                },
+                {
+                  "value": "\"inherit\""
+                },
+                {
+                  "value": "\"initial\""
+                },
+                {
+                  "value": "\"revert\""
+                },
+                {
+                  "value": "\"revert-layer\""
+                },
+                {
+                  "value": "\"unset\""
+                },
+                {
+                  "value": "\"nowrap\""
+                },
+                {
+                  "value": "\"wrap\""
+                },
+                {
+                  "value": "\"wrap-reverse\""
+                }
+              ]
+            },
+            "description": "Defines the `flex-wrap` style property.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IFlexContainerOwnProps",
+              "fileName": "src/Flex/flex_container.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IFlexContainerOwnProps",
+                "fileName": "src/Flex/flex_container.tsx"
+              }
+            ]
+          },
+          "gap": {
+            "name": "gap",
+            "required": false,
+            "type": {
+              "name": "string | number"
+            },
+            "description": "Defines the `gap` style property.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IFlexContainerOwnProps",
+              "fileName": "src/Flex/flex_container.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IFlexContainerOwnProps",
+                "fileName": "src/Flex/flex_container.tsx"
+              }
+            ]
+          },
+          "align": {
+            "name": "align",
+            "required": false,
+            "type": {
+              "name": "AlignItems"
+            },
+            "description": "Defines the `align-items` style property.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IFlexContainerOwnProps",
+              "fileName": "src/Flex/flex_container.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IFlexContainerOwnProps",
+                "fileName": "src/Flex/flex_container.tsx"
+              }
+            ]
+          },
+          "justify": {
+            "name": "justify",
+            "required": false,
+            "type": {
+              "name": "JustifyContent"
+            },
+            "description": "Defines the `justify-content` style property.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IFlexContainerOwnProps",
+              "fileName": "src/Flex/flex_container.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IFlexContainerOwnProps",
+                "fileName": "src/Flex/flex_container.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The className of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICommonProps",
+              "fileName": "src/OverridableComponent.ts"
+            },
+            "declarations": [
+              {
+                "name": "ICommonProps",
+                "fileName": "src/OverridableComponent.ts"
+              }
+            ]
+          },
+          "data-testid": {
+            "name": "data-testid",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICommonProps",
+              "fileName": "src/OverridableComponent.ts"
+            },
+            "declarations": [
+              {
+                "name": "ICommonProps",
+                "fileName": "src/OverridableComponent.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "The content of the component.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "direction": {
+          "name": "direction",
+          "description": "Defines the `flex-direction` style property.",
+          "type": {
+            "required": false,
+            "raw": "\"-moz-initial\" | \"inherit\" | \"initial\" | \"revert\" | \"revert-layer\" | \"unset\" | \"column\" | \"column-reverse\" | \"row\" | \"row-reverse\"",
+            "name": "enum",
+            "value": [
+              "-moz-initial",
+              "inherit",
+              "initial",
+              "revert",
+              "revert-layer",
+              "unset",
+              "column",
+              "column-reverse",
+              "row",
+              "row-reverse"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"-moz-initial\" | \"inherit\" | \"initial\" | \"revert\" | \"revert-layer\" | \"unset\" | \"column\" | \"column-reverse\" | \"row\" | \"row-reverse\""
+            },
+            "defaultValue": {
+              "summary": "'row'"
+            }
+          }
+        },
+        "wrap": {
+          "name": "wrap",
+          "description": "Defines the `flex-wrap` style property.",
+          "type": {
+            "required": false,
+            "raw": "\"-moz-initial\" | \"inherit\" | \"initial\" | \"revert\" | \"revert-layer\" | \"unset\" | \"nowrap\" | \"wrap\" | \"wrap-reverse\"",
+            "name": "enum",
+            "value": [
+              "-moz-initial",
+              "inherit",
+              "initial",
+              "revert",
+              "revert-layer",
+              "unset",
+              "nowrap",
+              "wrap",
+              "wrap-reverse"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"-moz-initial\" | \"inherit\" | \"initial\" | \"revert\" | \"revert-layer\" | \"unset\" | \"nowrap\" | \"wrap\" | \"wrap-reverse\""
+            }
+          }
+        },
+        "gap": {
+          "name": "gap",
+          "description": "Defines the `gap` style property.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number"
+            }
+          }
+        },
+        "align": {
+          "name": "align",
+          "description": "Defines the `align-items` style property.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "AlignItems"
+          },
+          "table": {
+            "type": {
+              "summary": "AlignItems"
+            }
+          }
+        },
+        "justify": {
+          "name": "justify",
+          "description": "Defines the `justify-content` style property.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "JustifyContent"
+          },
+          "table": {
+            "type": {
+              "summary": "JustifyContent"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The className of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

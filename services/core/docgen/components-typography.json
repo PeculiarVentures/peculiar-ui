@@ -1,0 +1,582 @@
+{
+  "components": {
+    "components-typography": {
+      "id": "components-typography",
+      "path": "./src/Typography/typography.stories.tsx",
+      "name": "Typography",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Typography",
+        "exportName": "Typography",
+        "filePath": "src/Typography/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The content of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ITypographyOwnProps",
+              "fileName": "src/Typography/typography.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITypographyOwnProps",
+                "fileName": "src/Typography/typography.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"s1\" | \"s2\" | \"b1\" | \"b2\" | \"b3\" | \"btn1\" | \"btn2\" | \"c1\" | \"c2\"",
+              "value": [
+                {
+                  "value": "\"h1\""
+                },
+                {
+                  "value": "\"h2\""
+                },
+                {
+                  "value": "\"h3\""
+                },
+                {
+                  "value": "\"h4\""
+                },
+                {
+                  "value": "\"h5\""
+                },
+                {
+                  "value": "\"s1\""
+                },
+                {
+                  "value": "\"s2\""
+                },
+                {
+                  "value": "\"b1\""
+                },
+                {
+                  "value": "\"b2\""
+                },
+                {
+                  "value": "\"b3\""
+                },
+                {
+                  "value": "\"btn1\""
+                },
+                {
+                  "value": "\"btn2\""
+                },
+                {
+                  "value": "\"c1\""
+                },
+                {
+                  "value": "\"c2\""
+                }
+              ]
+            },
+            "description": "The variant to use.",
+            "defaultValue": {
+              "value": "'b1'"
+            },
+            "parent": {
+              "name": "ITypographyOwnProps",
+              "fileName": "src/Typography/typography.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITypographyOwnProps",
+                "fileName": "src/Typography/typography.tsx"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary-tint-5\" | \"primary-tint-4\" | \"primary-tint-3\" | \"primary-tint-2\" | \"primary-tint-1\" | \"primary\" | \"primary-shade-1\" | \"primary-shade-2\" | \"primary-shade-3\" | \"primary-shade-4\" | \"primary-shade-5\" | \"primary-contrast\" | \"secondary-tint-5\" | \"secondary-tint-4\" | \"secondary-tint-3\" | \"secondary-tint-2\" | \"secondary-tint-1\" | \"secondary\" | \"secondary-shade-1\" | \"secondary-shade-2\" | \"secondary-shade-3\" | \"secondary-shade-4\" | \"secondary-shade-5\" | \"secondary-contrast\" | \"wrong-tint-5\" | \"wrong-tint-4\" | \"wrong-tint-3\" | \"wrong-tint-2\" | \"wrong-tint-1\" | \"wrong\" | \"wrong-shade-1\" | \"wrong-shade-2\" | \"wrong-shade-3\" | \"wrong-shade-4\" | \"wrong-shade-5\" | \"wrong-contrast\" | \"attention-tint-5\" | \"attention-tint-4\" | \"attention-tint-3\" | \"attention-tint-2\" | \"attention-tint-1\" | \"attention\" | \"attention-shade-1\" | \"attention-shade-2\" | \"attention-shade-3\" | \"attention-shade-4\" | \"attention-shade-5\" | \"success-tint-5\" | \"success-tint-4\" | \"success-tint-3\" | \"success-tint-2\" | \"success-tint-1\" | \"success\" | \"success-shade-1\" | \"success-shade-2\" | \"success-shade-3\" | \"success-shade-4\" | \"success-shade-5\" | \"black\" | \"gray-10\" | \"gray-9\" | \"gray-8\" | \"gray-7\" | \"gray-6\" | \"gray-5\" | \"gray-4\" | \"gray-3\" | \"gray-2\" | \"gray-1\" | \"white\" | \"extra-1\" | \"extra-2\" | \"inherit\"",
+              "value": [
+                {
+                  "value": "\"primary-tint-5\""
+                },
+                {
+                  "value": "\"primary-tint-4\""
+                },
+                {
+                  "value": "\"primary-tint-3\""
+                },
+                {
+                  "value": "\"primary-tint-2\""
+                },
+                {
+                  "value": "\"primary-tint-1\""
+                },
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"primary-shade-1\""
+                },
+                {
+                  "value": "\"primary-shade-2\""
+                },
+                {
+                  "value": "\"primary-shade-3\""
+                },
+                {
+                  "value": "\"primary-shade-4\""
+                },
+                {
+                  "value": "\"primary-shade-5\""
+                },
+                {
+                  "value": "\"primary-contrast\""
+                },
+                {
+                  "value": "\"secondary-tint-5\""
+                },
+                {
+                  "value": "\"secondary-tint-4\""
+                },
+                {
+                  "value": "\"secondary-tint-3\""
+                },
+                {
+                  "value": "\"secondary-tint-2\""
+                },
+                {
+                  "value": "\"secondary-tint-1\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"secondary-shade-1\""
+                },
+                {
+                  "value": "\"secondary-shade-2\""
+                },
+                {
+                  "value": "\"secondary-shade-3\""
+                },
+                {
+                  "value": "\"secondary-shade-4\""
+                },
+                {
+                  "value": "\"secondary-shade-5\""
+                },
+                {
+                  "value": "\"secondary-contrast\""
+                },
+                {
+                  "value": "\"wrong-tint-5\""
+                },
+                {
+                  "value": "\"wrong-tint-4\""
+                },
+                {
+                  "value": "\"wrong-tint-3\""
+                },
+                {
+                  "value": "\"wrong-tint-2\""
+                },
+                {
+                  "value": "\"wrong-tint-1\""
+                },
+                {
+                  "value": "\"wrong\""
+                },
+                {
+                  "value": "\"wrong-shade-1\""
+                },
+                {
+                  "value": "\"wrong-shade-2\""
+                },
+                {
+                  "value": "\"wrong-shade-3\""
+                },
+                {
+                  "value": "\"wrong-shade-4\""
+                },
+                {
+                  "value": "\"wrong-shade-5\""
+                },
+                {
+                  "value": "\"wrong-contrast\""
+                },
+                {
+                  "value": "\"attention-tint-5\""
+                },
+                {
+                  "value": "\"attention-tint-4\""
+                },
+                {
+                  "value": "\"attention-tint-3\""
+                },
+                {
+                  "value": "\"attention-tint-2\""
+                },
+                {
+                  "value": "\"attention-tint-1\""
+                },
+                {
+                  "value": "\"attention\""
+                },
+                {
+                  "value": "\"attention-shade-1\""
+                },
+                {
+                  "value": "\"attention-shade-2\""
+                },
+                {
+                  "value": "\"attention-shade-3\""
+                },
+                {
+                  "value": "\"attention-shade-4\""
+                },
+                {
+                  "value": "\"attention-shade-5\""
+                },
+                {
+                  "value": "\"success-tint-5\""
+                },
+                {
+                  "value": "\"success-tint-4\""
+                },
+                {
+                  "value": "\"success-tint-3\""
+                },
+                {
+                  "value": "\"success-tint-2\""
+                },
+                {
+                  "value": "\"success-tint-1\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"success-shade-1\""
+                },
+                {
+                  "value": "\"success-shade-2\""
+                },
+                {
+                  "value": "\"success-shade-3\""
+                },
+                {
+                  "value": "\"success-shade-4\""
+                },
+                {
+                  "value": "\"success-shade-5\""
+                },
+                {
+                  "value": "\"black\""
+                },
+                {
+                  "value": "\"gray-10\""
+                },
+                {
+                  "value": "\"gray-9\""
+                },
+                {
+                  "value": "\"gray-8\""
+                },
+                {
+                  "value": "\"gray-7\""
+                },
+                {
+                  "value": "\"gray-6\""
+                },
+                {
+                  "value": "\"gray-5\""
+                },
+                {
+                  "value": "\"gray-4\""
+                },
+                {
+                  "value": "\"gray-3\""
+                },
+                {
+                  "value": "\"gray-2\""
+                },
+                {
+                  "value": "\"gray-1\""
+                },
+                {
+                  "value": "\"white\""
+                },
+                {
+                  "value": "\"extra-1\""
+                },
+                {
+                  "value": "\"extra-2\""
+                },
+                {
+                  "value": "\"inherit\""
+                }
+              ]
+            },
+            "description": "The color of the component.",
+            "defaultValue": {
+              "value": "'black'"
+            },
+            "parent": {
+              "name": "ITypographyOwnProps",
+              "fileName": "src/Typography/typography.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITypographyOwnProps",
+                "fileName": "src/Typography/typography.tsx"
+              }
+            ]
+          },
+          "noWrap": {
+            "name": "noWrap",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the text will not wrap, but instead will truncate with a text overflow ellipsis.\nNote that text overflow can only happen with block or inline-block level elements\n(the element needs to have a width in order to overflow).",
+            "defaultValue": null,
+            "parent": {
+              "name": "ITypographyOwnProps",
+              "fileName": "src/Typography/typography.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITypographyOwnProps",
+                "fileName": "src/Typography/typography.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The className of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICommonProps",
+              "fileName": "src/OverridableComponent.ts"
+            },
+            "declarations": [
+              {
+                "name": "ICommonProps",
+                "fileName": "src/OverridableComponent.ts"
+              }
+            ]
+          },
+          "data-testid": {
+            "name": "data-testid",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICommonProps",
+              "fileName": "src/OverridableComponent.ts"
+            },
+            "declarations": [
+              {
+                "name": "ICommonProps",
+                "fileName": "src/OverridableComponent.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "The content of the component.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "The variant to use.",
+          "type": {
+            "required": false,
+            "raw": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"s1\" | \"s2\" | \"b1\" | \"b2\" | \"b3\" | \"btn1\" | \"btn2\" | \"c1\" | \"c2\"",
+            "name": "enum",
+            "value": [
+              "h1",
+              "h2",
+              "h3",
+              "h4",
+              "h5",
+              "s1",
+              "s2",
+              "b1",
+              "b2",
+              "b3",
+              "btn1",
+              "btn2",
+              "c1",
+              "c2"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"h1\" | \"h2\" | \"h3\" | \"h4\" | \"h5\" | \"s1\" | \"s2\" | \"b1\" | \"b2\" | \"b3\" | \"btn1\" | \"btn2\" | \"c1\" | \"c2\""
+            },
+            "defaultValue": {
+              "summary": "'b1'"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"primary-tint-5\" | \"primary-tint-4\" | \"primary-tint-3\" | \"primary-tint-2\" | \"primary-tint-1\" | \"primary\" | \"primary-shade-1\" | \"primary-shade-2\" | \"primary-shade-3\" | \"primary-shade-4\" | \"primary-shade-5\" | \"primary-contrast\" | \"secondary-tint-5\" | \"secondary-tint-4\" | \"secondary-tint-3\" | \"secondary-tint-2\" | \"secondary-tint-1\" | \"secondary\" | \"secondary-shade-1\" | \"secondary-shade-2\" | \"secondary-shade-3\" | \"secondary-shade-4\" | \"secondary-shade-5\" | \"secondary-contrast\" | \"wrong-tint-5\" | \"wrong-tint-4\" | \"wrong-tint-3\" | \"wrong-tint-2\" | \"wrong-tint-1\" | \"wrong\" | \"wrong-shade-1\" | \"wrong-shade-2\" | \"wrong-shade-3\" | \"wrong-shade-4\" | \"wrong-shade-5\" | \"wrong-contrast\" | \"attention-tint-5\" | \"attention-tint-4\" | \"attention-tint-3\" | \"attention-tint-2\" | \"attention-tint-1\" | \"attention\" | \"attention-shade-1\" | \"attention-shade-2\" | \"attention-shade-3\" | \"attention-shade-4\" | \"attention-shade-5\" | \"success-tint-5\" | \"success-tint-4\" | \"success-tint-3\" | \"success-tint-2\" | \"success-tint-1\" | \"success\" | \"success-shade-1\" | \"success-shade-2\" | \"success-shade-3\" | \"success-shade-4\" | \"success-shade-5\" | \"black\" | \"gray-10\" | \"gray-9\" | \"gray-8\" | \"gray-7\" | \"gray-6\" | \"gray-5\" | \"gray-4\" | \"gray-3\" | \"gray-2\" | \"gray-1\" | \"white\" | \"extra-1\" | \"extra-2\" | \"inherit\"",
+            "name": "enum",
+            "value": [
+              "primary-tint-5",
+              "primary-tint-4",
+              "primary-tint-3",
+              "primary-tint-2",
+              "primary-tint-1",
+              "primary",
+              "primary-shade-1",
+              "primary-shade-2",
+              "primary-shade-3",
+              "primary-shade-4",
+              "primary-shade-5",
+              "primary-contrast",
+              "secondary-tint-5",
+              "secondary-tint-4",
+              "secondary-tint-3",
+              "secondary-tint-2",
+              "secondary-tint-1",
+              "secondary",
+              "secondary-shade-1",
+              "secondary-shade-2",
+              "secondary-shade-3",
+              "secondary-shade-4",
+              "secondary-shade-5",
+              "secondary-contrast",
+              "wrong-tint-5",
+              "wrong-tint-4",
+              "wrong-tint-3",
+              "wrong-tint-2",
+              "wrong-tint-1",
+              "wrong",
+              "wrong-shade-1",
+              "wrong-shade-2",
+              "wrong-shade-3",
+              "wrong-shade-4",
+              "wrong-shade-5",
+              "wrong-contrast",
+              "attention-tint-5",
+              "attention-tint-4",
+              "attention-tint-3",
+              "attention-tint-2",
+              "attention-tint-1",
+              "attention",
+              "attention-shade-1",
+              "attention-shade-2",
+              "attention-shade-3",
+              "attention-shade-4",
+              "attention-shade-5",
+              "success-tint-5",
+              "success-tint-4",
+              "success-tint-3",
+              "success-tint-2",
+              "success-tint-1",
+              "success",
+              "success-shade-1",
+              "success-shade-2",
+              "success-shade-3",
+              "success-shade-4",
+              "success-shade-5",
+              "black",
+              "gray-10",
+              "gray-9",
+              "gray-8",
+              "gray-7",
+              "gray-6",
+              "gray-5",
+              "gray-4",
+              "gray-3",
+              "gray-2",
+              "gray-1",
+              "white",
+              "extra-1",
+              "extra-2",
+              "inherit"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary-tint-5\" | \"primary-tint-4\" | \"primary-tint-3\" | \"primary-tint-2\" | \"primary-tint-1\" | \"primary\" | \"primary-shade-1\" | \"primary-shade-2\" | \"primary-shade-3\" | \"primary-shade-4\" | \"primary-shade-5\" | \"primary-contrast\" | \"secondary-tint-5\" | \"secondary-tint-4\" | \"secondary-tint-3\" | \"secondary-tint-2\" | \"secondary-tint-1\" | \"secondary\" | \"secondary-shade-1\" | \"secondary-shade-2\" | \"secondary-shade-3\" | \"secondary-shade-4\" | \"secondary-shade-5\" | \"secondary-contrast\" | \"wrong-tint-5\" | \"wrong-tint-4\" | \"wrong-tint-3\" | \"wrong-tint-2\" | \"wrong-tint-1\" | \"wrong\" | \"wrong-shade-1\" | \"wrong-shade-2\" | \"wrong-shade-3\" | \"wrong-shade-4\" | \"wrong-shade-5\" | \"wrong-contrast\" | \"attention-tint-5\" | \"attention-tint-4\" | \"attention-tint-3\" | \"attention-tint-2\" | \"attention-tint-1\" | \"attention\" | \"attention-shade-1\" | \"attention-shade-2\" | \"attention-shade-3\" | \"attention-shade-4\" | \"attention-shade-5\" | \"success-tint-5\" | \"success-tint-4\" | \"success-tint-3\" | \"success-tint-2\" | \"success-tint-1\" | \"success\" | \"success-shade-1\" | \"success-shade-2\" | \"success-shade-3\" | \"success-shade-4\" | \"success-shade-5\" | \"black\" | \"gray-10\" | \"gray-9\" | \"gray-8\" | \"gray-7\" | \"gray-6\" | \"gray-5\" | \"gray-4\" | \"gray-3\" | \"gray-2\" | \"gray-1\" | \"white\" | \"extra-1\" | \"extra-2\" | \"inherit\""
+            },
+            "defaultValue": {
+              "summary": "'black'"
+            }
+          }
+        },
+        "noWrap": {
+          "name": "noWrap",
+          "description": "If `true`, the text will not wrap, but instead will truncate with a text overflow ellipsis.\nNote that text overflow can only happen with block or inline-block level elements\n(the element needs to have a width in order to overflow).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The className of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

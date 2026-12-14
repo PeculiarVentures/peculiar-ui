@@ -1,0 +1,46 @@
+{
+  "components": {
+    "components-menu": {
+      "id": "components-menu",
+      "name": "Menu",
+      "path": "./src/Menu/menu.stories.tsx",
+      "import": "import { Button, Menu, PlusIcon } from '@peculiar/react-components';",
+      "stories": {
+        "components-menu--playground": {
+          "id": "components-menu--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Menu\n    options={[\n      {\n        label: 'Print',\n        disabled: true,\n        onClick: () => console.log('print'),\n      },\n      {\n        label: 'Save to my profile',\n        startIcon: <PlusIcon />,\n      },\n      'divider',\n      {\n        label: 'Options',\n        subOptions: [\n          {\n            label: 'Full screen',\n            onClick: () => console.log('full screen'),\n          },\n          {\n            label: 'Search',\n            onClick: () => console.log('search'),\n          },\n          {\n            label: 'Previous',\n            onClick: () => console.log('previous'),\n          },\n          {\n            label: 'Next',\n            onClick: () => console.log('next'),\n          },\n        ],\n      },\n    ]}\n  >\n    <Button>+</Button>\n  </Menu>\n);",
+          "template": [
+            "const Playground = () => (\n  <Menu",
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      {\n        label: 'Print',\n        disabled: true,\n        onClick: () => console.log('print'),\n      },\n      {\n        label: 'Save to my profile',\n        startIcon: <PlusIcon />,\n      },\n      'divider',\n      {\n        label: 'Options',\n        subOptions: [\n          {\n            label: 'Full screen',\n            onClick: () => console.log('full screen'),\n          },\n          {\n            label: 'Search',\n            onClick: () => console.log('search'),\n          },\n          {\n            label: 'Previous',\n            onClick: () => console.log('previous'),\n          },\n          {\n            label: 'Next',\n            onClick: () => console.log('next'),\n          },\n        ],\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "options",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Button>+</Button>",
+              "space": "\n    "
+            },
+            "\n  </Menu>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

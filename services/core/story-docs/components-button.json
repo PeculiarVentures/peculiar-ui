@@ -1,0 +1,118 @@
+{
+  "components": {
+    "components-button": {
+      "id": "components-button",
+      "name": "Button",
+      "path": "./src/Button/button.stories.tsx",
+      "import": "import { Button, CloseIcon, PlusIcon } from '@peculiar/react-components';",
+      "stories": {
+        "components-button--playground": {
+          "id": "components-button--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <Button>Action</Button>;",
+          "template": [
+            "const Playground = () => <Button",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Action"
+            },
+            "</Button>;"
+          ]
+        },
+        "components-button--text-example": {
+          "id": "components-button--text-example",
+          "name": "Text Example",
+          "snippet": "const TextExample = () => (\n  <>\n    <Button>Text</Button>\n    <Button disabled>Disabled</Button>\n  </>\n);",
+          "template": [
+            "const TextExample = () => (\n  <>\n    <Button>Text</Button>\n    <Button disabled>Disabled</Button>\n  </>\n);"
+          ]
+        },
+        "components-button--contained-example": {
+          "id": "components-button--contained-example",
+          "name": "Contained Example",
+          "snippet": "const ContainedExample = () => (\n  <>\n    <Button variant=\"contained\">Contained</Button>\n    <Button\n      variant=\"contained\"\n      disabled\n    >\n      Disabled\n    </Button>\n  </>\n);",
+          "template": [
+            "const ContainedExample = () => (\n  <>\n    <Button variant=\"contained\">Contained</Button>\n    <Button\n      variant=\"contained\"\n      disabled\n    >\n      Disabled\n    </Button>\n  </>\n);"
+          ]
+        },
+        "components-button--outlined-example": {
+          "id": "components-button--outlined-example",
+          "name": "Outlined Example",
+          "snippet": "const OutlinedExample = () => (\n  <>\n    <Button variant=\"outlined\">Outlined</Button>\n    <Button\n      variant=\"outlined\"\n      disabled\n    >\n      Disabled\n    </Button>\n  </>\n);",
+          "template": [
+            "const OutlinedExample = () => (\n  <>\n    <Button variant=\"outlined\">Outlined</Button>\n    <Button\n      variant=\"outlined\"\n      disabled\n    >\n      Disabled\n    </Button>\n  </>\n);"
+          ]
+        },
+        "components-button--size-example": {
+          "id": "components-button--size-example",
+          "name": "Size Example",
+          "snippet": "const SizeExample = () => (\n  <>\n    <Button\n      variant=\"contained\"\n      size=\"small\"\n    >\n      Small\n    </Button>\n    <Button\n      variant=\"contained\"\n      size=\"medium\"\n    >\n      Medium\n    </Button>\n    <Button\n      variant=\"contained\"\n      size=\"large\"\n    >\n      Large\n    </Button>\n  </>\n);",
+          "template": [
+            "const SizeExample = () => (\n  <>\n    <Button\n      variant=\"contained\"\n      size=\"small\"\n    >\n      Small\n    </Button>\n    <Button\n      variant=\"contained\"\n      size=\"medium\"\n    >\n      Medium\n    </Button>\n    <Button\n      variant=\"contained\"\n      size=\"large\"\n    >\n      Large\n    </Button>\n  </>\n);"
+          ]
+        },
+        "components-button--default-color-example": {
+          "id": "components-button--default-color-example",
+          "name": "Default Color Example",
+          "snippet": "const DefaultColorExample = () => (\n  <>\n    <Button>Text</Button>\n    <Button variant=\"contained\">Contained</Button>\n    <Button variant=\"outlined\">Outlined</Button>\n  </>\n);",
+          "template": [
+            "const DefaultColorExample = () => (\n  <>\n    <Button>Text</Button>\n    <Button variant=\"contained\">Contained</Button>\n    <Button variant=\"outlined\">Outlined</Button>\n  </>\n);"
+          ]
+        },
+        "components-button--primary-color-example": {
+          "id": "components-button--primary-color-example",
+          "name": "Primary Color Example",
+          "snippet": "const PrimaryColorExample = () => (\n  <>\n    <Button color=\"primary\">Text</Button>\n    <Button\n      color=\"primary\"\n      variant=\"contained\"\n    >\n      Contained\n    </Button>\n    <Button\n      color=\"primary\"\n      variant=\"outlined\"\n    >\n      Outlined\n    </Button>\n  </>\n);",
+          "template": [
+            "const PrimaryColorExample = () => (\n  <>\n    <Button color=\"primary\">Text</Button>\n    <Button\n      color=\"primary\"\n      variant=\"contained\"\n    >\n      Contained\n    </Button>\n    <Button\n      color=\"primary\"\n      variant=\"outlined\"\n    >\n      Outlined\n    </Button>\n  </>\n);"
+          ]
+        },
+        "components-button--secondary-color-example": {
+          "id": "components-button--secondary-color-example",
+          "name": "Secondary Color Example",
+          "snippet": "const SecondaryColorExample = () => (\n  <>\n    <Button color=\"secondary\">Text</Button>\n    <Button\n      color=\"secondary\"\n      variant=\"contained\"\n    >\n      Contained\n    </Button>\n    <Button\n      color=\"secondary\"\n      variant=\"outlined\"\n    >\n      Outlined\n    </Button>\n  </>\n);",
+          "template": [
+            "const SecondaryColorExample = () => (\n  <>\n    <Button color=\"secondary\">Text</Button>\n    <Button\n      color=\"secondary\"\n      variant=\"contained\"\n    >\n      Contained\n    </Button>\n    <Button\n      color=\"secondary\"\n      variant=\"outlined\"\n    >\n      Outlined\n    </Button>\n  </>\n);"
+          ]
+        },
+        "components-button--wrong-color-example": {
+          "id": "components-button--wrong-color-example",
+          "name": "Wrong Color Example",
+          "snippet": "const WrongColorExample = () => (\n  <>\n    <Button color=\"wrong\">Text</Button>\n    <Button\n      color=\"wrong\"\n      variant=\"contained\"\n    >\n      Contained\n    </Button>\n    <Button\n      color=\"wrong\"\n      variant=\"outlined\"\n    >\n      Outlined\n    </Button>\n  </>\n);",
+          "template": [
+            "const WrongColorExample = () => (\n  <>\n    <Button color=\"wrong\">Text</Button>\n    <Button\n      color=\"wrong\"\n      variant=\"contained\"\n    >\n      Contained\n    </Button>\n    <Button\n      color=\"wrong\"\n      variant=\"outlined\"\n    >\n      Outlined\n    </Button>\n  </>\n);"
+          ]
+        },
+        "components-button--white-color-example": {
+          "id": "components-button--white-color-example",
+          "name": "White Color Example",
+          "snippet": "const WhiteColorExample = () => (\n  <>\n    <Button color=\"white\">Text</Button>\n    <Button\n      color=\"white\"\n      variant=\"contained\"\n    >\n      Contained\n    </Button>\n    <Button\n      color=\"white\"\n      variant=\"outlined\"\n    >\n      Outlined\n    </Button>\n  </>\n);",
+          "template": [
+            "const WhiteColorExample = () => (\n  <>\n    <Button color=\"white\">Text</Button>\n    <Button\n      color=\"white\"\n      variant=\"contained\"\n    >\n      Contained\n    </Button>\n    <Button\n      color=\"white\"\n      variant=\"outlined\"\n    >\n      Outlined\n    </Button>\n  </>\n);"
+          ]
+        },
+        "components-button--icon-example": {
+          "id": "components-button--icon-example",
+          "name": "Icon Example",
+          "snippet": "const IconExample = () => (\n  <>\n    <Button\n      color=\"primary\"\n      variant=\"outlined\"\n      startIcon={<PlusIcon />}\n    >\n      Add\n    </Button>\n    <Button\n      color=\"wrong\"\n      variant=\"contained\"\n      endIcon={<CloseIcon />}\n    >\n      Remove\n    </Button>\n  </>\n);",
+          "template": [
+            "const IconExample = () => (\n  <>\n    <Button\n      color=\"primary\"\n      variant=\"outlined\"\n      startIcon={<PlusIcon />}\n    >\n      Add\n    </Button>\n    <Button\n      color=\"wrong\"\n      variant=\"contained\"\n      endIcon={<CloseIcon />}\n    >\n      Remove\n    </Button>\n  </>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

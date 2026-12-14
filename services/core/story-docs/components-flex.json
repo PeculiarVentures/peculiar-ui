@@ -1,0 +1,63 @@
+{
+  "components": {
+    "components-flex": {
+      "id": "components-flex",
+      "name": "FlexContainer",
+      "path": "./src/Flex/flex.stories.tsx",
+      "import": "import { Flex, FlexContainer } from '@peculiar/react-components';",
+      "stories": {
+        "components-flex--playground": {
+          "id": "components-flex--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <FlexContainer>\n    <>\n      <Flex>1</Flex>\n      <Flex>2</Flex>\n      <Flex>3</Flex>\n    </>\n  </FlexContainer>\n);",
+          "template": [
+            "const Playground = () => (\n  <FlexContainer",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Flex>1</Flex>\n      <Flex>2</Flex>\n      <Flex>3</Flex>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </FlexContainer>\n);"
+          ]
+        },
+        "components-flex--auto-layout-example": {
+          "id": "components-flex--auto-layout-example",
+          "name": "Auto Layout Example",
+          "snippet": "const AutoLayoutExample = () => (\n  <FlexContainer gap={20}>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-8\"\n      style={{\n        width: '60%',\n      }}\n    >\n      size=60%\n    </Flex>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n  </FlexContainer>\n);",
+          "template": [
+            "const AutoLayoutExample = () => (\n  <FlexContainer gap={20}>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-8\"\n      style={{\n        width: '60%',\n      }}\n    >\n      size=60%\n    </Flex>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n  </FlexContainer>\n);"
+          ]
+        },
+        "components-flex--variable-width-example": {
+          "id": "components-flex--variable-width-example",
+          "name": "Variable Width Example",
+          "snippet": "const VariableWidthExample = () => (\n  <FlexContainer gap={20}>\n    <Flex\n      size=\"auto\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=auto\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-8\"\n      style={{\n        width: '60%',\n      }}\n    >\n      size=60%\n    </Flex>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n  </FlexContainer>\n);",
+          "template": [
+            "const VariableWidthExample = () => (\n  <FlexContainer gap={20}>\n    <Flex\n      size=\"auto\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=auto\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-8\"\n      style={{\n        width: '60%',\n      }}\n    >\n      size=60%\n    </Flex>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n  </FlexContainer>\n);"
+          ]
+        },
+        "components-flex--column-example": {
+          "id": "components-flex--column-example",
+          "name": "Column Example",
+          "snippet": "const ColumnExample = () => (\n  <FlexContainer\n    gap={10}\n    direction=\"column\"\n  >\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      1\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      2\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      3\n    </Flex>\n  </FlexContainer>\n);",
+          "template": [
+            "const ColumnExample = () => (\n  <FlexContainer\n    gap={10}\n    direction=\"column\"\n  >\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      1\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      2\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      3\n    </Flex>\n  </FlexContainer>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

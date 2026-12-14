@@ -1,0 +1,157 @@
+{
+  "components": {
+    "components-tabs": {
+      "id": "components-tabs",
+      "path": "./src/Tabs/tabs.stories.tsx",
+      "name": "Tabs",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tabs",
+        "exportName": "Tabs",
+        "filePath": "src/Tabs/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactElement<TTabProps, IOverridableComponent<ITabTypeMap<object, \"button\">>>[] & ReactNode"
+            },
+            "description": "The content of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ITabsOwnProps",
+              "fileName": "src/Tabs/tabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITabsOwnProps",
+                "fileName": "src/Tabs/tabs.tsx"
+              },
+              {
+                "name": "DOMAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "The value of the currently selected `Tab`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ITabsOwnProps",
+              "fileName": "src/Tabs/tabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITabsOwnProps",
+                "fileName": "src/Tabs/tabs.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The className of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ITabsOwnProps",
+              "fileName": "src/Tabs/tabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITabsOwnProps",
+                "fileName": "src/Tabs/tabs.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(event: MouseEvent<HTMLButtonElement, MouseEvent>, value: string) => void"
+            },
+            "description": "Callback fired when the value changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ITabsOwnProps",
+              "fileName": "src/Tabs/tabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ITabsOwnProps",
+                "fileName": "src/Tabs/tabs.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "The content of the component.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactElement<TTabProps, IOverridableComponent<ITabTypeMap<object, \"button\">>>[] & ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<TTabProps, IOverridableComponent<ITabTypeMap<object, \"button\">>>[] & ReactNode"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The value of the currently selected `Tab`.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The className of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Callback fired when the value changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: MouseEvent<HTMLButtonElement, MouseEvent>, value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: MouseEvent<HTMLButtonElement, MouseEvent>, value: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

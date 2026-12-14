@@ -1,0 +1,18 @@
+{
+  "components": {
+    "installation--docs": {
+      "id": "installation--docs",
+      "name": "installation--docs",
+      "docs": {
+        "installation--docs": {
+          "id": "installation--docs",
+          "name": "Docs",
+          "path": "./src/installation.mdx",
+          "title": "Installation",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\n\n<Meta title=\"Installation\" />\n\n# Installation\n\nTo install `@peculiar/react-components` in your project, you will need to run the\nfollowing command using [npm](https://www.npmjs.com/):\n\n```bash\nnpm i @peculiar/react-components\n```\n\nIf you prefer [Yarn](https://yarnpkg.com/en/), use the following command instead:\n\n```bash\nyarn add @peculiar/react-components\n```\n\nAfter installing, you need to set up the ThemeProvider at the root of your application. This can be either in your `index.jsx`, `index.tsx` or `App.jsx` depending on the framework you use.\n\n```tsx\nimport { Button, ThemeProvider } from '@peculiar/react-components';\n\nfunction App() {\n  return (\n    <ThemeProvider>\n      <Button>Action</Button>\n    </ThemeProvider>\n  );\n}\n```\n",
+          "summary": "# Installation To install `@peculiar/react-components` in your project, you will need to r..."
+        }
+      }
+    }
+  }
+}

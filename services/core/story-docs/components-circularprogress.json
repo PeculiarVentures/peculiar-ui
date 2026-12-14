@@ -1,0 +1,30 @@
+{
+  "components": {
+    "components-circularprogress": {
+      "id": "components-circularprogress",
+      "name": "CircularProgress",
+      "path": "./src/CircularProgress/circular_progress.stories.tsx",
+      "import": "import { CircularProgress } from '@peculiar/react-components';",
+      "stories": {
+        "components-circularprogress--playground": {
+          "id": "components-circularprogress--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => <CircularProgress />;",
+          "template": [
+            "const Playground = () => <CircularProgress",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

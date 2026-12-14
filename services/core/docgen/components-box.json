@@ -1,0 +1,1002 @@
+{
+  "components": {
+    "components-box": {
+      "id": "components-box",
+      "path": "./src/Box/box.stories.tsx",
+      "name": "Box",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Box",
+        "exportName": "Box",
+        "filePath": "src/Box/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The content of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "IBoxOwnProps",
+              "fileName": "src/Box/box.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IBoxOwnProps",
+                "fileName": "src/Box/box.tsx"
+              }
+            ]
+          },
+          "background": {
+            "name": "background",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary-tint-5\" | \"primary-tint-4\" | \"primary-tint-3\" | \"primary-tint-2\" | \"primary-tint-1\" | \"primary\" | \"primary-shade-1\" | \"primary-shade-2\" | \"primary-shade-3\" | \"primary-shade-4\" | \"primary-shade-5\" | \"primary-contrast\" | \"secondary-tint-5\" | \"secondary-tint-4\" | \"secondary-tint-3\" | \"secondary-tint-2\" | \"secondary-tint-1\" | \"secondary\" | \"secondary-shade-1\" | \"secondary-shade-2\" | \"secondary-shade-3\" | \"secondary-shade-4\" | \"secondary-shade-5\" | \"secondary-contrast\" | \"wrong-tint-5\" | \"wrong-tint-4\" | \"wrong-tint-3\" | \"wrong-tint-2\" | \"wrong-tint-1\" | \"wrong\" | \"wrong-shade-1\" | \"wrong-shade-2\" | \"wrong-shade-3\" | \"wrong-shade-4\" | \"wrong-shade-5\" | \"wrong-contrast\" | \"attention-tint-5\" | \"attention-tint-4\" | \"attention-tint-3\" | \"attention-tint-2\" | \"attention-tint-1\" | \"attention\" | \"attention-shade-1\" | \"attention-shade-2\" | \"attention-shade-3\" | \"attention-shade-4\" | \"attention-shade-5\" | \"success-tint-5\" | \"success-tint-4\" | \"success-tint-3\" | \"success-tint-2\" | \"success-tint-1\" | \"success\" | \"success-shade-1\" | \"success-shade-2\" | \"success-shade-3\" | \"success-shade-4\" | \"success-shade-5\" | \"black\" | \"gray-10\" | \"gray-9\" | \"gray-8\" | \"gray-7\" | \"gray-6\" | \"gray-5\" | \"gray-4\" | \"gray-3\" | \"gray-2\" | \"gray-1\" | \"white\" | \"extra-1\" | \"extra-2\"",
+              "value": [
+                {
+                  "value": "\"primary-tint-5\""
+                },
+                {
+                  "value": "\"primary-tint-4\""
+                },
+                {
+                  "value": "\"primary-tint-3\""
+                },
+                {
+                  "value": "\"primary-tint-2\""
+                },
+                {
+                  "value": "\"primary-tint-1\""
+                },
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"primary-shade-1\""
+                },
+                {
+                  "value": "\"primary-shade-2\""
+                },
+                {
+                  "value": "\"primary-shade-3\""
+                },
+                {
+                  "value": "\"primary-shade-4\""
+                },
+                {
+                  "value": "\"primary-shade-5\""
+                },
+                {
+                  "value": "\"primary-contrast\""
+                },
+                {
+                  "value": "\"secondary-tint-5\""
+                },
+                {
+                  "value": "\"secondary-tint-4\""
+                },
+                {
+                  "value": "\"secondary-tint-3\""
+                },
+                {
+                  "value": "\"secondary-tint-2\""
+                },
+                {
+                  "value": "\"secondary-tint-1\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"secondary-shade-1\""
+                },
+                {
+                  "value": "\"secondary-shade-2\""
+                },
+                {
+                  "value": "\"secondary-shade-3\""
+                },
+                {
+                  "value": "\"secondary-shade-4\""
+                },
+                {
+                  "value": "\"secondary-shade-5\""
+                },
+                {
+                  "value": "\"secondary-contrast\""
+                },
+                {
+                  "value": "\"wrong-tint-5\""
+                },
+                {
+                  "value": "\"wrong-tint-4\""
+                },
+                {
+                  "value": "\"wrong-tint-3\""
+                },
+                {
+                  "value": "\"wrong-tint-2\""
+                },
+                {
+                  "value": "\"wrong-tint-1\""
+                },
+                {
+                  "value": "\"wrong\""
+                },
+                {
+                  "value": "\"wrong-shade-1\""
+                },
+                {
+                  "value": "\"wrong-shade-2\""
+                },
+                {
+                  "value": "\"wrong-shade-3\""
+                },
+                {
+                  "value": "\"wrong-shade-4\""
+                },
+                {
+                  "value": "\"wrong-shade-5\""
+                },
+                {
+                  "value": "\"wrong-contrast\""
+                },
+                {
+                  "value": "\"attention-tint-5\""
+                },
+                {
+                  "value": "\"attention-tint-4\""
+                },
+                {
+                  "value": "\"attention-tint-3\""
+                },
+                {
+                  "value": "\"attention-tint-2\""
+                },
+                {
+                  "value": "\"attention-tint-1\""
+                },
+                {
+                  "value": "\"attention\""
+                },
+                {
+                  "value": "\"attention-shade-1\""
+                },
+                {
+                  "value": "\"attention-shade-2\""
+                },
+                {
+                  "value": "\"attention-shade-3\""
+                },
+                {
+                  "value": "\"attention-shade-4\""
+                },
+                {
+                  "value": "\"attention-shade-5\""
+                },
+                {
+                  "value": "\"success-tint-5\""
+                },
+                {
+                  "value": "\"success-tint-4\""
+                },
+                {
+                  "value": "\"success-tint-3\""
+                },
+                {
+                  "value": "\"success-tint-2\""
+                },
+                {
+                  "value": "\"success-tint-1\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"success-shade-1\""
+                },
+                {
+                  "value": "\"success-shade-2\""
+                },
+                {
+                  "value": "\"success-shade-3\""
+                },
+                {
+                  "value": "\"success-shade-4\""
+                },
+                {
+                  "value": "\"success-shade-5\""
+                },
+                {
+                  "value": "\"black\""
+                },
+                {
+                  "value": "\"gray-10\""
+                },
+                {
+                  "value": "\"gray-9\""
+                },
+                {
+                  "value": "\"gray-8\""
+                },
+                {
+                  "value": "\"gray-7\""
+                },
+                {
+                  "value": "\"gray-6\""
+                },
+                {
+                  "value": "\"gray-5\""
+                },
+                {
+                  "value": "\"gray-4\""
+                },
+                {
+                  "value": "\"gray-3\""
+                },
+                {
+                  "value": "\"gray-2\""
+                },
+                {
+                  "value": "\"gray-1\""
+                },
+                {
+                  "value": "\"white\""
+                },
+                {
+                  "value": "\"extra-1\""
+                },
+                {
+                  "value": "\"extra-2\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IBoxOwnProps",
+              "fileName": "src/Box/box.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IBoxOwnProps",
+                "fileName": "src/Box/box.tsx"
+              }
+            ]
+          },
+          "borderColor": {
+            "name": "borderColor",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary-tint-5\" | \"primary-tint-4\" | \"primary-tint-3\" | \"primary-tint-2\" | \"primary-tint-1\" | \"primary\" | \"primary-shade-1\" | \"primary-shade-2\" | \"primary-shade-3\" | \"primary-shade-4\" | \"primary-shade-5\" | \"primary-contrast\" | \"secondary-tint-5\" | \"secondary-tint-4\" | \"secondary-tint-3\" | \"secondary-tint-2\" | \"secondary-tint-1\" | \"secondary\" | \"secondary-shade-1\" | \"secondary-shade-2\" | \"secondary-shade-3\" | \"secondary-shade-4\" | \"secondary-shade-5\" | \"secondary-contrast\" | \"wrong-tint-5\" | \"wrong-tint-4\" | \"wrong-tint-3\" | \"wrong-tint-2\" | \"wrong-tint-1\" | \"wrong\" | \"wrong-shade-1\" | \"wrong-shade-2\" | \"wrong-shade-3\" | \"wrong-shade-4\" | \"wrong-shade-5\" | \"wrong-contrast\" | \"attention-tint-5\" | \"attention-tint-4\" | \"attention-tint-3\" | \"attention-tint-2\" | \"attention-tint-1\" | \"attention\" | \"attention-shade-1\" | \"attention-shade-2\" | \"attention-shade-3\" | \"attention-shade-4\" | \"attention-shade-5\" | \"success-tint-5\" | \"success-tint-4\" | \"success-tint-3\" | \"success-tint-2\" | \"success-tint-1\" | \"success\" | \"success-shade-1\" | \"success-shade-2\" | \"success-shade-3\" | \"success-shade-4\" | \"success-shade-5\" | \"black\" | \"gray-10\" | \"gray-9\" | \"gray-8\" | \"gray-7\" | \"gray-6\" | \"gray-5\" | \"gray-4\" | \"gray-3\" | \"gray-2\" | \"gray-1\" | \"white\" | \"extra-1\" | \"extra-2\"",
+              "value": [
+                {
+                  "value": "\"primary-tint-5\""
+                },
+                {
+                  "value": "\"primary-tint-4\""
+                },
+                {
+                  "value": "\"primary-tint-3\""
+                },
+                {
+                  "value": "\"primary-tint-2\""
+                },
+                {
+                  "value": "\"primary-tint-1\""
+                },
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"primary-shade-1\""
+                },
+                {
+                  "value": "\"primary-shade-2\""
+                },
+                {
+                  "value": "\"primary-shade-3\""
+                },
+                {
+                  "value": "\"primary-shade-4\""
+                },
+                {
+                  "value": "\"primary-shade-5\""
+                },
+                {
+                  "value": "\"primary-contrast\""
+                },
+                {
+                  "value": "\"secondary-tint-5\""
+                },
+                {
+                  "value": "\"secondary-tint-4\""
+                },
+                {
+                  "value": "\"secondary-tint-3\""
+                },
+                {
+                  "value": "\"secondary-tint-2\""
+                },
+                {
+                  "value": "\"secondary-tint-1\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"secondary-shade-1\""
+                },
+                {
+                  "value": "\"secondary-shade-2\""
+                },
+                {
+                  "value": "\"secondary-shade-3\""
+                },
+                {
+                  "value": "\"secondary-shade-4\""
+                },
+                {
+                  "value": "\"secondary-shade-5\""
+                },
+                {
+                  "value": "\"secondary-contrast\""
+                },
+                {
+                  "value": "\"wrong-tint-5\""
+                },
+                {
+                  "value": "\"wrong-tint-4\""
+                },
+                {
+                  "value": "\"wrong-tint-3\""
+                },
+                {
+                  "value": "\"wrong-tint-2\""
+                },
+                {
+                  "value": "\"wrong-tint-1\""
+                },
+                {
+                  "value": "\"wrong\""
+                },
+                {
+                  "value": "\"wrong-shade-1\""
+                },
+                {
+                  "value": "\"wrong-shade-2\""
+                },
+                {
+                  "value": "\"wrong-shade-3\""
+                },
+                {
+                  "value": "\"wrong-shade-4\""
+                },
+                {
+                  "value": "\"wrong-shade-5\""
+                },
+                {
+                  "value": "\"wrong-contrast\""
+                },
+                {
+                  "value": "\"attention-tint-5\""
+                },
+                {
+                  "value": "\"attention-tint-4\""
+                },
+                {
+                  "value": "\"attention-tint-3\""
+                },
+                {
+                  "value": "\"attention-tint-2\""
+                },
+                {
+                  "value": "\"attention-tint-1\""
+                },
+                {
+                  "value": "\"attention\""
+                },
+                {
+                  "value": "\"attention-shade-1\""
+                },
+                {
+                  "value": "\"attention-shade-2\""
+                },
+                {
+                  "value": "\"attention-shade-3\""
+                },
+                {
+                  "value": "\"attention-shade-4\""
+                },
+                {
+                  "value": "\"attention-shade-5\""
+                },
+                {
+                  "value": "\"success-tint-5\""
+                },
+                {
+                  "value": "\"success-tint-4\""
+                },
+                {
+                  "value": "\"success-tint-3\""
+                },
+                {
+                  "value": "\"success-tint-2\""
+                },
+                {
+                  "value": "\"success-tint-1\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"success-shade-1\""
+                },
+                {
+                  "value": "\"success-shade-2\""
+                },
+                {
+                  "value": "\"success-shade-3\""
+                },
+                {
+                  "value": "\"success-shade-4\""
+                },
+                {
+                  "value": "\"success-shade-5\""
+                },
+                {
+                  "value": "\"black\""
+                },
+                {
+                  "value": "\"gray-10\""
+                },
+                {
+                  "value": "\"gray-9\""
+                },
+                {
+                  "value": "\"gray-8\""
+                },
+                {
+                  "value": "\"gray-7\""
+                },
+                {
+                  "value": "\"gray-6\""
+                },
+                {
+                  "value": "\"gray-5\""
+                },
+                {
+                  "value": "\"gray-4\""
+                },
+                {
+                  "value": "\"gray-3\""
+                },
+                {
+                  "value": "\"gray-2\""
+                },
+                {
+                  "value": "\"gray-1\""
+                },
+                {
+                  "value": "\"white\""
+                },
+                {
+                  "value": "\"extra-1\""
+                },
+                {
+                  "value": "\"extra-2\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IBoxOwnProps",
+              "fileName": "src/Box/box.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IBoxOwnProps",
+                "fileName": "src/Box/box.tsx"
+              }
+            ]
+          },
+          "borderWidth": {
+            "name": "borderWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IBoxOwnProps",
+              "fileName": "src/Box/box.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IBoxOwnProps",
+                "fileName": "src/Box/box.tsx"
+              }
+            ]
+          },
+          "borderStyle": {
+            "name": "borderStyle",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"solid\" | \"dashed\"",
+              "value": [
+                {
+                  "value": "\"solid\""
+                },
+                {
+                  "value": "\"dashed\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IBoxOwnProps",
+              "fileName": "src/Box/box.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IBoxOwnProps",
+                "fileName": "src/Box/box.tsx"
+              }
+            ]
+          },
+          "borderPosition": {
+            "name": "borderPosition",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\" | \"top\" | \"right\" | \"bottom\" | \"left\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                },
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"left\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IBoxOwnProps",
+              "fileName": "src/Box/box.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IBoxOwnProps",
+                "fileName": "src/Box/box.tsx"
+              }
+            ]
+          },
+          "borderRadius": {
+            "name": "borderRadius",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IBoxOwnProps",
+              "fileName": "src/Box/box.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IBoxOwnProps",
+                "fileName": "src/Box/box.tsx"
+              }
+            ]
+          },
+          "boxShadow": {
+            "name": "boxShadow",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"light-low\" | \"light-medium\" | \"light-hight\" | \"light-soft\" | \"dark-medium\" | \"dark-hight\"",
+              "value": [
+                {
+                  "value": "\"light-low\""
+                },
+                {
+                  "value": "\"light-medium\""
+                },
+                {
+                  "value": "\"light-hight\""
+                },
+                {
+                  "value": "\"light-soft\""
+                },
+                {
+                  "value": "\"dark-medium\""
+                },
+                {
+                  "value": "\"dark-hight\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "IBoxOwnProps",
+              "fileName": "src/Box/box.tsx"
+            },
+            "declarations": [
+              {
+                "name": "IBoxOwnProps",
+                "fileName": "src/Box/box.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The className of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICommonProps",
+              "fileName": "src/OverridableComponent.ts"
+            },
+            "declarations": [
+              {
+                "name": "ICommonProps",
+                "fileName": "src/OverridableComponent.ts"
+              }
+            ]
+          },
+          "data-testid": {
+            "name": "data-testid",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ICommonProps",
+              "fileName": "src/OverridableComponent.ts"
+            },
+            "declarations": [
+              {
+                "name": "ICommonProps",
+                "fileName": "src/OverridableComponent.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "The content of the component.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "background": {
+          "name": "background",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary-tint-5\" | \"primary-tint-4\" | \"primary-tint-3\" | \"primary-tint-2\" | \"primary-tint-1\" | \"primary\" | \"primary-shade-1\" | \"primary-shade-2\" | \"primary-shade-3\" | \"primary-shade-4\" | \"primary-shade-5\" | \"primary-contrast\" | \"secondary-tint-5\" | \"secondary-tint-4\" | \"secondary-tint-3\" | \"secondary-tint-2\" | \"secondary-tint-1\" | \"secondary\" | \"secondary-shade-1\" | \"secondary-shade-2\" | \"secondary-shade-3\" | \"secondary-shade-4\" | \"secondary-shade-5\" | \"secondary-contrast\" | \"wrong-tint-5\" | \"wrong-tint-4\" | \"wrong-tint-3\" | \"wrong-tint-2\" | \"wrong-tint-1\" | \"wrong\" | \"wrong-shade-1\" | \"wrong-shade-2\" | \"wrong-shade-3\" | \"wrong-shade-4\" | \"wrong-shade-5\" | \"wrong-contrast\" | \"attention-tint-5\" | \"attention-tint-4\" | \"attention-tint-3\" | \"attention-tint-2\" | \"attention-tint-1\" | \"attention\" | \"attention-shade-1\" | \"attention-shade-2\" | \"attention-shade-3\" | \"attention-shade-4\" | \"attention-shade-5\" | \"success-tint-5\" | \"success-tint-4\" | \"success-tint-3\" | \"success-tint-2\" | \"success-tint-1\" | \"success\" | \"success-shade-1\" | \"success-shade-2\" | \"success-shade-3\" | \"success-shade-4\" | \"success-shade-5\" | \"black\" | \"gray-10\" | \"gray-9\" | \"gray-8\" | \"gray-7\" | \"gray-6\" | \"gray-5\" | \"gray-4\" | \"gray-3\" | \"gray-2\" | \"gray-1\" | \"white\" | \"extra-1\" | \"extra-2\"",
+            "name": "enum",
+            "value": [
+              "primary-tint-5",
+              "primary-tint-4",
+              "primary-tint-3",
+              "primary-tint-2",
+              "primary-tint-1",
+              "primary",
+              "primary-shade-1",
+              "primary-shade-2",
+              "primary-shade-3",
+              "primary-shade-4",
+              "primary-shade-5",
+              "primary-contrast",
+              "secondary-tint-5",
+              "secondary-tint-4",
+              "secondary-tint-3",
+              "secondary-tint-2",
+              "secondary-tint-1",
+              "secondary",
+              "secondary-shade-1",
+              "secondary-shade-2",
+              "secondary-shade-3",
+              "secondary-shade-4",
+              "secondary-shade-5",
+              "secondary-contrast",
+              "wrong-tint-5",
+              "wrong-tint-4",
+              "wrong-tint-3",
+              "wrong-tint-2",
+              "wrong-tint-1",
+              "wrong",
+              "wrong-shade-1",
+              "wrong-shade-2",
+              "wrong-shade-3",
+              "wrong-shade-4",
+              "wrong-shade-5",
+              "wrong-contrast",
+              "attention-tint-5",
+              "attention-tint-4",
+              "attention-tint-3",
+              "attention-tint-2",
+              "attention-tint-1",
+              "attention",
+              "attention-shade-1",
+              "attention-shade-2",
+              "attention-shade-3",
+              "attention-shade-4",
+              "attention-shade-5",
+              "success-tint-5",
+              "success-tint-4",
+              "success-tint-3",
+              "success-tint-2",
+              "success-tint-1",
+              "success",
+              "success-shade-1",
+              "success-shade-2",
+              "success-shade-3",
+              "success-shade-4",
+              "success-shade-5",
+              "black",
+              "gray-10",
+              "gray-9",
+              "gray-8",
+              "gray-7",
+              "gray-6",
+              "gray-5",
+              "gray-4",
+              "gray-3",
+              "gray-2",
+              "gray-1",
+              "white",
+              "extra-1",
+              "extra-2"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary-tint-5\" | \"primary-tint-4\" | \"primary-tint-3\" | \"primary-tint-2\" | \"primary-tint-1\" | \"primary\" | \"primary-shade-1\" | \"primary-shade-2\" | \"primary-shade-3\" | \"primary-shade-4\" | \"primary-shade-5\" | \"primary-contrast\" | \"secondary-tint-5\" | \"secondary-tint-4\" | \"secondary-tint-3\" | \"secondary-tint-2\" | \"secondary-tint-1\" | \"secondary\" | \"secondary-shade-1\" | \"secondary-shade-2\" | \"secondary-shade-3\" | \"secondary-shade-4\" | \"secondary-shade-5\" | \"secondary-contrast\" | \"wrong-tint-5\" | \"wrong-tint-4\" | \"wrong-tint-3\" | \"wrong-tint-2\" | \"wrong-tint-1\" | \"wrong\" | \"wrong-shade-1\" | \"wrong-shade-2\" | \"wrong-shade-3\" | \"wrong-shade-4\" | \"wrong-shade-5\" | \"wrong-contrast\" | \"attention-tint-5\" | \"attention-tint-4\" | \"attention-tint-3\" | \"attention-tint-2\" | \"attention-tint-1\" | \"attention\" | \"attention-shade-1\" | \"attention-shade-2\" | \"attention-shade-3\" | \"attention-shade-4\" | \"attention-shade-5\" | \"success-tint-5\" | \"success-tint-4\" | \"success-tint-3\" | \"success-tint-2\" | \"success-tint-1\" | \"success\" | \"success-shade-1\" | \"success-shade-2\" | \"success-shade-3\" | \"success-shade-4\" | \"success-shade-5\" | \"black\" | \"gray-10\" | \"gray-9\" | \"gray-8\" | \"gray-7\" | \"gray-6\" | \"gray-5\" | \"gray-4\" | \"gray-3\" | \"gray-2\" | \"gray-1\" | \"white\" | \"extra-1\" | \"extra-2\""
+            }
+          }
+        },
+        "borderColor": {
+          "name": "borderColor",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"primary-tint-5\" | \"primary-tint-4\" | \"primary-tint-3\" | \"primary-tint-2\" | \"primary-tint-1\" | \"primary\" | \"primary-shade-1\" | \"primary-shade-2\" | \"primary-shade-3\" | \"primary-shade-4\" | \"primary-shade-5\" | \"primary-contrast\" | \"secondary-tint-5\" | \"secondary-tint-4\" | \"secondary-tint-3\" | \"secondary-tint-2\" | \"secondary-tint-1\" | \"secondary\" | \"secondary-shade-1\" | \"secondary-shade-2\" | \"secondary-shade-3\" | \"secondary-shade-4\" | \"secondary-shade-5\" | \"secondary-contrast\" | \"wrong-tint-5\" | \"wrong-tint-4\" | \"wrong-tint-3\" | \"wrong-tint-2\" | \"wrong-tint-1\" | \"wrong\" | \"wrong-shade-1\" | \"wrong-shade-2\" | \"wrong-shade-3\" | \"wrong-shade-4\" | \"wrong-shade-5\" | \"wrong-contrast\" | \"attention-tint-5\" | \"attention-tint-4\" | \"attention-tint-3\" | \"attention-tint-2\" | \"attention-tint-1\" | \"attention\" | \"attention-shade-1\" | \"attention-shade-2\" | \"attention-shade-3\" | \"attention-shade-4\" | \"attention-shade-5\" | \"success-tint-5\" | \"success-tint-4\" | \"success-tint-3\" | \"success-tint-2\" | \"success-tint-1\" | \"success\" | \"success-shade-1\" | \"success-shade-2\" | \"success-shade-3\" | \"success-shade-4\" | \"success-shade-5\" | \"black\" | \"gray-10\" | \"gray-9\" | \"gray-8\" | \"gray-7\" | \"gray-6\" | \"gray-5\" | \"gray-4\" | \"gray-3\" | \"gray-2\" | \"gray-1\" | \"white\" | \"extra-1\" | \"extra-2\"",
+            "name": "enum",
+            "value": [
+              "primary-tint-5",
+              "primary-tint-4",
+              "primary-tint-3",
+              "primary-tint-2",
+              "primary-tint-1",
+              "primary",
+              "primary-shade-1",
+              "primary-shade-2",
+              "primary-shade-3",
+              "primary-shade-4",
+              "primary-shade-5",
+              "primary-contrast",
+              "secondary-tint-5",
+              "secondary-tint-4",
+              "secondary-tint-3",
+              "secondary-tint-2",
+              "secondary-tint-1",
+              "secondary",
+              "secondary-shade-1",
+              "secondary-shade-2",
+              "secondary-shade-3",
+              "secondary-shade-4",
+              "secondary-shade-5",
+              "secondary-contrast",
+              "wrong-tint-5",
+              "wrong-tint-4",
+              "wrong-tint-3",
+              "wrong-tint-2",
+              "wrong-tint-1",
+              "wrong",
+              "wrong-shade-1",
+              "wrong-shade-2",
+              "wrong-shade-3",
+              "wrong-shade-4",
+              "wrong-shade-5",
+              "wrong-contrast",
+              "attention-tint-5",
+              "attention-tint-4",
+              "attention-tint-3",
+              "attention-tint-2",
+              "attention-tint-1",
+              "attention",
+              "attention-shade-1",
+              "attention-shade-2",
+              "attention-shade-3",
+              "attention-shade-4",
+              "attention-shade-5",
+              "success-tint-5",
+              "success-tint-4",
+              "success-tint-3",
+              "success-tint-2",
+              "success-tint-1",
+              "success",
+              "success-shade-1",
+              "success-shade-2",
+              "success-shade-3",
+              "success-shade-4",
+              "success-shade-5",
+              "black",
+              "gray-10",
+              "gray-9",
+              "gray-8",
+              "gray-7",
+              "gray-6",
+              "gray-5",
+              "gray-4",
+              "gray-3",
+              "gray-2",
+              "gray-1",
+              "white",
+              "extra-1",
+              "extra-2"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary-tint-5\" | \"primary-tint-4\" | \"primary-tint-3\" | \"primary-tint-2\" | \"primary-tint-1\" | \"primary\" | \"primary-shade-1\" | \"primary-shade-2\" | \"primary-shade-3\" | \"primary-shade-4\" | \"primary-shade-5\" | \"primary-contrast\" | \"secondary-tint-5\" | \"secondary-tint-4\" | \"secondary-tint-3\" | \"secondary-tint-2\" | \"secondary-tint-1\" | \"secondary\" | \"secondary-shade-1\" | \"secondary-shade-2\" | \"secondary-shade-3\" | \"secondary-shade-4\" | \"secondary-shade-5\" | \"secondary-contrast\" | \"wrong-tint-5\" | \"wrong-tint-4\" | \"wrong-tint-3\" | \"wrong-tint-2\" | \"wrong-tint-1\" | \"wrong\" | \"wrong-shade-1\" | \"wrong-shade-2\" | \"wrong-shade-3\" | \"wrong-shade-4\" | \"wrong-shade-5\" | \"wrong-contrast\" | \"attention-tint-5\" | \"attention-tint-4\" | \"attention-tint-3\" | \"attention-tint-2\" | \"attention-tint-1\" | \"attention\" | \"attention-shade-1\" | \"attention-shade-2\" | \"attention-shade-3\" | \"attention-shade-4\" | \"attention-shade-5\" | \"success-tint-5\" | \"success-tint-4\" | \"success-tint-3\" | \"success-tint-2\" | \"success-tint-1\" | \"success\" | \"success-shade-1\" | \"success-shade-2\" | \"success-shade-3\" | \"success-shade-4\" | \"success-shade-5\" | \"black\" | \"gray-10\" | \"gray-9\" | \"gray-8\" | \"gray-7\" | \"gray-6\" | \"gray-5\" | \"gray-4\" | \"gray-3\" | \"gray-2\" | \"gray-1\" | \"white\" | \"extra-1\" | \"extra-2\""
+            }
+          }
+        },
+        "borderWidth": {
+          "name": "borderWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "borderStyle": {
+          "name": "borderStyle",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"solid\" | \"dashed\"",
+            "name": "enum",
+            "value": [
+              "solid",
+              "dashed"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"solid\" | \"dashed\""
+            }
+          }
+        },
+        "borderPosition": {
+          "name": "borderPosition",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\" | \"top\" | \"right\" | \"bottom\" | \"left\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical",
+              "top",
+              "right",
+              "bottom",
+              "left"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\" | \"top\" | \"right\" | \"bottom\" | \"left\""
+            }
+          }
+        },
+        "borderRadius": {
+          "name": "borderRadius",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "boxShadow": {
+          "name": "boxShadow",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"light-low\" | \"light-medium\" | \"light-hight\" | \"light-soft\" | \"dark-medium\" | \"dark-hight\"",
+            "name": "enum",
+            "value": [
+              "light-low",
+              "light-medium",
+              "light-hight",
+              "light-soft",
+              "dark-medium",
+              "dark-hight"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"light-low\" | \"light-medium\" | \"light-hight\" | \"light-soft\" | \"dark-medium\" | \"dark-hight\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The className of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "data-testid": {
+          "name": "data-testid",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

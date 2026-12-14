@@ -1,0 +1,46 @@
+{
+  "components": {
+    "components-drawer": {
+      "id": "components-drawer",
+      "name": "Drawer",
+      "path": "./src/Drawer/drawer.stories.tsx",
+      "import": "import { Button, Drawer, Typography } from '@peculiar/react-components';",
+      "stories": {
+        "components-drawer--playground": {
+          "id": "components-drawer--playground",
+          "name": "Playground",
+          "snippet": "const Playground = () => (\n  <Drawer\n    style={{\n      padding: '20px',\n    }}\n  >\n    <>\n      <Typography>\n        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n      </Typography>\n      <Button>Button</Button>\n    </>\n  </Drawer>\n);",
+          "template": [
+            "const Playground = () => (\n  <Drawer",
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n    style={{\n      padding: '20px',\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "style",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <Typography>\n        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur\n      </Typography>\n      <Button>Button</Button>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Drawer>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

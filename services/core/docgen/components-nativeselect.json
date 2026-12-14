@@ -1,0 +1,619 @@
+{
+  "components": {
+    "components-nativeselect": {
+      "id": "components-nativeselect",
+      "path": "./src/NativeSelect/native_select.stories.tsx",
+      "name": "NativeSelect",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NativeSelect",
+        "exportName": "NativeSelect",
+        "filePath": "src/NativeSelect/index.ts",
+        "props": {
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "{ value: string; label: string; }[]",
+              "element": {
+                "name": "{ value: string; label: string; }"
+              }
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "INativeSelectOwnProps",
+              "fileName": "src/NativeSelect/native_select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "INativeSelectOwnProps",
+                "fileName": "src/NativeSelect/native_select.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is disabled.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "INativeSelectOwnProps",
+              "fileName": "src/NativeSelect/native_select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "INativeSelectOwnProps",
+                "fileName": "src/NativeSelect/native_select.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"small\" | \"medium\" | \"large\"",
+              "value": [
+                {
+                  "value": "\"small\""
+                },
+                {
+                  "value": "\"medium\""
+                },
+                {
+                  "value": "\"large\""
+                }
+              ]
+            },
+            "description": "The size of the select.",
+            "defaultValue": {
+              "value": "'medium'"
+            },
+            "parent": {
+              "name": "INativeSelectOwnProps",
+              "fileName": "src/NativeSelect/native_select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "INativeSelectOwnProps",
+                "fileName": "src/NativeSelect/native_select.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The className of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "INativeSelectOwnProps",
+              "fileName": "src/NativeSelect/native_select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "INativeSelectOwnProps",
+                "fileName": "src/NativeSelect/native_select.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "inputProps": {
+            "name": "inputProps",
+            "required": false,
+            "type": {
+              "name": "SelectHTMLAttributes<HTMLSelectElement>"
+            },
+            "description": "Attributes applied to the `input` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "INativeSelectOwnProps",
+              "fileName": "src/NativeSelect/native_select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "INativeSelectOwnProps",
+                "fileName": "src/NativeSelect/native_select.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string | (string & readonly string[])"
+            },
+            "description": "The default value. Use when the component is not controlled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "INativeSelectOwnProps",
+              "fileName": "src/NativeSelect/native_select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "INativeSelectOwnProps",
+                "fileName": "src/NativeSelect/native_select.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The id of the `input` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "INativeSelectOwnProps",
+              "fileName": "src/NativeSelect/native_select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "INativeSelectOwnProps",
+                "fileName": "src/NativeSelect/native_select.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The label of the input. It is only used for layout.",
+            "defaultValue": null,
+            "parent": {
+              "name": "INativeSelectOwnProps",
+              "fileName": "src/NativeSelect/native_select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "INativeSelectOwnProps",
+                "fileName": "src/NativeSelect/native_select.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The value of the `input` element, required for a controlled component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "INativeSelectOwnProps",
+              "fileName": "src/NativeSelect/native_select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "INativeSelectOwnProps",
+                "fileName": "src/NativeSelect/native_select.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The short hint displayed in the `input` before the user enters a value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "INativeSelectOwnProps",
+              "fileName": "src/NativeSelect/native_select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "INativeSelectOwnProps",
+                "fileName": "src/NativeSelect/native_select.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the `input` element is required.",
+            "defaultValue": null,
+            "parent": {
+              "name": "INativeSelectOwnProps",
+              "fileName": "src/NativeSelect/native_select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "INativeSelectOwnProps",
+                "fileName": "src/NativeSelect/native_select.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Name attribute of the `input` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "INativeSelectOwnProps",
+              "fileName": "src/NativeSelect/native_select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "INativeSelectOwnProps",
+                "fileName": "src/NativeSelect/native_select.tsx"
+              }
+            ]
+          },
+          "inputRef": {
+            "name": "inputRef",
+            "required": false,
+            "type": {
+              "name": "ForwardedRef<HTMLSelectElement>"
+            },
+            "description": "Pass a ref to the `input` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "INativeSelectOwnProps",
+              "fileName": "src/NativeSelect/native_select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "INativeSelectOwnProps",
+                "fileName": "src/NativeSelect/native_select.tsx"
+              }
+            ]
+          },
+          "autoFocus": {
+            "name": "autoFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the `input` element is focused during the first mount.",
+            "defaultValue": null,
+            "parent": {
+              "name": "INativeSelectOwnProps",
+              "fileName": "src/NativeSelect/native_select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "INativeSelectOwnProps",
+                "fileName": "src/NativeSelect/native_select.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the `input` will indicate an error.",
+            "defaultValue": null,
+            "parent": {
+              "name": "INativeSelectOwnProps",
+              "fileName": "src/NativeSelect/native_select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "INativeSelectOwnProps",
+                "fileName": "src/NativeSelect/native_select.tsx"
+              }
+            ]
+          },
+          "errorText": {
+            "name": "errorText",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "INativeSelectOwnProps",
+              "fileName": "src/NativeSelect/native_select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "INativeSelectOwnProps",
+                "fileName": "src/NativeSelect/native_select.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "ChangeEventHandler<HTMLSelectElement>"
+            },
+            "description": "Callback fired when the value is changed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "INativeSelectOwnProps",
+              "fileName": "src/NativeSelect/native_select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "INativeSelectOwnProps",
+                "fileName": "src/NativeSelect/native_select.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "options": {
+          "name": "options",
+          "description": "",
+          "type": {
+            "required": true,
+            "raw": "{ value: string; label: string; }[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ value: string; label: string; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ value: string; label: string; }[]"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "If `true`, the component is disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "The size of the select.",
+          "type": {
+            "required": false,
+            "raw": "\"small\" | \"medium\" | \"large\"",
+            "name": "enum",
+            "value": [
+              "small",
+              "medium",
+              "large"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"small\" | \"medium\" | \"large\""
+            },
+            "defaultValue": {
+              "summary": "'medium'"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The className of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "inputProps": {
+          "name": "inputProps",
+          "description": "Attributes applied to the `input` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "SelectHTMLAttributes<HTMLSelectElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "SelectHTMLAttributes<HTMLSelectElement>"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "The default value. Use when the component is not controlled.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | (string & readonly string[])"
+          },
+          "table": {
+            "type": {
+              "summary": "string | (string & readonly string[])"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "The id of the `input` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The label of the input. It is only used for layout.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The value of the `input` element, required for a controlled component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "The short hint displayed in the `input` before the user enters a value.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "If `true`, the `input` element is required.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Name attribute of the `input` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "inputRef": {
+          "name": "inputRef",
+          "description": "Pass a ref to the `input` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ForwardedRef<HTMLSelectElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "ForwardedRef<HTMLSelectElement>"
+            }
+          }
+        },
+        "autoFocus": {
+          "name": "autoFocus",
+          "description": "If `true`, the `input` element is focused during the first mount.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "If `true`, the `input` will indicate an error.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "errorText": {
+          "name": "errorText",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Callback fired when the value is changed.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ChangeEventHandler<HTMLSelectElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "ChangeEventHandler<HTMLSelectElement>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

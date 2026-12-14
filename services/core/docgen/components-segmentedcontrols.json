@@ -1,0 +1,157 @@
+{
+  "components": {
+    "components-segmentedcontrols": {
+      "id": "components-segmentedcontrols",
+      "path": "./src/SegmentedControls/segmented_controls.stories.tsx",
+      "name": "SegmentedControls",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SegmentedControls",
+        "exportName": "SegmentedControls",
+        "filePath": "src/SegmentedControls/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactElement<TSegmentedControlProps, IOverridableComponent<ISegmentedControlTypeMap<object, \"button\">>>[] & ReactNode"
+            },
+            "description": "The content of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISegmentedControlsOwnProps",
+              "fileName": "src/SegmentedControls/segmented_controls.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISegmentedControlsOwnProps",
+                "fileName": "src/SegmentedControls/segmented_controls.tsx"
+              },
+              {
+                "name": "DOMAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "The value of the currently selected `SegmentedControl`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISegmentedControlsOwnProps",
+              "fileName": "src/SegmentedControls/segmented_controls.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISegmentedControlsOwnProps",
+                "fileName": "src/SegmentedControls/segmented_controls.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The className of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISegmentedControlsOwnProps",
+              "fileName": "src/SegmentedControls/segmented_controls.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISegmentedControlsOwnProps",
+                "fileName": "src/SegmentedControls/segmented_controls.tsx"
+              },
+              {
+                "name": "HTMLAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(event: MouseEvent<HTMLButtonElement, MouseEvent>, value: string) => void"
+            },
+            "description": "Callback fired when the value changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ISegmentedControlsOwnProps",
+              "fileName": "src/SegmentedControls/segmented_controls.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ISegmentedControlsOwnProps",
+                "fileName": "src/SegmentedControls/segmented_controls.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "The content of the component.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactElement<TSegmentedControlProps, IOverridableComponent<ISegmentedControlTypeMap<object, \"button\">>>[] & ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<TSegmentedControlProps, IOverridableComponent<ISegmentedControlTypeMap<object, \"button\">>>[] & ReactNode"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The value of the currently selected `SegmentedControl`.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "The className of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Callback fired when the value changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: MouseEvent<HTMLButtonElement, MouseEvent>, value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: MouseEvent<HTMLButtonElement, MouseEvent>, value: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}
