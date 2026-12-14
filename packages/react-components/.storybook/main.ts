@@ -5,7 +5,7 @@ const config: StorybookConfig = {
   core: {
     disableTelemetry: true,
   },
-  addons: ['@storybook/addon-docs', 'storybook-dark-mode'],
+  addons: ['@storybook/addon-docs', '@storybook-community/storybook-dark-mode'],
   framework: {
     name: '@storybook/react-vite',
     options: {},
@@ -14,6 +14,18 @@ const config: StorybookConfig = {
     reactDocgen: 'react-docgen-typescript',
   },
   staticDirs: ['./static'],
+  storySorts: [
+    {
+      method: 'alphabetical',
+      order: [
+        'Installation',
+        'Customization',
+        ['CSS Variables', 'Palette', 'Dark mode'],
+        'Components',
+        'Hooks',
+      ],
+    },
+  ],
 };
 
 export default config;

@@ -1,8 +1,8 @@
 import React from 'react';
 import type { DocsContextProps } from '@storybook/addon-docs/blocks';
 import type { Preview, Decorator } from '@storybook/react';
+import { useDarkMode, DARK_MODE_EVENT_NAME } from '@storybook-community/storybook-dark-mode';
 import { DocsContainer } from '@storybook/addon-docs/blocks';
-import { useDarkMode, DARK_MODE_EVENT_NAME } from 'storybook-dark-mode';
 import { addons } from 'storybook/preview-api';
 import { ThemeProvider } from '../src';
 import { themeLight, themeDark } from './themes';
@@ -58,18 +58,6 @@ const preview: Preview = {
     },
     docs: {
       container: ThemedDocsContainer,
-    },
-    options: {
-      storySort: {
-        method: 'alphabetical',
-        order: [
-          'Installation',
-          'Customization',
-          ['CSS Variables', 'Palette', 'Dark mode'],
-          'Components',
-          'Hooks',
-        ],
-      },
     },
   },
 };
