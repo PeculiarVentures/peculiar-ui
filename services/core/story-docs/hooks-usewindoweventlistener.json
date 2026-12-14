@@ -6,12 +6,12 @@
       "path": "./src/hooks/use_window_event_listener.stories.tsx",
       "import": "import { useWindowEventListener } from '@peculiar/react-components';",
       "stories": {
-        "hooks-usewindoweventlistener--demo-example": {
-          "id": "hooks-usewindoweventlistener--demo-example",
-          "name": "Demo Example",
-          "snippet": "const DemoExample = () => {\n  const [count, setCount] = React.useState(0);\n\n  const handleWindowClick = () => {\n    setCount((prevState) => prevState + 1);\n  };\n\n  useWindowEventListener('click', handleWindowClick);\n\n  return (\n    <p>\n      Click window count: &nbsp;\n      {count}\n    </p>\n  );\n};",
+        "hooks-usewindoweventlistener--demo": {
+          "id": "hooks-usewindoweventlistener--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const [count, setCount] = React.useState(0);\n\n  const handleWindowClick = () => {\n    setCount((prevState) => prevState + 1);\n  };\n\n  useWindowEventListener('click', handleWindowClick);\n\n  return (\n    <p>\n      Click window count: &nbsp;\n      {count}\n    </p>\n  );\n};",
           "template": [
-            "const DemoExample = () => {\n  const [count, setCount] = React.useState(0);\n\n  const handleWindowClick = () => {\n    setCount((prevState) => prevState + 1);\n  };\n\n  useWindowEventListener('click', handleWindowClick);\n\n  return (\n    <p>\n      Click window count: &nbsp;\n      {count}\n    </p>\n  );\n};"
+            "const Demo = () => {\n  const [count, setCount] = React.useState(0);\n\n  const handleWindowClick = () => {\n    setCount((prevState) => prevState + 1);\n  };\n\n  useWindowEventListener('click', handleWindowClick);\n\n  return (\n    <p>\n      Click window count: &nbsp;\n      {count}\n    </p>\n  );\n};"
           ]
         }
       }

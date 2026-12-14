@@ -6,12 +6,12 @@
       "path": "./src/Toast/use_toast.stories.tsx",
       "import": "import { ToastProvider, useToast } from '@peculiar/react-components';",
       "stories": {
-        "hooks-usetoast--demo-example": {
-          "id": "hooks-usetoast--demo-example",
-          "name": "Demo Example",
-          "snippet": "const DemoExample = () => (\n  <ToastProvider maxToasts={4}>\n    <ToastStatusExample />\n  </ToastProvider>\n);",
+        "hooks-usetoast--demo": {
+          "id": "hooks-usetoast--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => (\n  <ToastProvider maxToasts={4}>\n    <ToastStatuses />\n  </ToastProvider>\n);",
           "template": [
-            "const DemoExample = () => (\n  <ToastProvider maxToasts={4}>\n    <ToastStatusExample />\n  </ToastProvider>\n);"
+            "const Demo = () => (\n  <ToastProvider maxToasts={4}>\n    <ToastStatuses />\n  </ToastProvider>\n);"
           ]
         }
       }

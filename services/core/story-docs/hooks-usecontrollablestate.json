@@ -6,12 +6,12 @@
       "path": "./src/hooks/use_controllable.stories.tsx",
       "import": "import { useControllableState } from '@peculiar/react-components';",
       "stories": {
-        "hooks-usecontrollablestate--demo-example": {
-          "id": "hooks-usecontrollablestate--demo-example",
-          "name": "Demo Example",
-          "snippet": "const DemoExample = () => {\n  const [value, setValue] = useControllableState({\n    defaultValue: 40,\n  });\n\n  return (\n    <div>\n      <button\n        type=\"button\"\n        onClick={() => setValue(value + 1)}\n      >\n        +\n      </button>\n      <span>{value}</span>\n      <button\n        type=\"button\"\n        onClick={() => setValue(value - 1)}\n      >\n        -\n      </button>\n    </div>\n  );\n};",
+        "hooks-usecontrollablestate--demo": {
+          "id": "hooks-usecontrollablestate--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const [value, setValue] = useControllableState({\n    defaultValue: 40,\n  });\n\n  return (\n    <div>\n      <button\n        type=\"button\"\n        onClick={() => setValue(value + 1)}\n      >\n        +\n      </button>\n      <span>{value}</span>\n      <button\n        type=\"button\"\n        onClick={() => setValue(value - 1)}\n      >\n        -\n      </button>\n    </div>\n  );\n};",
           "template": [
-            "const DemoExample = () => {\n  const [value, setValue] = useControllableState({\n    defaultValue: 40,\n  });\n\n  return (\n    <div>\n      <button\n        type=\"button\"\n        onClick={() => setValue(value + 1)}\n      >\n        +\n      </button>\n      <span>{value}</span>\n      <button\n        type=\"button\"\n        onClick={() => setValue(value - 1)}\n      >\n        -\n      </button>\n    </div>\n  );\n};"
+            "const Demo = () => {\n  const [value, setValue] = useControllableState({\n    defaultValue: 40,\n  });\n\n  return (\n    <div>\n      <button\n        type=\"button\"\n        onClick={() => setValue(value + 1)}\n      >\n        +\n      </button>\n      <span>{value}</span>\n      <button\n        type=\"button\"\n        onClick={() => setValue(value - 1)}\n      >\n        -\n      </button>\n    </div>\n  );\n};"
           ]
         }
       }

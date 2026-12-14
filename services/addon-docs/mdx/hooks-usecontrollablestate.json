@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-usecontrollablestate": {
+      "id": "hooks-usecontrollablestate",
+      "name": "hooks-usecontrollablestate",
+      "docs": {
+        "hooks-usecontrollablestate--docs": {
+          "id": "hooks-usecontrollablestate--docs",
+          "name": "Docs",
+          "path": "./src/hooks/use_controllable.mdx",
+          "title": "Hooks/useControllableState",
+          "content": "import { Meta, Canvas } from '@storybook/addon-docs/blocks';\nimport * as Stories from './use_controllable.stories';\n\n<Meta of={Stories} />\n\n## Overview\n\nReact hook that allows any component handle controlled and uncontrolled modes, and provide control over its internal state.\n\n## Usage\n\n```jsx\nimport { useControllableState } from '@peculiar/react-components';\n\nexport const Demo = () => {\n  const [value, setValue] = useControllableState({ defaultValue: 40 });\n\n  return (\n    <div>\n      <button\n        onClick={() => setValue(value + 1)}\n        type=\"button\"\n      >\n        +\n      </button>\n      <span>{value}</span>\n      <button\n        onClick={() => setValue(value - 1)}\n        type=\"button\"\n      >\n        -\n      </button>\n    </div>\n  );\n};\n```\n\n## Demo\n\n<Canvas of={Stories.Demo} />\n",
+          "summary": "## Overview React hook that allows any component handle controlled and uncontrolled modes,..."
+        }
+      }
+    }
+  }
+}

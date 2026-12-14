@@ -32,28 +32,30 @@
             "\n  </FlexContainer>\n);"
           ]
         },
-        "components-flex--auto-layout-example": {
-          "id": "components-flex--auto-layout-example",
-          "name": "Auto Layout Example",
-          "snippet": "const AutoLayoutExample = () => (\n  <FlexContainer gap={20}>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-8\"\n      style={{\n        width: '60%',\n      }}\n    >\n      size=60%\n    </Flex>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n  </FlexContainer>\n);",
+        "components-flex--auto-layout": {
+          "id": "components-flex--auto-layout",
+          "name": "Auto Layout",
+          "snippet": "const AutoLayout = () => (\n  <FlexContainer gap={20}>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-8\"\n      style={{\n        width: '60%',\n      }}\n    >\n      size=60%\n    </Flex>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n  </FlexContainer>\n);",
           "template": [
-            "const AutoLayoutExample = () => (\n  <FlexContainer gap={20}>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-8\"\n      style={{\n        width: '60%',\n      }}\n    >\n      size=60%\n    </Flex>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n  </FlexContainer>\n);"
-          ]
+            "const AutoLayout = () => (\n  <FlexContainer gap={20}>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-8\"\n      style={{\n        width: '60%',\n      }}\n    >\n      size=60%\n    </Flex>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n  </FlexContainer>\n);"
+          ],
+          "description": "Auto-layout gives equal space to all items. When you set the width of one item, the others resize to match it."
         },
-        "components-flex--variable-width-example": {
-          "id": "components-flex--variable-width-example",
-          "name": "Variable Width Example",
-          "snippet": "const VariableWidthExample = () => (\n  <FlexContainer gap={20}>\n    <Flex\n      size=\"auto\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=auto\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-8\"\n      style={{\n        width: '60%',\n      }}\n    >\n      size=60%\n    </Flex>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n  </FlexContainer>\n);",
+        "components-flex--variable-width": {
+          "id": "components-flex--variable-width",
+          "name": "Variable Width",
+          "snippet": "const VariableWidth = () => (\n  <FlexContainer gap={20}>\n    <Flex\n      size=\"auto\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=auto\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-8\"\n      style={{\n        width: '60%',\n      }}\n    >\n      size=60%\n    </Flex>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n  </FlexContainer>\n);",
           "template": [
-            "const VariableWidthExample = () => (\n  <FlexContainer gap={20}>\n    <Flex\n      size=\"auto\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=auto\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-8\"\n      style={{\n        width: '60%',\n      }}\n    >\n      size=60%\n    </Flex>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n  </FlexContainer>\n);"
-          ]
+            "const VariableWidth = () => (\n  <FlexContainer gap={20}>\n    <Flex\n      size=\"auto\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=auto\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-8\"\n      style={{\n        width: '60%',\n      }}\n    >\n      size=60%\n    </Flex>\n    <Flex\n      size=\"grow\"\n      component={Box}\n      background=\"gray-5\"\n    >\n      size=grow\n    </Flex>\n  </FlexContainer>\n);"
+          ],
+          "description": "With `size=\"auto\"` an item sizes itself to the width of its content."
         },
-        "components-flex--column-example": {
-          "id": "components-flex--column-example",
-          "name": "Column Example",
-          "snippet": "const ColumnExample = () => (\n  <FlexContainer\n    gap={10}\n    direction=\"column\"\n  >\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      1\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      2\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      3\n    </Flex>\n  </FlexContainer>\n);",
+        "components-flex--column": {
+          "id": "components-flex--column",
+          "name": "Column",
+          "snippet": "const Column = () => (\n  <FlexContainer\n    gap={10}\n    direction=\"column\"\n  >\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      1\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      2\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      3\n    </Flex>\n  </FlexContainer>\n);",
           "template": [
-            "const ColumnExample = () => (\n  <FlexContainer\n    gap={10}\n    direction=\"column\"\n  >\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      1\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      2\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      3\n    </Flex>\n  </FlexContainer>\n);"
+            "const Column = () => (\n  <FlexContainer\n    gap={10}\n    direction=\"column\"\n  >\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      1\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      2\n    </Flex>\n    <Flex\n      component={Box}\n      background=\"gray-5\"\n    >\n      3\n    </Flex>\n  </FlexContainer>\n);"
           ]
         }
       }

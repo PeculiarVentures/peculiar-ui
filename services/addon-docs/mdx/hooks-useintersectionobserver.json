@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-useintersectionobserver": {
+      "id": "hooks-useintersectionobserver",
+      "name": "hooks-useintersectionobserver",
+      "docs": {
+        "hooks-useintersectionobserver--docs": {
+          "id": "hooks-useintersectionobserver--docs",
+          "name": "Docs",
+          "path": "./src/hooks/use_intersection_observer.mdx",
+          "title": "Hooks/useIntersectionObserver",
+          "content": "import { Meta, Canvas } from '@storybook/addon-docs/blocks';\nimport * as Stories from './use_intersection_observer.stories';\n\n<Meta of={Stories} />\n\n## Overview\n\nReact hook detects visibility of a component on the viewport using the natively present in the browser.\n\n## Usage\n\n```jsx\nimport { useIntersectionObserver } from '@peculiar/react-components';\n\nconst Section = (props: { title: string }) => {\n  const { title } = props;\n  const [refIntersecting, { isIntersecting }] = useIntersectionObserver();\n\n  console.log(`Render Section ${title}`, { isIntersecting });\n\n  return (\n    <div\n      ref={refIntersecting}\n      style={{\n        height: '20vh',\n        display: 'flex',\n        border: '1px dashed #000',\n        fontSize: '2rem',\n      }}\n    >\n      <div style={{ margin: 'auto' }}>\n        {title}\n      </div>\n    </div>\n  );\n};\n\nexport const Demo = () => (\n  Array.from({ length: 5 }).map((_, index) => (\n    <Section\n      key={index}\n      title={`${index + 1}`}\n    />\n  ))\n);\n```\n\n## Demo\n\n<Canvas\n  of={Stories.Demo}\n  sourceState=\"none\"\n/>\n",
+          "summary": "## Overview React hook detects visibility of a component on the viewport using the nativel..."
+        }
+      }
+    }
+  }
+}

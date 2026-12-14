@@ -6,12 +6,12 @@
       "path": "./src/hooks/use_debounce_callback.stories.tsx",
       "import": "import { useDebounceCallback } from '@peculiar/react-components';",
       "stories": {
-        "hooks-usedebouncecallback--demo-example": {
-          "id": "hooks-usedebouncecallback--demo-example",
-          "name": "Demo Example",
-          "snippet": "const DemoExample = () => {\n  const [value, setValue] = React.useState('');\n  const setValueDebounced = useDebounceCallback(setValue, 300);\n\n  return (\n    <>\n      <p>Below state will update 300ms after last change.</p>\n      <p>The input&apos;s value is: {value}</p>\n      <input\n        type=\"text\"\n        onChange={(event) => {\n          setValueDebounced(event.target.value);\n        }}\n      />\n    </>\n  );\n};",
+        "hooks-usedebouncecallback--demo": {
+          "id": "hooks-usedebouncecallback--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const [value, setValue] = React.useState('');\n  const setValueDebounced = useDebounceCallback(setValue, 300);\n\n  return (\n    <>\n      <p>Below state will update 300ms after last change.</p>\n      <p>The input&apos;s value is: {value}</p>\n      <input\n        type=\"text\"\n        onChange={(event) => {\n          setValueDebounced(event.target.value);\n        }}\n      />\n    </>\n  );\n};",
           "template": [
-            "const DemoExample = () => {\n  const [value, setValue] = React.useState('');\n  const setValueDebounced = useDebounceCallback(setValue, 300);\n\n  return (\n    <>\n      <p>Below state will update 300ms after last change.</p>\n      <p>The input&apos;s value is: {value}</p>\n      <input\n        type=\"text\"\n        onChange={(event) => {\n          setValueDebounced(event.target.value);\n        }}\n      />\n    </>\n  );\n};"
+            "const Demo = () => {\n  const [value, setValue] = React.useState('');\n  const setValueDebounced = useDebounceCallback(setValue, 300);\n\n  return (\n    <>\n      <p>Below state will update 300ms after last change.</p>\n      <p>The input&apos;s value is: {value}</p>\n      <input\n        type=\"text\"\n        onChange={(event) => {\n          setValueDebounced(event.target.value);\n        }}\n      />\n    </>\n  );\n};"
           ]
         }
       }

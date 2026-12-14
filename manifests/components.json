@@ -69,16 +69,6 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/components-box.json#/components/components-box"
-      },
-      "docs": {
-        "components-box--docs": {
-          "id": "components-box--docs",
-          "name": "Docs",
-          "mdx": {
-            "$ref": "../services/addon-docs/mdx/components-box.json#/components/components-box/docs/components-box--docs"
-          },
-          "summary": "# Box The Box component serves as a wrapper component for quickly change `background` and ..."
-        }
       }
     },
     "components-button": {
@@ -89,16 +79,6 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/components-button.json#/components/components-button"
-      },
-      "docs": {
-        "components-button--docs": {
-          "id": "components-button--docs",
-          "name": "Docs",
-          "mdx": {
-            "$ref": "../services/addon-docs/mdx/components-button.json#/components/components-button/docs/components-button--docs"
-          },
-          "summary": "# Button Buttons allow users to take actions, and make choices, with a single tap. ## Vari..."
-        }
       }
     },
     "components-checkbox": {
@@ -169,16 +149,6 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/components-flex.json#/components/components-flex"
-      },
-      "docs": {
-        "components-flex--docs": {
-          "id": "components-flex--docs",
-          "name": "Docs",
-          "mdx": {
-            "$ref": "../services/addon-docs/mdx/components-flex.json#/components/components-flex/docs/components-flex--docs"
-          },
-          "summary": "# Flex ## Auto-layout The auto-layout feature gives equal space to all items present. When..."
-        }
       }
     },
     "components-iconbutton": {
@@ -339,16 +309,6 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/components-textfield.json#/components/components-textfield"
-      },
-      "docs": {
-        "components-textfield--docs": {
-          "id": "components-textfield--docs",
-          "name": "Docs",
-          "mdx": {
-            "$ref": "../services/addon-docs/mdx/components-textfield.json#/components/components-textfield/docs/components-textfield--docs"
-          },
-          "summary": "# TextField Text fields let users enter and edit text. ## Form props ## Size Use the `size..."
-        }
       }
     },
     "components-tooltip": {
@@ -369,16 +329,6 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/components-typography.json#/components/components-typography"
-      },
-      "docs": {
-        "components-typography--docs": {
-          "id": "components-typography--docs",
-          "name": "Docs",
-          "mdx": {
-            "$ref": "../services/addon-docs/mdx/components-typography.json#/components/components-typography/docs/components-typography--docs"
-          },
-          "summary": "# Typography Use typography to present your design and content as clearly and efficiently ..."
-        }
       }
     },
     "hooks-createdialog": {
@@ -390,6 +340,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/hooks-createdialog.json#/components/hooks-createdialog"
+      },
+      "docs": {
+        "hooks-createdialog--docs": {
+          "id": "hooks-createdialog--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/hooks-createdialog.json#/components/hooks-createdialog/docs/hooks-createdialog--docs"
+          },
+          "summary": "## Overview Generic hook factory for managing dialog state. The `createDialog` function cr..."
+        }
       }
     },
     "hooks-useclipboard": {
@@ -401,6 +361,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/hooks-useclipboard.json#/components/hooks-useclipboard"
+      },
+      "docs": {
+        "hooks-useclipboard--docs": {
+          "id": "hooks-useclipboard--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/hooks-useclipboard.json#/components/hooks-useclipboard/docs/hooks-useclipboard--docs"
+          },
+          "summary": "## Overview React hook that provides copy to clipboard functionality. ## Usage ```jsx expo..."
+        }
       }
     },
     "hooks-usecontrollablestate": {
@@ -412,6 +382,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/hooks-usecontrollablestate.json#/components/hooks-usecontrollablestate"
+      },
+      "docs": {
+        "hooks-usecontrollablestate--docs": {
+          "id": "hooks-usecontrollablestate--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/hooks-usecontrollablestate.json#/components/hooks-usecontrollablestate/docs/hooks-usecontrollablestate--docs"
+          },
+          "summary": "## Overview React hook that allows any component handle controlled and uncontrolled modes,..."
+        }
       }
     },
     "hooks-usedebouncecallback": {
@@ -422,6 +402,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/hooks-usedebouncecallback.json#/components/hooks-usedebouncecallback"
+      },
+      "docs": {
+        "hooks-usedebouncecallback--docs": {
+          "id": "hooks-usedebouncecallback--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/hooks-usedebouncecallback.json#/components/hooks-usedebouncecallback/docs/hooks-usedebouncecallback--docs"
+          },
+          "summary": "## Overview React hook that makes passed function debounced, otherwise acts like `useCallb..."
+        }
       }
     },
     "hooks-useid": {
@@ -433,6 +423,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/hooks-useid.json#/components/hooks-useid"
+      },
+      "docs": {
+        "hooks-useid--docs": {
+          "id": "hooks-useid--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/hooks-useid.json#/components/hooks-useid/docs/hooks-useid--docs"
+          },
+          "summary": "## Overview React hook for generating unique IDs that can be passed to accessibility attri..."
+        }
       }
     },
     "hooks-useintersectionobserver": {
@@ -444,6 +444,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/hooks-useintersectionobserver.json#/components/hooks-useintersectionobserver"
+      },
+      "docs": {
+        "hooks-useintersectionobserver--docs": {
+          "id": "hooks-useintersectionobserver--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/hooks-useintersectionobserver.json#/components/hooks-useintersectionobserver/docs/hooks-useintersectionobserver--docs"
+          },
+          "summary": "## Overview React hook detects visibility of a component on the viewport using the nativel..."
+        }
       }
     },
     "hooks-usemediaquery": {
@@ -455,6 +465,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/hooks-usemediaquery.json#/components/hooks-usemediaquery"
+      },
+      "docs": {
+        "hooks-usemediaquery--docs": {
+          "id": "hooks-usemediaquery--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/hooks-usemediaquery.json#/components/hooks-usemediaquery/docs/hooks-usemediaquery--docs"
+          },
+          "summary": "## Overview React hook that tracks state of a CSS media query. ## Usage ```jsx const Demo ..."
+        }
       }
     },
     "hooks-usemount": {
@@ -466,6 +486,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/hooks-usemount.json#/components/hooks-usemount"
+      },
+      "docs": {
+        "hooks-usemount--docs": {
+          "id": "hooks-usemount--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/hooks-usemount.json#/components/hooks-usemount/docs/hooks-usemount--docs"
+          },
+          "summary": "## Overview React hook that runs a callback only once when the component mounts. ## Usage ..."
+        }
       }
     },
     "hooks-usetoast": {
@@ -476,6 +506,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/hooks-usetoast.json#/components/hooks-usetoast"
+      },
+      "docs": {
+        "hooks-usetoast--docs": {
+          "id": "hooks-usetoast--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/hooks-usetoast.json#/components/hooks-usetoast/docs/hooks-usetoast--docs"
+          },
+          "summary": "## Overview The `useToast` hook is a React hook that allows components to easily display t..."
+        }
       }
     },
     "hooks-usewindoweventlistener": {
@@ -486,16 +526,16 @@
       },
       "stories": {
         "$ref": "../services/core/story-docs/hooks-usewindoweventlistener.json#/components/hooks-usewindoweventlistener"
-      }
-    },
-    "palette": {
-      "id": "palette",
-      "name": "Palette",
-      "docgen": {
-        "$ref": "../services/core/docgen/palette.json#/components/palette"
       },
-      "stories": {
-        "$ref": "../services/core/story-docs/palette.json#/components/palette"
+      "docs": {
+        "hooks-usewindoweventlistener--docs": {
+          "id": "hooks-usewindoweventlistener--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/hooks-usewindoweventlistener.json#/components/hooks-usewindoweventlistener/docs/hooks-usewindoweventlistener--docs"
+          },
+          "summary": "## Overview React hook that enables you to add event listeners to a window element within ..."
+        }
       }
     }
   },

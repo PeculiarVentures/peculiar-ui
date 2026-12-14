@@ -6,12 +6,12 @@
       "path": "./src/hooks/create_dialog.stories.tsx",
       "import": "import { Button, createDialog, Dialog, DialogActions, DialogContent, DialogTitle } from '@peculiar/react-components';",
       "stories": {
-        "hooks-createdialog--confirm-dialog-example": {
-          "id": "hooks-createdialog--confirm-dialog-example",
-          "name": "Confirm Dialog Example",
-          "snippet": "const ConfirmDialogExample = () => {\n  const confirmDialog = useConfirmDialog();\n\n  return (\n    <>\n      <Button\n        onClick={() => {\n          confirmDialog.open({\n            message: 'Are you sure you want to proceed with this action?',\n            onConfirm: () => {\n              console.log('Action confirmed!');\n            },\n          });\n        }}\n      >\n        Open Confirm Dialog\n      </Button>\n      {confirmDialog.dialog}\n    </>\n  );\n};",
+        "hooks-createdialog--confirm-dialog": {
+          "id": "hooks-createdialog--confirm-dialog",
+          "name": "Confirm Dialog",
+          "snippet": "const ConfirmDialog = () => {\n  const confirmDialog = useConfirmDialog();\n\n  return (\n    <>\n      <Button\n        onClick={() => {\n          confirmDialog.open({\n            message: 'Are you sure you want to proceed with this action?',\n            onConfirm: () => {\n              console.log('Action confirmed!');\n            },\n          });\n        }}\n      >\n        Open Confirm Dialog\n      </Button>\n      {confirmDialog.dialog}\n    </>\n  );\n};",
           "template": [
-            "const ConfirmDialogExample = () => {\n  const confirmDialog = useConfirmDialog();\n\n  return (\n    <>\n      <Button\n        onClick={() => {\n          confirmDialog.open({\n            message: 'Are you sure you want to proceed with this action?',\n            onConfirm: () => {\n              console.log('Action confirmed!');\n            },\n          });\n        }}\n      >\n        Open Confirm Dialog\n      </Button>\n      {confirmDialog.dialog}\n    </>\n  );\n};"
+            "const ConfirmDialog = () => {\n  const confirmDialog = useConfirmDialog();\n\n  return (\n    <>\n      <Button\n        onClick={() => {\n          confirmDialog.open({\n            message: 'Are you sure you want to proceed with this action?',\n            onConfirm: () => {\n              console.log('Action confirmed!');\n            },\n          });\n        }}\n      >\n        Open Confirm Dialog\n      </Button>\n      {confirmDialog.dialog}\n    </>\n  );\n};"
           ]
         }
       }

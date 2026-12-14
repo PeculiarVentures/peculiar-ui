@@ -229,6 +229,166 @@
           }
         }
       },
+      "subcomponents": {
+        "Flex": {
+          "name": "Flex",
+          "path": "./src/Flex/index.ts",
+          "import": "import { Flex } from '@peculiar/react-components';",
+          "jsDocTags": {},
+          "reactComponentMeta": {
+            "displayName": "Flex",
+            "exportName": "Flex",
+            "filePath": "src/Flex/index.ts",
+            "props": {
+              "children": {
+                "name": "children",
+                "required": false,
+                "type": {
+                  "name": "ReactNode"
+                },
+                "description": "The content of the component.",
+                "defaultValue": null,
+                "parent": {
+                  "name": "IFlexOwnProps",
+                  "fileName": "src/Flex/flex.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "IFlexOwnProps",
+                    "fileName": "src/Flex/flex.tsx"
+                  }
+                ]
+              },
+              "size": {
+                "name": "size",
+                "required": false,
+                "type": {
+                  "name": "enum",
+                  "raw": "\"auto\" | \"grow\"",
+                  "value": [
+                    {
+                      "value": "\"auto\""
+                    },
+                    {
+                      "value": "\"grow\""
+                    }
+                  ]
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "IFlexOwnProps",
+                  "fileName": "src/Flex/flex.tsx"
+                },
+                "declarations": [
+                  {
+                    "name": "IFlexOwnProps",
+                    "fileName": "src/Flex/flex.tsx"
+                  }
+                ]
+              },
+              "className": {
+                "name": "className",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "The className of the component.",
+                "defaultValue": null,
+                "parent": {
+                  "name": "ICommonProps",
+                  "fileName": "src/OverridableComponent.ts"
+                },
+                "declarations": [
+                  {
+                    "name": "ICommonProps",
+                    "fileName": "src/OverridableComponent.ts"
+                  }
+                ]
+              },
+              "data-testid": {
+                "name": "data-testid",
+                "required": false,
+                "type": {
+                  "name": "string"
+                },
+                "description": "",
+                "defaultValue": null,
+                "parent": {
+                  "name": "ICommonProps",
+                  "fileName": "src/OverridableComponent.ts"
+                },
+                "declarations": [
+                  {
+                    "name": "ICommonProps",
+                    "fileName": "src/OverridableComponent.ts"
+                  }
+                ]
+              }
+            }
+          },
+          "argTypes": {
+            "children": {
+              "name": "children",
+              "description": "The content of the component.",
+              "type": {
+                "required": false,
+                "name": "other",
+                "value": "ReactNode"
+              },
+              "table": {
+                "type": {
+                  "summary": "ReactNode"
+                }
+              }
+            },
+            "size": {
+              "name": "size",
+              "description": "",
+              "type": {
+                "required": false,
+                "raw": "\"auto\" | \"grow\"",
+                "name": "enum",
+                "value": [
+                  "auto",
+                  "grow"
+                ]
+              },
+              "table": {
+                "type": {
+                  "summary": "\"auto\" | \"grow\""
+                }
+              }
+            },
+            "className": {
+              "name": "className",
+              "description": "The className of the component.",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            },
+            "data-testid": {
+              "name": "data-testid",
+              "description": "",
+              "type": {
+                "required": false,
+                "name": "string"
+              },
+              "table": {
+                "type": {
+                  "summary": "string"
+                }
+              }
+            }
+          }
+        }
+      },
       "argTypes": {
         "children": {
           "name": "children",

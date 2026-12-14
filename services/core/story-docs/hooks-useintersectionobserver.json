@@ -6,12 +6,12 @@
       "path": "./src/hooks/use_intersection_observer.stories.tsx",
       "import": "import { useIntersectionObserver } from '@peculiar/react-components';",
       "stories": {
-        "hooks-useintersectionobserver--demo-example": {
-          "id": "hooks-useintersectionobserver--demo-example",
-          "name": "Demo Example",
-          "snippet": "const DemoExample = () =>\n  Array.from({\n    length: 5,\n  }).map((_, index) => (\n    <Section\n      key={`${index + 1}`}\n      title={`${index + 1}`}\n    />\n  ));",
+        "hooks-useintersectionobserver--demo": {
+          "id": "hooks-useintersectionobserver--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () =>\n  Array.from({\n    length: 5,\n  }).map((_, index) => (\n    <Section\n      key={`${index + 1}`}\n      title={`${index + 1}`}\n    />\n  ));",
           "template": [
-            "const DemoExample = () =>\n  Array.from({\n    length: 5,\n  }).map((_, index) => (\n    <Section\n      key={`${index + 1}`}\n      title={`${index + 1}`}\n    />\n  ));"
+            "const Demo = () =>\n  Array.from({\n    length: 5,\n  }).map((_, index) => (\n    <Section\n      key={`${index + 1}`}\n      title={`${index + 1}`}\n    />\n  ));"
           ]
         }
       }

@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">1/44 API error</a><a class="filter-pill info" data-k="infos" href="#filter-infos">37/44 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">6/44 without API description</a><span class="filter-pill ok" aria-disabled="true">70 stories ok</span><a class="filter-pill ok" data-k="docs" href="#filter-docs">21 docs ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><span class="filter-pill ok" aria-disabled="true">43 components ok</span><a class="filter-pill info" data-k="infos" href="#filter-infos">36/43 infos</a><a class="filter-pill" data-k="no-api" href="#filter-no-api">6/43 without API description</a><span class="filter-pill ok" aria-disabled="true">68 stories ok</span><a class="filter-pill ok" data-k="docs" href="#filter-docs">16 docs ok</a></div>
   </div>
 </header>
 <main>
@@ -990,7 +990,8 @@ value?: TAutocompleteValue&lt;T, Multiple&gt;</code></pre>
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { Autocomplete } from '@peculiar/react-components';</code></pre>
+                <pre><code>import { Autocomplete } from '@peculiar/react-components';
+import { top100Films } from './top_100_films.docs';</code></pre>
               </div>
           
           
@@ -1003,408 +1004,7 @@ value?: TAutocompleteValue&lt;T, Multiple&gt;</code></pre>
               
               <pre><code>const Playground = () =&gt; (
   &lt;Autocomplete
-    options={[
-      {
-        title: &#39;The Shawshank Redemption&#39;,
-        year: 1994,
-      },
-      {
-        title: &#39;The Godfather&#39;,
-        year: 1972,
-      },
-      {
-        title: &#39;The Godfather: Part II&#39;,
-        year: 1974,
-      },
-      {
-        title: &#39;The Dark Knight&#39;,
-        year: 2008,
-      },
-      {
-        title: &#39;12 Angry Men&#39;,
-        year: 1957,
-      },
-      {
-        title: &quot;Schindler&#39;s List&quot;,
-        year: 1993,
-      },
-      {
-        title: &#39;Pulp Fiction&#39;,
-        year: 1994,
-      },
-      {
-        title: &#39;The Lord of the Rings: The Return of the King&#39;,
-        year: 2003,
-      },
-      {
-        title: &#39;The Good, the Bad and the Ugly&#39;,
-        year: 1966,
-      },
-      {
-        title: &#39;Fight Club&#39;,
-        year: 1999,
-      },
-      {
-        title: &#39;The Lord of the Rings: The Fellowship of the Ring&#39;,
-        year: 2001,
-      },
-      {
-        title: &#39;Star Wars: Episode V - The Empire Strikes Back&#39;,
-        year: 1980,
-      },
-      {
-        title: &#39;Forrest Gump&#39;,
-        year: 1994,
-      },
-      {
-        title: &#39;Inception&#39;,
-        year: 2010,
-      },
-      {
-        title: &#39;The Lord of the Rings: The Two Towers&#39;,
-        year: 2002,
-      },
-      {
-        title: &quot;One Flew Over the Cuckoo&#39;s Nest&quot;,
-        year: 1975,
-      },
-      {
-        title: &#39;Goodfellas&#39;,
-        year: 1990,
-      },
-      {
-        title: &#39;The Matrix&#39;,
-        year: 1999,
-      },
-      {
-        title: &#39;Seven Samurai&#39;,
-        year: 1954,
-      },
-      {
-        title: &#39;Star Wars: Episode IV - A New Hope&#39;,
-        year: 1977,
-      },
-      {
-        title: &#39;City of God&#39;,
-        year: 2002,
-      },
-      {
-        title: &#39;Se7en&#39;,
-        year: 1995,
-      },
-      {
-        title: &#39;The Silence of the Lambs&#39;,
-        year: 1991,
-      },
-      {
-        title: &quot;It&#39;s a Wonderful Life&quot;,
-        year: 1946,
-      },
-      {
-        title: &#39;Life Is Beautiful&#39;,
-        year: 1997,
-      },
-      {
-        title: &#39;The Usual Suspects&#39;,
-        year: 1995,
-      },
-      {
-        title: &#39;Léon: The Professional&#39;,
-        year: 1994,
-      },
-      {
-        title: &#39;Spirited Away&#39;,
-        year: 2001,
-      },
-      {
-        title: &#39;Saving Private Ryan&#39;,
-        year: 1998,
-      },
-      {
-        title: &#39;Once Upon a Time in the West&#39;,
-        year: 1968,
-      },
-      {
-        title: &#39;American History X&#39;,
-        year: 1998,
-      },
-      {
-        title: &#39;Interstellar&#39;,
-        year: 2014,
-      },
-      {
-        title: &#39;Casablanca&#39;,
-        year: 1942,
-      },
-      {
-        title: &#39;City Lights&#39;,
-        year: 1931,
-      },
-      {
-        title: &#39;Psycho&#39;,
-        year: 1960,
-      },
-      {
-        title: &#39;The Green Mile&#39;,
-        year: 1999,
-      },
-      {
-        title: &#39;The Intouchables&#39;,
-        year: 2011,
-      },
-      {
-        title: &#39;Modern Times&#39;,
-        year: 1936,
-      },
-      {
-        title: &#39;Raiders of the Lost Ark&#39;,
-        year: 1981,
-      },
-      {
-        title: &#39;Rear Window&#39;,
-        year: 1954,
-      },
-      {
-        title: &#39;The Pianist&#39;,
-        year: 2002,
-      },
-      {
-        title: &#39;The Departed&#39;,
-        year: 2006,
-      },
-      {
-        title: &#39;Terminator 2: Judgment Day&#39;,
-        year: 1991,
-      },
-      {
-        title: &#39;Back to the Future&#39;,
-        year: 1985,
-      },
-      {
-        title: &#39;Whiplash&#39;,
-        year: 2014,
-      },
-      {
-        title: &#39;Gladiator&#39;,
-        year: 2000,
-      },
-      {
-        title: &#39;Memento&#39;,
-        year: 2000,
-      },
-      {
-        title: &#39;The Prestige&#39;,
-        year: 2006,
-      },
-      {
-        title: &#39;The Lion King&#39;,
-        year: 1994,
-      },
-      {
-        title: &#39;Apocalypse Now&#39;,
-        year: 1979,
-      },
-      {
-        title: &#39;Alien&#39;,
-        year: 1979,
-      },
-      {
-        title: &#39;Sunset Boulevard&#39;,
-        year: 1950,
-      },
-      {
-        title: &#39;Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb&#39;,
-        year: 1964,
-      },
-      {
-        title: &#39;The Great Dictator&#39;,
-        year: 1940,
-      },
-      {
-        title: &#39;Cinema Paradiso&#39;,
-        year: 1988,
-      },
-      {
-        title: &#39;The Lives of Others&#39;,
-        year: 2006,
-      },
-      {
-        title: &#39;Grave of the Fireflies&#39;,
-        year: 1988,
-      },
-      {
-        title: &#39;Paths of Glory&#39;,
-        year: 1957,
-      },
-      {
-        title: &#39;Django Unchained&#39;,
-        year: 2012,
-      },
-      {
-        title: &#39;The Shining&#39;,
-        year: 1980,
-      },
-      {
-        title: &#39;WALL·E&#39;,
-        year: 2008,
-      },
-      {
-        title: &#39;American Beauty&#39;,
-        year: 1999,
-      },
-      {
-        title: &#39;The Dark Knight Rises&#39;,
-        year: 2012,
-      },
-      {
-        title: &#39;Princess Mononoke&#39;,
-        year: 1997,
-      },
-      {
-        title: &#39;Aliens&#39;,
-        year: 1986,
-      },
-      {
-        title: &#39;Oldboy&#39;,
-        year: 2003,
-      },
-      {
-        title: &#39;Once Upon a Time in America&#39;,
-        year: 1984,
-      },
-      {
-        title: &#39;Witness for the Prosecution&#39;,
-        year: 1957,
-      },
-      {
-        title: &#39;Das Boot&#39;,
-        year: 1981,
-      },
-      {
-        title: &#39;Citizen Kane&#39;,
-        year: 1941,
-      },
-      {
-        title: &#39;North by Northwest&#39;,
-        year: 1959,
-      },
-      {
-        title: &#39;Vertigo&#39;,
-        year: 1958,
-      },
-      {
-        title: &#39;Star Wars: Episode VI - Return of the Jedi&#39;,
-        year: 1983,
-      },
-      {
-        title: &#39;Reservoir Dogs&#39;,
-        year: 1992,
-      },
-      {
-        title: &#39;Braveheart&#39;,
-        year: 1995,
-      },
-      {
-        title: &#39;M&#39;,
-        year: 1931,
-      },
-      {
-        title: &#39;Requiem for a Dream&#39;,
-        year: 2000,
-      },
-      {
-        title: &#39;Amélie&#39;,
-        year: 2001,
-      },
-      {
-        title: &#39;A Clockwork Orange&#39;,
-        year: 1971,
-      },
-      {
-        title: &#39;Like Stars on Earth&#39;,
-        year: 2007,
-      },
-      {
-        title: &#39;Taxi Driver&#39;,
-        year: 1976,
-      },
-      {
-        title: &#39;Lawrence of Arabia&#39;,
-        year: 1962,
-      },
-      {
-        title: &#39;Double Indemnity&#39;,
-        year: 1944,
-      },
-      {
-        title: &#39;Eternal Sunshine of the Spotless Mind&#39;,
-        year: 2004,
-      },
-      {
-        title: &#39;Amadeus&#39;,
-        year: 1984,
-      },
-      {
-        title: &#39;To Kill a Mockingbird&#39;,
-        year: 1962,
-      },
-      {
-        title: &#39;Toy Story 3&#39;,
-        year: 2010,
-      },
-      {
-        title: &#39;Logan&#39;,
-        year: 2017,
-      },
-      {
-        title: &#39;Full Metal Jacket&#39;,
-        year: 1987,
-      },
-      {
-        title: &#39;Dangal&#39;,
-        year: 2016,
-      },
-      {
-        title: &#39;The Sting&#39;,
-        year: 1973,
-      },
-      {
-        title: &#39;2001: A Space Odyssey&#39;,
-        year: 1968,
-      },
-      {
-        title: &quot;Singin&#39; in the Rain&quot;,
-        year: 1952,
-      },
-      {
-        title: &#39;Toy Story&#39;,
-        year: 1995,
-      },
-      {
-        title: &#39;Bicycle Thieves&#39;,
-        year: 1948,
-      },
-      {
-        title: &#39;The Kid&#39;,
-        year: 1921,
-      },
-      {
-        title: &#39;Inglourious Basterds&#39;,
-        year: 2009,
-      },
-      {
-        title: &#39;Snatch&#39;,
-        year: 2000,
-      },
-      {
-        title: &#39;3 Idiots&#39;,
-        year: 2009,
-      },
-      {
-        title: &#39;Monty Python and the Holy Grail&#39;,
-        year: 1975,
-      },
-    ]}
+    options={top100Films}
     placeholder=&quot;Select a movie&quot;
     getOptionLabel={(option: any) =&gt; option.title}
   /&gt;
@@ -1566,7 +1166,7 @@ src?: string</code></pre>
         <label for="c-3-components-box-props" class="badge ok as-toggle">10 prop types</label>
         <label for="c-3-components-box-info" class="badge info as-toggle">1 info</label>
         <label for="c-3-components-box-stories" class="badge ok as-toggle">6 stories</label>
-        <label for="c-3-components-box-docs" class="badge ok as-toggle">1 doc</label>
+        
         
       </div>
     </div>
@@ -1580,7 +1180,7 @@ src?: string</code></pre>
   
   <input id="c-3-components-box-info" class="tg tg-info" type="checkbox" hidden />
   <input id="c-3-components-box-stories" class="tg tg-stories" type="checkbox" hidden />
-  <input id="c-3-components-box-docs" class="tg tg-docs" type="checkbox" hidden />
+  
   
   <input id="c-3-components-box-props" class="tg tg-props" type="checkbox" hidden />
 
@@ -1665,12 +1265,12 @@ data-testid?: string</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Background Color Example</span>
+                <span class="ex-name">Background</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              
-              <pre><code>const BackgroundColorExample = () =&gt; (
+              <div class="hint">Use the `background` prop to change the background color.</div>
+              <pre><code>const Background = () =&gt; (
   &lt;&gt;
     &lt;Box background=&quot;attention&quot;&gt;Attention&lt;/Box&gt;
     &lt;Box background=&quot;gray-6&quot;&gt;Gray 6&lt;/Box&gt;
@@ -1680,12 +1280,12 @@ data-testid?: string</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Border Color Example</span>
+                <span class="ex-name">Border Color</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              
-              <pre><code>const BorderColorExample = () =&gt; (
+              <div class="hint">Use the `borderColor` prop to change the border color.</div>
+              <pre><code>const BorderColor = () =&gt; (
   &lt;&gt;
     &lt;Box
       borderColor=&quot;secondary&quot;
@@ -1707,12 +1307,12 @@ data-testid?: string</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Border Style Example</span>
+                <span class="ex-name">Border Style</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const BorderStyleExample = () =&gt; (
+              <pre><code>const BorderStyle = () =&gt; (
   &lt;&gt;
     &lt;Box
       borderColor=&quot;primary&quot;
@@ -1734,12 +1334,12 @@ data-testid?: string</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Border Position Example</span>
+                <span class="ex-name">Border Position</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const BorderPositionExample = () =&gt; (
+              <pre><code>const BorderPosition = () =&gt; (
   &lt;&gt;
     &lt;Box
       borderColor=&quot;primary&quot;
@@ -1802,12 +1402,12 @@ data-testid?: string</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Box Shadow Example</span>
+                <span class="ex-name">Shadow</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              
-              <pre><code>const BoxShadowExample = () =&gt; (
+              <div class="hint">Use the `boxShadow` prop to change the shadow.</div>
+              <pre><code>const Shadow = () =&gt; (
   &lt;&gt;
     &lt;Box boxShadow=&quot;light-low&quot;&gt;Light-low&lt;/Box&gt;
     &lt;Box boxShadow=&quot;light-medium&quot;&gt;Light-medium&lt;/Box&gt;
@@ -1821,60 +1421,6 @@ data-testid?: string</code></pre>
             </div>
         </div>
     
-        <div class="panel panel-docs">
-          
-          
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Docs</span>
-                <span class="badge ok">doc ok</span>
-              </div>
-              <div class="hint">./src/Box/box.mdx</div>
-              <div># Box The Box component serves as a wrapper component for quickly change `background` and ...</div>
-              <div class="mdx-content"><pre><code>import { Meta, ArgTypes, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
-import * as Stories from &#39;./box.stories&#39;;
-import { Box } from &#39;./index&#39;;
-
-&lt;Meta of={Stories} /&gt;
-
-# Box
-
-The Box component serves as a wrapper component for quickly change `background` and `border` properties.
-
-## Background
-
-Use the `background` prop to change the color of the Box background color (see [props](#component-api) section).
-
-&lt;Canvas of={Stories.BackgroundColorExample} /&gt;
-
-## Border
-
-#### Border color
-
-Use the `borderColor` prop to change the color of the Box border (see [props](#component-api) section).
-
-&lt;Canvas of={Stories.BorderColorExample} /&gt;
-
-#### Border style
-
-&lt;Canvas of={Stories.BorderStyleExample} /&gt;
-
-#### Border position
-
-&lt;Canvas of={Stories.BorderPositionExample} /&gt;
-
-## Shadow
-
-Use the `boxShadow` prop to change the shadow of the Box (see [props](#component-api) section).
-
-&lt;Canvas of={Stories.BoxShadowExample} /&gt;
-
-## Component API
-
-&lt;ArgTypes of={Box} /&gt;
-</code></pre></div>
-            </div>
-        </div>
     
   </div>
 </article>
@@ -1896,7 +1442,7 @@ Use the `boxShadow` prop to change the shadow of the Box (see [props](#component
         <label for="c-4-components-button-props" class="badge ok as-toggle">12 prop types</label>
         <label for="c-4-components-button-info" class="badge info as-toggle">1 info</label>
         <label for="c-4-components-button-stories" class="badge ok as-toggle">11 stories</label>
-        <label for="c-4-components-button-docs" class="badge ok as-toggle">1 doc</label>
+        
         
       </div>
     </div>
@@ -1910,7 +1456,7 @@ Use the `boxShadow` prop to change the shadow of the Box (see [props](#component
   
   <input id="c-4-components-button-info" class="tg tg-info" type="checkbox" hidden />
   <input id="c-4-components-button-stories" class="tg tg-stories" type="checkbox" hidden />
-  <input id="c-4-components-button-docs" class="tg tg-docs" type="checkbox" hidden />
+  
   
   <input id="c-4-components-button-props" class="tg tg-props" type="checkbox" hidden />
 
@@ -2013,12 +1559,12 @@ withoutPadding?: boolean</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Text Example</span>
+                <span class="ex-name">Text</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              
-              <pre><code>const TextExample = () =&gt; (
+              <div class="hint">The default `text` variant.</div>
+              <pre><code>const Text = () =&gt; (
   &lt;&gt;
     &lt;Button&gt;Text&lt;/Button&gt;
     &lt;Button disabled&gt;Disabled&lt;/Button&gt;
@@ -2028,12 +1574,12 @@ withoutPadding?: boolean</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Contained Example</span>
+                <span class="ex-name">Contained</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const ContainedExample = () =&gt; (
+              <pre><code>const Contained = () =&gt; (
   &lt;&gt;
     &lt;Button variant=&quot;contained&quot;&gt;Contained&lt;/Button&gt;
     &lt;Button
@@ -2048,12 +1594,12 @@ withoutPadding?: boolean</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Outlined Example</span>
+                <span class="ex-name">Outlined</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const OutlinedExample = () =&gt; (
+              <pre><code>const Outlined = () =&gt; (
   &lt;&gt;
     &lt;Button variant=&quot;outlined&quot;&gt;Outlined&lt;/Button&gt;
     &lt;Button
@@ -2068,12 +1614,12 @@ withoutPadding?: boolean</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Size Example</span>
+                <span class="ex-name">Sizes</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              
-              <pre><code>const SizeExample = () =&gt; (
+              <div class="hint">Use the `size` prop to change the size of the button: `small`, `medium` (default) or `large`.</div>
+              <pre><code>const Sizes = () =&gt; (
   &lt;&gt;
     &lt;Button
       variant=&quot;contained&quot;
@@ -2099,12 +1645,12 @@ withoutPadding?: boolean</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Default Color Example</span>
+                <span class="ex-name">Default Color</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              
-              <pre><code>const DefaultColorExample = () =&gt; (
+              <div class="hint">Use the `color` prop to change the color of the button: `default` (default), `primary`, `secondary`, `wrong` or `white`.</div>
+              <pre><code>const DefaultColor = () =&gt; (
   &lt;&gt;
     &lt;Button&gt;Text&lt;/Button&gt;
     &lt;Button variant=&quot;contained&quot;&gt;Contained&lt;/Button&gt;
@@ -2115,12 +1661,12 @@ withoutPadding?: boolean</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Primary Color Example</span>
+                <span class="ex-name">Primary Color</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const PrimaryColorExample = () =&gt; (
+              <pre><code>const PrimaryColor = () =&gt; (
   &lt;&gt;
     &lt;Button color=&quot;primary&quot;&gt;Text&lt;/Button&gt;
     &lt;Button
@@ -2141,12 +1687,12 @@ withoutPadding?: boolean</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Secondary Color Example</span>
+                <span class="ex-name">Secondary Color</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const SecondaryColorExample = () =&gt; (
+              <pre><code>const SecondaryColor = () =&gt; (
   &lt;&gt;
     &lt;Button color=&quot;secondary&quot;&gt;Text&lt;/Button&gt;
     &lt;Button
@@ -2167,12 +1713,12 @@ withoutPadding?: boolean</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Wrong Color Example</span>
+                <span class="ex-name">Wrong Color</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const WrongColorExample = () =&gt; (
+              <pre><code>const WrongColor = () =&gt; (
   &lt;&gt;
     &lt;Button color=&quot;wrong&quot;&gt;Text&lt;/Button&gt;
     &lt;Button
@@ -2193,13 +1739,16 @@ withoutPadding?: boolean</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">White Color Example</span>
+                <span class="ex-name">White Color</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              
-              <pre><code>const WhiteColorExample = () =&gt; (
-  &lt;&gt;
+              <div class="hint">Meant for dark backgrounds.</div>
+              <pre><code>const WhiteColor = () =&gt; (
+  &lt;div
+    className=&quot;bg-dark&quot;
+    style={{ display: &#39;flex&#39;, gap: 10, padding: 10 }}
+  &gt;
     &lt;Button color=&quot;white&quot;&gt;Text&lt;/Button&gt;
     &lt;Button
       color=&quot;white&quot;
@@ -2213,18 +1762,18 @@ withoutPadding?: boolean</code></pre>
     &gt;
       Outlined
     &lt;/Button&gt;
-  &lt;/&gt;
+  &lt;/div&gt;
 );</code></pre>
               
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Icon Example</span>
+                <span class="ex-name">With Icons</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              
-              <pre><code>const IconExample = () =&gt; (
+              <div class="hint">Use `startIcon` or `endIcon` to place an icon before or after the label.</div>
+              <pre><code>const WithIcons = () =&gt; (
   &lt;&gt;
     &lt;Button
       color=&quot;primary&quot;
@@ -2246,87 +1795,6 @@ withoutPadding?: boolean</code></pre>
             </div>
         </div>
     
-        <div class="panel panel-docs">
-          
-          
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Docs</span>
-                <span class="badge ok">doc ok</span>
-              </div>
-              <div class="hint">./src/Button/button.mdx</div>
-              <div># Button Buttons allow users to take actions, and make choices, with a single tap. ## Vari...</div>
-              <div class="mdx-content"><pre><code>import { Meta, ArgTypes, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
-import * as Stories from &#39;./button.stories&#39;;
-import { Button } from &#39;./index&#39;;
-
-&lt;Meta of={Stories} /&gt;
-
-# Button
-
-Buttons allow users to take actions, and make choices, with a single tap.
-
-## Variant
-
-The `Button` comes with three variants: `text` (default), `contained`, and `outlined`.
-
-#### Text button
-
-&lt;Canvas of={Stories.TextExample} /&gt;
-
-#### Contained button
-
-&lt;Canvas of={Stories.ContainedExample} /&gt;
-
-#### Outlined button
-
-&lt;Canvas of={Stories.OutlinedExample} /&gt;
-
-## Size
-
-Use the `size` prop to change the size of the button. You can set the value to `small`, `medium` (default) or `large`.
-
-&lt;Canvas of={Stories.SizeExample} /&gt;
-
-## Color
-
-Use the `color` prop to change the color of the button. You can set the value to `default` (default), `primary`, `secondary`, `wrong` or `white`.
-
-#### Default color
-
-&lt;Canvas of={Stories.DefaultColorExample} /&gt;
-
-#### Primary color
-
-&lt;Canvas of={Stories.PrimaryColorExample} /&gt;
-
-#### Secondary color
-
-&lt;Canvas of={Stories.SecondaryColorExample} /&gt;
-
-#### Wrong color
-
-&lt;Canvas of={Stories.WrongColorExample} /&gt;
-
-#### White color
-
-&lt;Canvas
-  of={Stories.WhiteColorExample}
-  className=&quot;bg-dark&quot;
-/&gt;
-
-## Icon button
-
-Sometimes you might want to have icons for certain buttons to enhance the UX of the application as we recognize logos more easily than plain text.
-
-&lt;Canvas of={Stories.IconExample} /&gt;
-
-## Component API
-
-&lt;ArgTypes of={Button} /&gt;
-</code></pre></div>
-            </div>
-        </div>
     
   </div>
 </article>
@@ -2934,7 +2402,7 @@ unmountOnExit?: boolean</code></pre>
         <label for="c-9-hooks-createdialog-props" class="badge ok as-toggle">17 prop types</label>
         
         <label for="c-9-hooks-createdialog-stories" class="badge ok as-toggle">1 story</label>
-        
+        <label for="c-9-hooks-createdialog-docs" class="badge ok as-toggle">1 doc</label>
         
       </div>
     </div>
@@ -3003,7 +2471,7 @@ function MyComponent() {
   
   
   <input id="c-9-hooks-createdialog-stories" class="tg tg-stories" type="checkbox" hidden />
-  
+  <input id="c-9-hooks-createdialog-docs" class="tg tg-docs" type="checkbox" hidden />
   
   <input id="c-9-hooks-createdialog-props" class="tg tg-props" type="checkbox" hidden />
 
@@ -3109,12 +2577,12 @@ toString: () =&gt; string</code></pre>
           
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Confirm Dialog Example</span>
+                <span class="ex-name">Confirm Dialog</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const ConfirmDialogExample = () =&gt; {
+              <pre><code>const ConfirmDialog = () =&gt; {
   const confirmDialog = useConfirmDialog();
 
   return (
@@ -3139,6 +2607,100 @@ toString: () =&gt; string</code></pre>
             </div>
         </div>
     
+        <div class="panel panel-docs">
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Docs</span>
+                <span class="badge ok">doc ok</span>
+              </div>
+              <div class="hint">./src/hooks/create_dialog.mdx</div>
+              <div>## Overview Generic hook factory for managing dialog state. The `createDialog` function cr...</div>
+              <div class="mdx-content"><pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
+import * as Stories from &#39;./create_dialog.stories&#39;;
+
+&lt;Meta of={Stories} /&gt;
+
+## Overview
+
+Generic hook factory for managing dialog state. The `createDialog` function creates a reusable hook that manages the open/close state of a dialog component and provides parameters to the dialog when opened.
+
+## Usage
+
+The `createDialog` function is a factory that accepts a component function and returns a hook. The component function receives `openParams` (the parameters passed when opening the dialog) and a `close` function.
+
+```tsx
+import {
+  Dialog,
+  DialogTitle,
+  DialogContent,
+  DialogActions,
+  Button,
+  createDialog,
+} from &#39;@peculiar/react-components&#39;;
+
+interface IConfirmDialogParams {
+  message: string;
+  onConfirm: VoidFunction;
+}
+
+const useConfirmDialog = createDialog&lt;IConfirmDialogParams&gt;(({ openParams, close }) =&gt; {
+  const handleConfirm = () =&gt; {
+    openParams.onConfirm();
+    close();
+  };
+
+  return (
+    &lt;Dialog
+      open
+      onClose={close}
+    &gt;
+      &lt;DialogTitle&gt;Confirm Action&lt;/DialogTitle&gt;
+      &lt;DialogContent dividers={false}&gt;{openParams.message}&lt;/DialogContent&gt;
+      &lt;DialogActions&gt;
+        &lt;Button onClick={close}&gt;Cancel&lt;/Button&gt;
+        &lt;Button
+          variant=&quot;contained&quot;
+          onClick={handleConfirm}
+        &gt;
+          Confirm
+        &lt;/Button&gt;
+      &lt;/DialogActions&gt;
+    &lt;/Dialog&gt;
+  );
+});
+
+// Usage in component
+function MyComponent() {
+  const confirmDialog = useConfirmDialog();
+
+  return (
+    &lt;&gt;
+      &lt;Button
+        onClick={() =&gt; {
+          confirmDialog.open({
+            message: &#39;Are you sure?&#39;,
+            onConfirm: () =&gt; {
+              console.log(&#39;Confirmed!&#39;);
+            },
+          });
+        }}
+      &gt;
+        Open Dialog
+      &lt;/Button&gt;
+      {confirmDialog.dialog}
+    &lt;/&gt;
+  );
+}
+```
+
+## Demo
+
+&lt;Canvas of={Stories.ConfirmDialog} /&gt;
+</code></pre></div>
+            </div>
+        </div>
     
   </div>
 </article>
@@ -3756,8 +3318,8 @@ unmountOnExit?: boolean</code></pre>
         <label for="c-14-components-flex-props" class="badge ok as-toggle">8 prop types</label>
         <label for="c-14-components-flex-info" class="badge info as-toggle">1 info</label>
         <label for="c-14-components-flex-stories" class="badge ok as-toggle">4 stories</label>
-        <label for="c-14-components-flex-docs" class="badge ok as-toggle">1 doc</label>
         
+        <label for="c-14-components-flex-subcomponents" class="badge ok as-toggle">1 subcomponent</label>
       </div>
     </div>
     <div class="meta" title="./src/Flex/flex.stories.tsx">components-flex · ./src/Flex/flex.stories.tsx</div>
@@ -3770,8 +3332,8 @@ unmountOnExit?: boolean</code></pre>
   
   <input id="c-14-components-flex-info" class="tg tg-info" type="checkbox" hidden />
   <input id="c-14-components-flex-stories" class="tg tg-stories" type="checkbox" hidden />
-  <input id="c-14-components-flex-docs" class="tg tg-docs" type="checkbox" hidden />
   
+  <input id="c-14-components-flex-subcomponents" class="tg tg-subcomponents" type="checkbox" hidden />
   <input id="c-14-components-flex-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
@@ -3864,12 +3426,12 @@ wrap?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &q
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Auto Layout Example</span>
+                <span class="ex-name">Auto Layout</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              
-              <pre><code>const AutoLayoutExample = () =&gt; (
+              <div class="hint">Auto-layout gives equal space to all items. When you set the width of one item, the others resize to match it.</div>
+              <pre><code>const AutoLayout = () =&gt; (
   &lt;FlexContainer gap={20}&gt;
     &lt;Flex
       size=&quot;grow&quot;
@@ -3900,12 +3462,12 @@ wrap?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &q
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Variable Width Example</span>
+                <span class="ex-name">Variable Width</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              
-              <pre><code>const VariableWidthExample = () =&gt; (
+              <div class="hint">With `size=&quot;auto&quot;` an item sizes itself to the width of its content.</div>
+              <pre><code>const VariableWidth = () =&gt; (
   &lt;FlexContainer gap={20}&gt;
     &lt;Flex
       size=&quot;auto&quot;
@@ -3936,12 +3498,12 @@ wrap?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &q
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Column Example</span>
+                <span class="ex-name">Column</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const ColumnExample = () =&gt; (
+              <pre><code>const Column = () =&gt; (
   &lt;FlexContainer
     gap={10}
     direction=&quot;column&quot;
@@ -3970,53 +3532,41 @@ wrap?: &quot;-moz-initial&quot; | &quot;inherit&quot; | &quot;initial&quot; | &q
             </div>
         </div>
     
-        <div class="panel panel-docs">
-          
-          
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Docs</span>
-                <span class="badge ok">doc ok</span>
-              </div>
-              <div class="hint">./src/Flex/flex.mdx</div>
-              <div># Flex ## Auto-layout The auto-layout feature gives equal space to all items present. When...</div>
-              <div class="mdx-content"><pre><code>import { Meta, ArgTypes, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
-import * as Stories from &#39;./flex.stories&#39;;
-import { FlexContainer, Flex } from &#39;./index&#39;;
-
-&lt;Meta of={Stories} /&gt;
-
-# Flex
-
-## Auto-layout
-
-The auto-layout feature gives equal space to all items present. When you set the width of one item, the others will automatically resize to match it.
-
-&lt;Canvas of={Stories.AutoLayoutExample} /&gt;
-
-## Variable width content
-
-When a breakpoint&#39;s value is given as `auto`, then a column&#39;s size will automatically adjust to match the width of its content. The demo below shows how this works:
-
-&lt;Canvas of={Stories.VariableWidthExample} /&gt;
-
-## Column
-
-&lt;Canvas of={Stories.ColumnExample} /&gt;
-
-## Component API
-
-### FlexContainer
-
-&lt;ArgTypes of={FlexContainer} /&gt;
-
-### Flex
-
-&lt;ArgTypes of={Flex} /&gt;
-</code></pre></div>
-            </div>
-        </div>
     
+        <div class="panel panel-subcomponents">
+          
+    <div class="note ok">
+      <div class="row">
+        <span class="ex-name">Flex</span>
+        <span class="badge ok">
+          4 prop types
+        </span>
+      </div>
+      <div class="hint">./src/Flex/index.ts</div>
+      
+      
+      
+      <pre><code>import { Flex } from &#39;@peculiar/react-components&#39;;</code></pre>
+      
+      
+      
+          <pre><code>Component: src/Flex/index.ts::Flex (react-component-meta)</code></pre>
+          <pre><code>/**
+ * The content of the component.
+ */
+children?: ReactNode
+
+/**
+ * The className of the component.
+ */
+className?: string
+
+data-testid?: string
+
+size?: &quot;auto&quot; | &quot;grow&quot;</code></pre>
+    </div>
+  
+        </div>
   </div>
 </article>
 <article
@@ -4818,260 +4368,6 @@ value?: string</code></pre>
   </div>
 </article>
 <article
-  id="palette"
-  class="card 
-  has-error
-  has-info
-  no-story-error
-  no-story-warning
-  
-  no-doc-error"
-  role="listitem"
-  aria-label="Palette">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-err"></span> Palette</h2>
-      <div class="badges">
-        <label for="c-21-palette-err" class="badge err as-toggle">API error</label>
-        <label for="c-21-palette-info" class="badge info as-toggle">1 info</label>
-        <label for="c-21-palette-stories" class="badge ok as-toggle">2 stories</label>
-        
-        
-      </div>
-    </div>
-    <div class="meta" title="./src/styles/palette.stories.tsx">palette · ./src/styles/palette.stories.tsx</div>
-    
-    
-    
-  </div>
-
-  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-21-palette-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-21-palette-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-21-palette-stories" class="tg tg-stories" type="checkbox" hidden />
-  
-  
-  
-
-  <div class="panels">
-    
-        <div class="panel panel-err">
-          
-    <div class="note err">
-      <div class="note-title">API error</div>
-      <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
-src/styles/palette.stories.tsx: (8:0)
-&gt; 8 | export default {
-    | ^
-
-./src/styles/palette.stories.tsx:
-import React from &#39;react&#39;;
-import { Color } from &#39;@peculiar/color&#39;;
-import { Typography } from &#39;../Typography&#39;;
-import { defaultThemeLight } from &#39;./default_theme&#39;;
-import { colors as colorsTheme } from &#39;./foundations&#39;;
-import { contrastThreshold } from &#39;./utils&#39;;
-
-export default {
-  title: &#39;Palette&#39;,
-};
-
-export const ColorItemExample: React.FC&lt;{ title: string; colors: Record&lt;string, string&gt; }&gt; = (
-  props,
-) =&gt; {
-  const { title, colors } = props;
-
-  return (
-    &lt;div className=&quot;color_item_custom&quot;&gt;
-      &lt;h3&gt;{title}&lt;/h3&gt;
-      &lt;ul className=&quot;color_item_custom-list&quot;&gt;
-        {Object.keys(colors).map((key) =&gt; (
-          &lt;li
-            key={key}
-            className=&quot;color_item_custom-item&quot;
-          &gt;
-            &lt;div
-              className=&quot;color_item_custom-bg&quot;
-              style={{
-                background: colors[key],
-              }}
-            /&gt;
-            &lt;div&gt;
-              &lt;Typography&gt;{key}&lt;/Typography&gt;
-              &lt;Typography
-                color=&quot;gray-9&quot;
-                variant=&quot;b3&quot;
-              &gt;
-                {colors[key]}
-              &lt;/Typography&gt;
-            &lt;/div&gt;
-          &lt;/li&gt;
-        ))}
-      &lt;/ul&gt;
-    &lt;/div&gt;
-  );
-};
-
-export const PalettePlaygroundExample = () =&gt; {
-  const [color, setColor] = React.useState&lt;string&gt;(colorsTheme.primary.primary);
-  const palette = colorsTheme.generateColorPalette(&#39;custom&#39;, color);
-
-  const contrastColorRatio = new Color(color).getContrastRatio(defaultThemeLight.color.white);
-
-  const handleChange = (event: React.ChangeEvent&lt;HTMLInputElement&gt;) =&gt; {
-    setColor(event.target.value);
-  };
-
-  return (
-    &lt;&gt;
-      &lt;div className=&quot;color_item_custom-picker&quot;&gt;
-        &lt;input
-          type=&quot;color&quot;
-          defaultValue={color}
-          className=&quot;color_item_custom-picker_input&quot;
-          onChange={handleChange}
-        /&gt;
-        &lt;h4
-          style={{
-            color:
-              contrastColorRatio &gt; contrastThreshold
-                ? defaultThemeLight.color.white
-                : defaultThemeLight.color.black,
-          }}
-          className=&quot;color_item_custom-picker_text&quot;
-        &gt;
-          {color}
-        &lt;/h4&gt;
-      &lt;/div&gt;
-      &lt;ColorItemExample
-        title=&quot;Result&quot;
-        colors={palette}
-      /&gt;
-    &lt;/&gt;
-  );
-};
-</code></pre></div>
-    </div>
-        </div>
-    
-        <div class="panel panel-info">
-          
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
-    </div>
-        </div>
-    
-    
-        <div class="panel panel-stories">
-          
-          
-          
-          <div class="note ok">
-                <div class="row">
-                  <span class="ex-name">Imports</span>
-                </div>
-                <pre><code>import { Typography } from '@peculiar/react-components';</code></pre>
-              </div>
-          
-          
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Color Item Example</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const ColorItemExample = (
-  props,
-) =&gt; {
-  const { title, colors } = props;
-
-  return (
-    &lt;div className=&quot;color_item_custom&quot;&gt;
-      &lt;h3&gt;{title}&lt;/h3&gt;
-      &lt;ul className=&quot;color_item_custom-list&quot;&gt;
-        {Object.keys(colors).map((key) =&gt; (
-          &lt;li
-            key={key}
-            className=&quot;color_item_custom-item&quot;
-          &gt;
-            &lt;div
-              className=&quot;color_item_custom-bg&quot;
-              style={{
-                background: colors[key],
-              }}
-            /&gt;
-            &lt;div&gt;
-              &lt;Typography&gt;{key}&lt;/Typography&gt;
-              &lt;Typography
-                color=&quot;gray-9&quot;
-                variant=&quot;b3&quot;
-              &gt;
-                {colors[key]}
-              &lt;/Typography&gt;
-            &lt;/div&gt;
-          &lt;/li&gt;
-        ))}
-      &lt;/ul&gt;
-    &lt;/div&gt;
-  );
-};</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Palette Playground Example</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const PalettePlaygroundExample = () =&gt; {
-  const [color, setColor] = React.useState&lt;string&gt;(colorsTheme.primary.primary);
-  const palette = colorsTheme.generateColorPalette(&#39;custom&#39;, color);
-
-  const contrastColorRatio = new Color(color).getContrastRatio(defaultThemeLight.color.white);
-
-  const handleChange = (event: React.ChangeEvent&lt;HTMLInputElement&gt;) =&gt; {
-    setColor(event.target.value);
-  };
-
-  return (
-    &lt;&gt;
-      &lt;div className=&quot;color_item_custom-picker&quot;&gt;
-        &lt;input
-          type=&quot;color&quot;
-          defaultValue={color}
-          className=&quot;color_item_custom-picker_input&quot;
-          onChange={handleChange}
-        /&gt;
-        &lt;h4
-          style={{
-            color:
-              contrastColorRatio &gt; contrastThreshold
-                ? defaultThemeLight.color.white
-                : defaultThemeLight.color.black,
-          }}
-          className=&quot;color_item_custom-picker_text&quot;
-        &gt;
-          {color}
-        &lt;/h4&gt;
-      &lt;/div&gt;
-      &lt;ColorItemExample
-        title=&quot;Result&quot;
-        colors={palette}
-      /&gt;
-    &lt;/&gt;
-  );
-};</code></pre>
-              
-            </div>
-        </div>
-    
-    
-  </div>
-</article>
-<article
   id="components-portal"
   class="card 
   no-error
@@ -5086,9 +4382,9 @@ export const PalettePlaygroundExample = () =&gt; {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Portal</h2>
       <div class="badges">
-        <label for="c-22-components-portal-props" class="badge ok as-toggle">2 prop types</label>
-        <label for="c-22-components-portal-info" class="badge info as-toggle">1 info</label>
-        <label for="c-22-components-portal-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-21-components-portal-props" class="badge ok as-toggle">2 prop types</label>
+        <label for="c-21-components-portal-info" class="badge info as-toggle">1 info</label>
+        <label for="c-21-components-portal-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -5101,11 +4397,11 @@ export const PalettePlaygroundExample = () =&gt; {
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-22-components-portal-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-22-components-portal-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-21-components-portal-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-21-components-portal-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-22-components-portal-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-21-components-portal-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -5187,9 +4483,9 @@ container?: Element | (() =&gt; Element)</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Radio</h2>
       <div class="badges">
-        <label for="c-23-components-radio-props" class="badge ok as-toggle">11 prop types</label>
-        <label for="c-23-components-radio-info" class="badge info as-toggle">1 info</label>
-        <label for="c-23-components-radio-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-22-components-radio-props" class="badge ok as-toggle">11 prop types</label>
+        <label for="c-22-components-radio-info" class="badge info as-toggle">1 info</label>
+        <label for="c-22-components-radio-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -5202,11 +4498,11 @@ container?: Element | (() =&gt; Element)</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-23-components-radio-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-23-components-radio-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-22-components-radio-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-22-components-radio-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-23-components-radio-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-22-components-radio-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -5342,9 +4638,9 @@ required?: boolean</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> SegmentedControls</h2>
       <div class="badges">
-        <label for="c-24-components-segmentedcontrols-props" class="badge ok as-toggle">4 prop types</label>
-        <label for="c-24-components-segmentedcontrols-info" class="badge info as-toggle">1 info</label>
-        <label for="c-24-components-segmentedcontrols-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-23-components-segmentedcontrols-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-23-components-segmentedcontrols-info" class="badge info as-toggle">1 info</label>
+        <label for="c-23-components-segmentedcontrols-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -5357,11 +4653,11 @@ required?: boolean</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-24-components-segmentedcontrols-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-24-components-segmentedcontrols-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-23-components-segmentedcontrols-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-23-components-segmentedcontrols-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-24-components-segmentedcontrols-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-23-components-segmentedcontrols-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -5476,9 +4772,9 @@ value: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Select</h2>
       <div class="badges">
-        <label for="c-25-components-select-props" class="badge ok as-toggle">37 prop types</label>
-        <label for="c-25-components-select-info" class="badge info as-toggle">1 info</label>
-        <label for="c-25-components-select-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-24-components-select-props" class="badge ok as-toggle">37 prop types</label>
+        <label for="c-24-components-select-info" class="badge info as-toggle">1 info</label>
+        <label for="c-24-components-select-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -5491,11 +4787,11 @@ value: string</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-25-components-select-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-25-components-select-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-24-components-select-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-24-components-select-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-25-components-select-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-24-components-select-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -5716,7 +5012,8 @@ value?: TAutocompleteValue&lt;T, Multiple&gt;</code></pre>
                 <div class="row">
                   <span class="ex-name">Imports</span>
                 </div>
-                <pre><code>import { Select } from '@peculiar/react-components';</code></pre>
+                <pre><code>import { Select } from '@peculiar/react-components';
+import { top100Films } from '../Autocomplete/top_100_films.docs';</code></pre>
               </div>
           
           
@@ -5729,408 +5026,7 @@ value?: TAutocompleteValue&lt;T, Multiple&gt;</code></pre>
               
               <pre><code>const Playground = () =&gt; (
   &lt;Select
-    options={[
-      {
-        title: &#39;The Shawshank Redemption&#39;,
-        year: 1994,
-      },
-      {
-        title: &#39;The Godfather&#39;,
-        year: 1972,
-      },
-      {
-        title: &#39;The Godfather: Part II&#39;,
-        year: 1974,
-      },
-      {
-        title: &#39;The Dark Knight&#39;,
-        year: 2008,
-      },
-      {
-        title: &#39;12 Angry Men&#39;,
-        year: 1957,
-      },
-      {
-        title: &quot;Schindler&#39;s List&quot;,
-        year: 1993,
-      },
-      {
-        title: &#39;Pulp Fiction&#39;,
-        year: 1994,
-      },
-      {
-        title: &#39;The Lord of the Rings: The Return of the King&#39;,
-        year: 2003,
-      },
-      {
-        title: &#39;The Good, the Bad and the Ugly&#39;,
-        year: 1966,
-      },
-      {
-        title: &#39;Fight Club&#39;,
-        year: 1999,
-      },
-      {
-        title: &#39;The Lord of the Rings: The Fellowship of the Ring&#39;,
-        year: 2001,
-      },
-      {
-        title: &#39;Star Wars: Episode V - The Empire Strikes Back&#39;,
-        year: 1980,
-      },
-      {
-        title: &#39;Forrest Gump&#39;,
-        year: 1994,
-      },
-      {
-        title: &#39;Inception&#39;,
-        year: 2010,
-      },
-      {
-        title: &#39;The Lord of the Rings: The Two Towers&#39;,
-        year: 2002,
-      },
-      {
-        title: &quot;One Flew Over the Cuckoo&#39;s Nest&quot;,
-        year: 1975,
-      },
-      {
-        title: &#39;Goodfellas&#39;,
-        year: 1990,
-      },
-      {
-        title: &#39;The Matrix&#39;,
-        year: 1999,
-      },
-      {
-        title: &#39;Seven Samurai&#39;,
-        year: 1954,
-      },
-      {
-        title: &#39;Star Wars: Episode IV - A New Hope&#39;,
-        year: 1977,
-      },
-      {
-        title: &#39;City of God&#39;,
-        year: 2002,
-      },
-      {
-        title: &#39;Se7en&#39;,
-        year: 1995,
-      },
-      {
-        title: &#39;The Silence of the Lambs&#39;,
-        year: 1991,
-      },
-      {
-        title: &quot;It&#39;s a Wonderful Life&quot;,
-        year: 1946,
-      },
-      {
-        title: &#39;Life Is Beautiful&#39;,
-        year: 1997,
-      },
-      {
-        title: &#39;The Usual Suspects&#39;,
-        year: 1995,
-      },
-      {
-        title: &#39;Léon: The Professional&#39;,
-        year: 1994,
-      },
-      {
-        title: &#39;Spirited Away&#39;,
-        year: 2001,
-      },
-      {
-        title: &#39;Saving Private Ryan&#39;,
-        year: 1998,
-      },
-      {
-        title: &#39;Once Upon a Time in the West&#39;,
-        year: 1968,
-      },
-      {
-        title: &#39;American History X&#39;,
-        year: 1998,
-      },
-      {
-        title: &#39;Interstellar&#39;,
-        year: 2014,
-      },
-      {
-        title: &#39;Casablanca&#39;,
-        year: 1942,
-      },
-      {
-        title: &#39;City Lights&#39;,
-        year: 1931,
-      },
-      {
-        title: &#39;Psycho&#39;,
-        year: 1960,
-      },
-      {
-        title: &#39;The Green Mile&#39;,
-        year: 1999,
-      },
-      {
-        title: &#39;The Intouchables&#39;,
-        year: 2011,
-      },
-      {
-        title: &#39;Modern Times&#39;,
-        year: 1936,
-      },
-      {
-        title: &#39;Raiders of the Lost Ark&#39;,
-        year: 1981,
-      },
-      {
-        title: &#39;Rear Window&#39;,
-        year: 1954,
-      },
-      {
-        title: &#39;The Pianist&#39;,
-        year: 2002,
-      },
-      {
-        title: &#39;The Departed&#39;,
-        year: 2006,
-      },
-      {
-        title: &#39;Terminator 2: Judgment Day&#39;,
-        year: 1991,
-      },
-      {
-        title: &#39;Back to the Future&#39;,
-        year: 1985,
-      },
-      {
-        title: &#39;Whiplash&#39;,
-        year: 2014,
-      },
-      {
-        title: &#39;Gladiator&#39;,
-        year: 2000,
-      },
-      {
-        title: &#39;Memento&#39;,
-        year: 2000,
-      },
-      {
-        title: &#39;The Prestige&#39;,
-        year: 2006,
-      },
-      {
-        title: &#39;The Lion King&#39;,
-        year: 1994,
-      },
-      {
-        title: &#39;Apocalypse Now&#39;,
-        year: 1979,
-      },
-      {
-        title: &#39;Alien&#39;,
-        year: 1979,
-      },
-      {
-        title: &#39;Sunset Boulevard&#39;,
-        year: 1950,
-      },
-      {
-        title: &#39;Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb&#39;,
-        year: 1964,
-      },
-      {
-        title: &#39;The Great Dictator&#39;,
-        year: 1940,
-      },
-      {
-        title: &#39;Cinema Paradiso&#39;,
-        year: 1988,
-      },
-      {
-        title: &#39;The Lives of Others&#39;,
-        year: 2006,
-      },
-      {
-        title: &#39;Grave of the Fireflies&#39;,
-        year: 1988,
-      },
-      {
-        title: &#39;Paths of Glory&#39;,
-        year: 1957,
-      },
-      {
-        title: &#39;Django Unchained&#39;,
-        year: 2012,
-      },
-      {
-        title: &#39;The Shining&#39;,
-        year: 1980,
-      },
-      {
-        title: &#39;WALL·E&#39;,
-        year: 2008,
-      },
-      {
-        title: &#39;American Beauty&#39;,
-        year: 1999,
-      },
-      {
-        title: &#39;The Dark Knight Rises&#39;,
-        year: 2012,
-      },
-      {
-        title: &#39;Princess Mononoke&#39;,
-        year: 1997,
-      },
-      {
-        title: &#39;Aliens&#39;,
-        year: 1986,
-      },
-      {
-        title: &#39;Oldboy&#39;,
-        year: 2003,
-      },
-      {
-        title: &#39;Once Upon a Time in America&#39;,
-        year: 1984,
-      },
-      {
-        title: &#39;Witness for the Prosecution&#39;,
-        year: 1957,
-      },
-      {
-        title: &#39;Das Boot&#39;,
-        year: 1981,
-      },
-      {
-        title: &#39;Citizen Kane&#39;,
-        year: 1941,
-      },
-      {
-        title: &#39;North by Northwest&#39;,
-        year: 1959,
-      },
-      {
-        title: &#39;Vertigo&#39;,
-        year: 1958,
-      },
-      {
-        title: &#39;Star Wars: Episode VI - Return of the Jedi&#39;,
-        year: 1983,
-      },
-      {
-        title: &#39;Reservoir Dogs&#39;,
-        year: 1992,
-      },
-      {
-        title: &#39;Braveheart&#39;,
-        year: 1995,
-      },
-      {
-        title: &#39;M&#39;,
-        year: 1931,
-      },
-      {
-        title: &#39;Requiem for a Dream&#39;,
-        year: 2000,
-      },
-      {
-        title: &#39;Amélie&#39;,
-        year: 2001,
-      },
-      {
-        title: &#39;A Clockwork Orange&#39;,
-        year: 1971,
-      },
-      {
-        title: &#39;Like Stars on Earth&#39;,
-        year: 2007,
-      },
-      {
-        title: &#39;Taxi Driver&#39;,
-        year: 1976,
-      },
-      {
-        title: &#39;Lawrence of Arabia&#39;,
-        year: 1962,
-      },
-      {
-        title: &#39;Double Indemnity&#39;,
-        year: 1944,
-      },
-      {
-        title: &#39;Eternal Sunshine of the Spotless Mind&#39;,
-        year: 2004,
-      },
-      {
-        title: &#39;Amadeus&#39;,
-        year: 1984,
-      },
-      {
-        title: &#39;To Kill a Mockingbird&#39;,
-        year: 1962,
-      },
-      {
-        title: &#39;Toy Story 3&#39;,
-        year: 2010,
-      },
-      {
-        title: &#39;Logan&#39;,
-        year: 2017,
-      },
-      {
-        title: &#39;Full Metal Jacket&#39;,
-        year: 1987,
-      },
-      {
-        title: &#39;Dangal&#39;,
-        year: 2016,
-      },
-      {
-        title: &#39;The Sting&#39;,
-        year: 1973,
-      },
-      {
-        title: &#39;2001: A Space Odyssey&#39;,
-        year: 1968,
-      },
-      {
-        title: &quot;Singin&#39; in the Rain&quot;,
-        year: 1952,
-      },
-      {
-        title: &#39;Toy Story&#39;,
-        year: 1995,
-      },
-      {
-        title: &#39;Bicycle Thieves&#39;,
-        year: 1948,
-      },
-      {
-        title: &#39;The Kid&#39;,
-        year: 1921,
-      },
-      {
-        title: &#39;Inglourious Basterds&#39;,
-        year: 2009,
-      },
-      {
-        title: &#39;Snatch&#39;,
-        year: 2000,
-      },
-      {
-        title: &#39;3 Idiots&#39;,
-        year: 2009,
-      },
-      {
-        title: &#39;Monty Python and the Holy Grail&#39;,
-        year: 1975,
-      },
-    ]}
+    options={top100Films}
     placeholder=&quot;Select a movie&quot;
     getOptionLabel={(option: any) =&gt; option.title}
   /&gt;
@@ -6157,9 +5053,9 @@ value?: TAutocompleteValue&lt;T, Multiple&gt;</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Skeleton</h2>
       <div class="badges">
-        <label for="c-26-components-skeleton-props" class="badge ok as-toggle">8 prop types</label>
-        <label for="c-26-components-skeleton-info" class="badge info as-toggle">1 info</label>
-        <label for="c-26-components-skeleton-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-25-components-skeleton-props" class="badge ok as-toggle">8 prop types</label>
+        <label for="c-25-components-skeleton-info" class="badge info as-toggle">1 info</label>
+        <label for="c-25-components-skeleton-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -6172,11 +5068,11 @@ value?: TAutocompleteValue&lt;T, Multiple&gt;</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-26-components-skeleton-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-26-components-skeleton-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-25-components-skeleton-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-25-components-skeleton-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-26-components-skeleton-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-25-components-skeleton-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -6276,9 +5172,9 @@ width?: string | number</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Slide</h2>
       <div class="badges">
-        <label for="c-27-components-animation-slide-props" class="badge ok as-toggle">15 prop types</label>
-        <label for="c-27-components-animation-slide-info" class="badge info as-toggle">1 info</label>
-        <label for="c-27-components-animation-slide-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-26-components-animation-slide-props" class="badge ok as-toggle">15 prop types</label>
+        <label for="c-26-components-animation-slide-info" class="badge info as-toggle">1 info</label>
+        <label for="c-26-components-animation-slide-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -6291,11 +5187,11 @@ width?: string | number</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-27-components-animation-slide-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-27-components-animation-slide-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-26-components-animation-slide-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-26-components-animation-slide-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-27-components-animation-slide-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-26-components-animation-slide-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -6452,9 +5348,9 @@ unmountOnExit?: boolean</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Slider</h2>
       <div class="badges">
-        <label for="c-28-components-slider-props" class="badge ok as-toggle">9 prop types</label>
-        <label for="c-28-components-slider-info" class="badge info as-toggle">1 info</label>
-        <label for="c-28-components-slider-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-27-components-slider-props" class="badge ok as-toggle">9 prop types</label>
+        <label for="c-27-components-slider-info" class="badge info as-toggle">1 info</label>
+        <label for="c-27-components-slider-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -6467,11 +5363,11 @@ unmountOnExit?: boolean</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-28-components-slider-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-28-components-slider-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-27-components-slider-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-27-components-slider-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-28-components-slider-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-27-components-slider-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -6578,9 +5474,9 @@ value?: number</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Switch</h2>
       <div class="badges">
-        <label for="c-29-components-switch-props" class="badge ok as-toggle">10 prop types</label>
-        <label for="c-29-components-switch-info" class="badge info as-toggle">1 info</label>
-        <label for="c-29-components-switch-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-28-components-switch-props" class="badge ok as-toggle">10 prop types</label>
+        <label for="c-28-components-switch-info" class="badge info as-toggle">1 info</label>
+        <label for="c-28-components-switch-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -6593,11 +5489,11 @@ value?: number</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-29-components-switch-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-29-components-switch-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-28-components-switch-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-28-components-switch-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-29-components-switch-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-28-components-switch-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -6712,9 +5608,9 @@ required?: boolean</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Tabs</h2>
       <div class="badges">
-        <label for="c-30-components-tabs-props" class="badge ok as-toggle">4 prop types</label>
-        <label for="c-30-components-tabs-info" class="badge info as-toggle">1 info</label>
-        <label for="c-30-components-tabs-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-29-components-tabs-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-29-components-tabs-info" class="badge info as-toggle">1 info</label>
+        <label for="c-29-components-tabs-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -6727,11 +5623,11 @@ required?: boolean</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-30-components-tabs-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-30-components-tabs-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-29-components-tabs-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-29-components-tabs-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-30-components-tabs-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-29-components-tabs-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -6840,9 +5736,9 @@ value: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TextareaField</h2>
       <div class="badges">
-        <label for="c-31-components-textareafield-props" class="badge ok as-toggle">17 prop types</label>
-        <label for="c-31-components-textareafield-info" class="badge info as-toggle">1 info</label>
-        <label for="c-31-components-textareafield-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-30-components-textareafield-props" class="badge ok as-toggle">17 prop types</label>
+        <label for="c-30-components-textareafield-info" class="badge info as-toggle">1 info</label>
+        <label for="c-30-components-textareafield-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -6855,11 +5751,11 @@ value: string</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-31-components-textareafield-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-31-components-textareafield-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-30-components-textareafield-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-30-components-textareafield-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-31-components-textareafield-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-30-components-textareafield-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -7007,10 +5903,10 @@ value?: string</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> TextField</h2>
       <div class="badges">
-        <label for="c-32-components-textfield-props" class="badge ok as-toggle">18 prop types</label>
-        <label for="c-32-components-textfield-info" class="badge info as-toggle">1 info</label>
-        <label for="c-32-components-textfield-stories" class="badge ok as-toggle">5 stories</label>
-        <label for="c-32-components-textfield-docs" class="badge ok as-toggle">1 doc</label>
+        <label for="c-31-components-textfield-props" class="badge ok as-toggle">18 prop types</label>
+        <label for="c-31-components-textfield-info" class="badge info as-toggle">1 info</label>
+        <label for="c-31-components-textfield-stories" class="badge ok as-toggle">5 stories</label>
+        
         
       </div>
     </div>
@@ -7022,11 +5918,11 @@ value?: string</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-32-components-textfield-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-32-components-textfield-stories" class="tg tg-stories" type="checkbox" hidden />
-  <input id="c-32-components-textfield-docs" class="tg tg-docs" type="checkbox" hidden />
+  <input id="c-31-components-textfield-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-31-components-textfield-stories" class="tg tg-stories" type="checkbox" hidden />
   
-  <input id="c-32-components-textfield-props" class="tg tg-props" type="checkbox" hidden />
+  
+  <input id="c-31-components-textfield-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -7161,12 +6057,12 @@ value?: string</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Form Example</span>
+                <span class="ex-name">Form Props</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const FormExample = () =&gt; (
+              <pre><code>const FormProps = () =&gt; (
   &lt;&gt;
     &lt;TextField
       defaultValue=&quot;Hello World&quot;
@@ -7198,12 +6094,12 @@ value?: string</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Size Example</span>
+                <span class="ex-name">Sizes</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              
-              <pre><code>const SizeExample = () =&gt; (
+              <div class="hint">Use the `size` prop to change the size of the text field: `small`, `medium` (default) or `large`.</div>
+              <pre><code>const Sizes = () =&gt; (
   &lt;&gt;
     &lt;TextField
       size=&quot;small&quot;
@@ -7226,12 +6122,12 @@ value?: string</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Color Example</span>
+                <span class="ex-name">Color</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              
-              <pre><code>const ColorExample = () =&gt; (
+              <div class="hint">Supports only the `secondary` color.</div>
+              <pre><code>const Color = () =&gt; (
   &lt;TextField
     placeholder=&quot;Color&quot;
     defaultValue=&quot;Secondary&quot;
@@ -7241,12 +6137,12 @@ value?: string</code></pre>
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Validation Example</span>
+                <span class="ex-name">Validation</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              
-              <pre><code>const ValidationExample = () =&gt; (
+              <div class="hint">The `error` prop toggles the error state. Use `errorText` to tell the user what is wrong.</div>
+              <pre><code>const Validation = () =&gt; (
   &lt;TextField
     error
     errorText=&quot;Incorrect entry.&quot;
@@ -7258,54 +6154,6 @@ value?: string</code></pre>
             </div>
         </div>
     
-        <div class="panel panel-docs">
-          
-          
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Docs</span>
-                <span class="badge ok">doc ok</span>
-              </div>
-              <div class="hint">./src/TextField/text_field.mdx</div>
-              <div># TextField Text fields let users enter and edit text. ## Form props ## Size Use the `size...</div>
-              <div class="mdx-content"><pre><code>import { Meta, ArgTypes, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
-import * as Stories from &#39;./text_field.stories&#39;;
-import { TextField } from &#39;./index&#39;;
-
-&lt;Meta of={Stories} /&gt;
-
-# TextField
-
-Text fields let users enter and edit text.
-
-## Form props
-
-&lt;Canvas of={Stories.FormExample} /&gt;
-
-## Size
-
-Use the `size` prop to change the size of the text field. You can set the value to `small`, `medium` (default) or `large`.
-
-&lt;Canvas of={Stories.SizeExample} /&gt;
-
-## Color
-
-Supports only `secondary` color.
-
-&lt;Canvas of={Stories.ColorExample} /&gt;
-
-## Validation
-
-The `error` prop toggles the error state. The `errorText` prop can then be used to provide feedback to the user about the error.
-
-&lt;Canvas of={Stories.ValidationExample} /&gt;
-
-## Component API
-
-&lt;ArgTypes of={TextField} /&gt;
-</code></pre></div>
-            </div>
-        </div>
     
   </div>
 </article>
@@ -7324,9 +6172,9 @@ The `error` prop toggles the error state. The `errorText` prop can then be used 
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Tooltip</h2>
       <div class="badges">
-        <label for="c-33-components-tooltip-props" class="badge ok as-toggle">16 prop types</label>
-        <label for="c-33-components-tooltip-info" class="badge info as-toggle">1 info</label>
-        <label for="c-33-components-tooltip-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-32-components-tooltip-props" class="badge ok as-toggle">16 prop types</label>
+        <label for="c-32-components-tooltip-info" class="badge info as-toggle">1 info</label>
+        <label for="c-32-components-tooltip-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -7339,11 +6187,11 @@ The `error` prop toggles the error state. The `errorText` prop can then be used 
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-33-components-tooltip-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-33-components-tooltip-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-32-components-tooltip-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-32-components-tooltip-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-33-components-tooltip-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-32-components-tooltip-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -7493,10 +6341,10 @@ title: ReactNode</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Typography</h2>
       <div class="badges">
-        <label for="c-34-components-typography-props" class="badge ok as-toggle">6 prop types</label>
-        <label for="c-34-components-typography-info" class="badge info as-toggle">1 info</label>
-        <label for="c-34-components-typography-stories" class="badge ok as-toggle">4 stories</label>
-        <label for="c-34-components-typography-docs" class="badge ok as-toggle">1 doc</label>
+        <label for="c-33-components-typography-props" class="badge ok as-toggle">6 prop types</label>
+        <label for="c-33-components-typography-info" class="badge info as-toggle">1 info</label>
+        <label for="c-33-components-typography-stories" class="badge ok as-toggle">4 stories</label>
+        
         
       </div>
     </div>
@@ -7508,11 +6356,11 @@ title: ReactNode</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-34-components-typography-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-34-components-typography-stories" class="tg tg-stories" type="checkbox" hidden />
-  <input id="c-34-components-typography-docs" class="tg tg-docs" type="checkbox" hidden />
+  <input id="c-33-components-typography-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-33-components-typography-stories" class="tg tg-stories" type="checkbox" hidden />
   
-  <input id="c-34-components-typography-props" class="tg tg-props" type="checkbox" hidden />
+  
+  <input id="c-33-components-typography-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -7592,12 +6440,12 @@ variant?: &quot;h1&quot; | &quot;h2&quot; | &quot;h3&quot; | &quot;h4&quot; | &q
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Variant Example</span>
+                <span class="ex-name">Variants</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const VariantExample = () =&gt; (
+              <pre><code>const Variants = () =&gt; (
   &lt;&gt;
     &lt;Typography variant=&quot;h1&quot;&gt;h1. Heading&lt;/Typography&gt;
     &lt;Typography variant=&quot;h2&quot;&gt;h2. Heading&lt;/Typography&gt;
@@ -7633,12 +6481,12 @@ variant?: &quot;h1&quot; | &quot;h2&quot; | &quot;h3&quot; | &quot;h4&quot; | &q
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Color Example</span>
+                <span class="ex-name">Colors</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              
-              <pre><code>const ColorExample = () =&gt; (
+              <div class="hint">Use the `color` prop to change the color of the text.</div>
+              <pre><code>const Colors = () =&gt; (
   &lt;&gt;
     &lt;Typography
       color=&quot;primary&quot;
@@ -7670,12 +6518,12 @@ variant?: &quot;h1&quot; | &quot;h2&quot; | &quot;h3&quot; | &quot;h4&quot; | &q
             </div>
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Truncate Example</span>
+                <span class="ex-name">Truncate</span>
                 <span class="badge ok">story ok</span>
               </div>
               
-              
-              <pre><code>const TruncateExample = () =&gt; (
+              <div class="hint">Pass the `noWrap` prop to render an ellipsis when the text exceeds the width of its container.</div>
+              <pre><code>const Truncate = () =&gt; (
   &lt;Typography noWrap&gt;
     Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries
     for previewing layouts and visual mockups.
@@ -7685,48 +6533,6 @@ variant?: &quot;h1&quot; | &quot;h2&quot; | &quot;h3&quot; | &quot;h4&quot; | &q
             </div>
         </div>
     
-        <div class="panel panel-docs">
-          
-          
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Docs</span>
-                <span class="badge ok">doc ok</span>
-              </div>
-              <div class="hint">./src/Typography/typography.mdx</div>
-              <div># Typography Use typography to present your design and content as clearly and efficiently ...</div>
-              <div class="mdx-content"><pre><code>import { Meta, ArgTypes, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
-import * as Stories from &#39;./typography.stories&#39;;
-import { Typography } from &#39;./index&#39;;
-
-&lt;Meta of={Stories} /&gt;
-
-# Typography
-
-Use typography to present your design and content as clearly and efficiently as possible.
-
-## Variant
-
-&lt;Canvas of={Stories.VariantExample} /&gt;
-
-## Color
-
-Use the `color` prop to change the color of the typography (see [props](#component-api) section).
-
-&lt;Canvas of={Stories.ColorExample} /&gt;
-
-## Truncate text
-
-Pass the `noWrap` prop to render an ellipsis when the text exceeds the width of the viewport.
-
-&lt;Canvas of={Stories.TruncateExample} /&gt;
-
-## Component API
-
-&lt;ArgTypes of={Typography} /&gt;
-</code></pre></div>
-            </div>
-        </div>
     
   </div>
 </article>
@@ -7747,8 +6553,8 @@ Pass the `noWrap` prop to render an ellipsis when the text exceeds the width of 
       <div class="badges">
         <span class="badge">no API description</span>
         
-        <label for="c-35-hooks-useclipboard-stories" class="badge ok as-toggle">1 story</label>
-        
+        <label for="c-34-hooks-useclipboard-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-34-hooks-useclipboard-docs" class="badge ok as-toggle">1 doc</label>
         
       </div>
     </div>
@@ -7761,8 +6567,8 @@ Pass the `noWrap` prop to render an ellipsis when the text exceeds the width of 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-35-hooks-useclipboard-stories" class="tg tg-stories" type="checkbox" hidden />
-  
+  <input id="c-34-hooks-useclipboard-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-34-hooks-useclipboard-docs" class="tg tg-docs" type="checkbox" hidden />
   
   
 
@@ -7785,12 +6591,12 @@ Pass the `noWrap` prop to render an ellipsis when the text exceeds the width of 
           
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Demo Example</span>
+                <span class="ex-name">Demo</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const DemoExample = () =&gt; {
+              <pre><code>const Demo = () =&gt; {
   const { copy, isCopied } = useClipboard();
 
   return (
@@ -7806,6 +6612,50 @@ Pass the `noWrap` prop to render an ellipsis when the text exceeds the width of 
             </div>
         </div>
     
+        <div class="panel panel-docs">
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Docs</span>
+                <span class="badge ok">doc ok</span>
+              </div>
+              <div class="hint">./src/hooks/use_clipboard.mdx</div>
+              <div>## Overview React hook that provides copy to clipboard functionality. ## Usage ```jsx expo...</div>
+              <div class="mdx-content"><pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
+import * as Stories from &#39;./use_clipboard.stories&#39;;
+
+&lt;Meta of={Stories} /&gt;
+
+## Overview
+
+React hook that provides copy to clipboard functionality.
+
+## Usage
+
+```jsx
+import { useClipboard } from &#39;@peculiar/react-components&#39;;
+
+export const Demo = () =&gt; {
+  const { copy, isCopied } = useClipboard();
+
+  return (
+    &lt;button
+      type=&quot;button&quot;
+      onClick={() =&gt; copy(&#39;Text to copy&#39;)}
+    &gt;
+      {isCopied ? &#39;Copied&#39; : &#39;Click to copy&#39;}
+    &lt;/button&gt;
+  );
+};
+```
+
+## Demo
+
+&lt;Canvas of={Stories.Demo} /&gt;
+</code></pre></div>
+            </div>
+        </div>
     
   </div>
 </article>
@@ -7824,10 +6674,10 @@ Pass the `noWrap` prop to render an ellipsis when the text exceeds the width of 
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> useControllableState</h2>
       <div class="badges">
-        <label for="c-36-hooks-usecontrollablestate-props" class="badge ok as-toggle">4 prop types</label>
+        <label for="c-35-hooks-usecontrollablestate-props" class="badge ok as-toggle">4 prop types</label>
         
-        <label for="c-36-hooks-usecontrollablestate-stories" class="badge ok as-toggle">1 story</label>
-        
+        <label for="c-35-hooks-usecontrollablestate-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-35-hooks-usecontrollablestate-docs" class="badge ok as-toggle">1 doc</label>
         
       </div>
     </div>
@@ -7840,10 +6690,10 @@ Pass the `noWrap` prop to render an ellipsis when the text exceeds the width of 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-36-hooks-usecontrollablestate-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-35-hooks-usecontrollablestate-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-35-hooks-usecontrollablestate-docs" class="tg tg-docs" type="checkbox" hidden />
   
-  
-  <input id="c-36-hooks-usecontrollablestate-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-35-hooks-usecontrollablestate-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -7893,12 +6743,12 @@ value?: T</code></pre>
           
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Demo Example</span>
+                <span class="ex-name">Demo</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const DemoExample = () =&gt; {
+              <pre><code>const Demo = () =&gt; {
   const [value, setValue] = useControllableState({
     defaultValue: 40,
   });
@@ -7925,6 +6775,59 @@ value?: T</code></pre>
             </div>
         </div>
     
+        <div class="panel panel-docs">
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Docs</span>
+                <span class="badge ok">doc ok</span>
+              </div>
+              <div class="hint">./src/hooks/use_controllable.mdx</div>
+              <div>## Overview React hook that allows any component handle controlled and uncontrolled modes,...</div>
+              <div class="mdx-content"><pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
+import * as Stories from &#39;./use_controllable.stories&#39;;
+
+&lt;Meta of={Stories} /&gt;
+
+## Overview
+
+React hook that allows any component handle controlled and uncontrolled modes, and provide control over its internal state.
+
+## Usage
+
+```jsx
+import { useControllableState } from &#39;@peculiar/react-components&#39;;
+
+export const Demo = () =&gt; {
+  const [value, setValue] = useControllableState({ defaultValue: 40 });
+
+  return (
+    &lt;div&gt;
+      &lt;button
+        onClick={() =&gt; setValue(value + 1)}
+        type=&quot;button&quot;
+      &gt;
+        +
+      &lt;/button&gt;
+      &lt;span&gt;{value}&lt;/span&gt;
+      &lt;button
+        onClick={() =&gt; setValue(value - 1)}
+        type=&quot;button&quot;
+      &gt;
+        -
+      &lt;/button&gt;
+    &lt;/div&gt;
+  );
+};
+```
+
+## Demo
+
+&lt;Canvas of={Stories.Demo} /&gt;
+</code></pre></div>
+            </div>
+        </div>
     
   </div>
 </article>
@@ -7943,10 +6846,10 @@ value?: T</code></pre>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> useDebounceCallback</h2>
       <div class="badges">
-        <label for="c-37-hooks-usedebouncecallback-props" class="badge ok as-toggle">9 prop types</label>
-        <label for="c-37-hooks-usedebouncecallback-info" class="badge info as-toggle">1 info</label>
-        <label for="c-37-hooks-usedebouncecallback-stories" class="badge ok as-toggle">1 story</label>
-        
+        <label for="c-36-hooks-usedebouncecallback-props" class="badge ok as-toggle">9 prop types</label>
+        <label for="c-36-hooks-usedebouncecallback-info" class="badge info as-toggle">1 info</label>
+        <label for="c-36-hooks-usedebouncecallback-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-36-hooks-usedebouncecallback-docs" class="badge ok as-toggle">1 doc</label>
         
       </div>
     </div>
@@ -7958,11 +6861,11 @@ value?: T</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-37-hooks-usedebouncecallback-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-37-hooks-usedebouncecallback-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-36-hooks-usedebouncecallback-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-36-hooks-usedebouncecallback-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-36-hooks-usedebouncecallback-docs" class="tg tg-docs" type="checkbox" hidden />
   
-  
-  <input id="c-37-hooks-usedebouncecallback-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-36-hooks-usedebouncecallback-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -8040,12 +6943,12 @@ toString: () =&gt; string</code></pre>
           
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Demo Example</span>
+                <span class="ex-name">Demo</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const DemoExample = () =&gt; {
+              <pre><code>const Demo = () =&gt; {
   const [value, setValue] = React.useState(&#39;&#39;);
   const setValueDebounced = useDebounceCallback(setValue, 300);
 
@@ -8066,6 +6969,55 @@ toString: () =&gt; string</code></pre>
             </div>
         </div>
     
+        <div class="panel panel-docs">
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Docs</span>
+                <span class="badge ok">doc ok</span>
+              </div>
+              <div class="hint">./src/hooks/use_debounce_callback.mdx</div>
+              <div>## Overview React hook that makes passed function debounced, otherwise acts like `useCallb...</div>
+              <div class="mdx-content"><pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
+import * as Stories from &#39;./use_debounce_callback.stories&#39;;
+
+&lt;Meta of={Stories} /&gt;
+
+## Overview
+
+React hook that makes passed function debounced, otherwise acts like `useCallback`.
+
+## Usage
+
+```jsx
+import { useDebounceCallback } from &#39;@peculiar/react-components&#39;;
+
+export const Demo = () =&gt; {
+  const [value, setValue] = React.useState(&#39;&#39;);
+  const setValueDebounced = useDebounceCallback(setValue, 300);
+
+  return (
+    &lt;&gt;
+      &lt;p&gt;Below state will update 300ms after last change.&lt;/p&gt;
+      &lt;p&gt;The input&amp;apos;s value is: {value}&lt;/p&gt;
+      &lt;input
+        type=&quot;text&quot;
+        onChange={(event) =&gt; {
+          setValueDebounced(event.target.value);
+        }}
+      /&gt;
+    &lt;/&gt;
+  );
+};
+```
+
+## Demo
+
+&lt;Canvas of={Stories.Demo} /&gt;
+</code></pre></div>
+            </div>
+        </div>
     
   </div>
 </article>
@@ -8086,8 +7038,8 @@ toString: () =&gt; string</code></pre>
       <div class="badges">
         <span class="badge">no API description</span>
         
-        <label for="c-38-hooks-useid-stories" class="badge ok as-toggle">1 story</label>
-        
+        <label for="c-37-hooks-useid-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-37-hooks-useid-docs" class="badge ok as-toggle">1 doc</label>
         
       </div>
     </div>
@@ -8100,8 +7052,8 @@ toString: () =&gt; string</code></pre>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-38-hooks-useid-stories" class="tg tg-stories" type="checkbox" hidden />
-  
+  <input id="c-37-hooks-useid-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-37-hooks-useid-docs" class="tg tg-docs" type="checkbox" hidden />
   
   
 
@@ -8124,12 +7076,12 @@ toString: () =&gt; string</code></pre>
           
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Demo Example</span>
+                <span class="ex-name">Demo</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const DemoExample = () =&gt; {
+              <pre><code>const Demo = () =&gt; {
   const id = useId();
 
   return &lt;div&gt;ID is: {id}&lt;/div&gt;;
@@ -8138,6 +7090,43 @@ toString: () =&gt; string</code></pre>
             </div>
         </div>
     
+        <div class="panel panel-docs">
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Docs</span>
+                <span class="badge ok">doc ok</span>
+              </div>
+              <div class="hint">./src/hooks/use_id.mdx</div>
+              <div>## Overview React hook for generating unique IDs that can be passed to accessibility attri...</div>
+              <div class="mdx-content"><pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
+import * as Stories from &#39;./use_id.stories&#39;;
+
+&lt;Meta of={Stories} /&gt;
+
+## Overview
+
+React hook for generating unique IDs that can be passed to accessibility attributes.
+
+## Usage
+
+```jsx
+import { useId } from &#39;@peculiar/react-components&#39;;
+
+const Demo = () =&gt; {
+  const id = useId();
+
+  return &lt;div&gt;ID is: {id}&lt;/div&gt;;
+};
+```
+
+## Demo
+
+&lt;Canvas of={Stories.Demo} /&gt;
+</code></pre></div>
+            </div>
+        </div>
     
   </div>
 </article>
@@ -8158,8 +7147,8 @@ toString: () =&gt; string</code></pre>
       <div class="badges">
         <span class="badge">no API description</span>
         
-        <label for="c-39-hooks-useintersectionobserver-stories" class="badge ok as-toggle">1 story</label>
-        
+        <label for="c-38-hooks-useintersectionobserver-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-38-hooks-useintersectionobserver-docs" class="badge ok as-toggle">1 doc</label>
         
       </div>
     </div>
@@ -8185,8 +7174,8 @@ function App(){
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-39-hooks-useintersectionobserver-stories" class="tg tg-stories" type="checkbox" hidden />
-  
+  <input id="c-38-hooks-useintersectionobserver-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-38-hooks-useintersectionobserver-docs" class="tg tg-docs" type="checkbox" hidden />
   
   
 
@@ -8209,12 +7198,12 @@ function App(){
           
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Demo Example</span>
+                <span class="ex-name">Demo</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const DemoExample = () =&gt;
+              <pre><code>const Demo = () =&gt;
   Array.from({
     length: 5,
   }).map((_, index) =&gt; (
@@ -8227,6 +7216,72 @@ function App(){
             </div>
         </div>
     
+        <div class="panel panel-docs">
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Docs</span>
+                <span class="badge ok">doc ok</span>
+              </div>
+              <div class="hint">./src/hooks/use_intersection_observer.mdx</div>
+              <div>## Overview React hook detects visibility of a component on the viewport using the nativel...</div>
+              <div class="mdx-content"><pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
+import * as Stories from &#39;./use_intersection_observer.stories&#39;;
+
+&lt;Meta of={Stories} /&gt;
+
+## Overview
+
+React hook detects visibility of a component on the viewport using the natively present in the browser.
+
+## Usage
+
+```jsx
+import { useIntersectionObserver } from &#39;@peculiar/react-components&#39;;
+
+const Section = (props: { title: string }) =&gt; {
+  const { title } = props;
+  const [refIntersecting, { isIntersecting }] = useIntersectionObserver();
+
+  console.log(`Render Section ${title}`, { isIntersecting });
+
+  return (
+    &lt;div
+      ref={refIntersecting}
+      style={{
+        height: &#39;20vh&#39;,
+        display: &#39;flex&#39;,
+        border: &#39;1px dashed #000&#39;,
+        fontSize: &#39;2rem&#39;,
+      }}
+    &gt;
+      &lt;div style={{ margin: &#39;auto&#39; }}&gt;
+        {title}
+      &lt;/div&gt;
+    &lt;/div&gt;
+  );
+};
+
+export const Demo = () =&gt; (
+  Array.from({ length: 5 }).map((_, index) =&gt; (
+    &lt;Section
+      key={index}
+      title={`${index + 1}`}
+    /&gt;
+  ))
+);
+```
+
+## Demo
+
+&lt;Canvas
+  of={Stories.Demo}
+  sourceState=&quot;none&quot;
+/&gt;
+</code></pre></div>
+            </div>
+        </div>
     
   </div>
 </article>
@@ -8247,8 +7302,8 @@ function App(){
       <div class="badges">
         <span class="badge">no API description</span>
         
-        <label for="c-40-hooks-usemediaquery-stories" class="badge ok as-toggle">1 story</label>
-        
+        <label for="c-39-hooks-usemediaquery-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-39-hooks-usemediaquery-docs" class="badge ok as-toggle">1 doc</label>
         
       </div>
     </div>
@@ -8262,8 +7317,8 @@ hook will always return `false` when rendering on the server.</div>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-40-hooks-usemediaquery-stories" class="tg tg-stories" type="checkbox" hidden />
-  
+  <input id="c-39-hooks-usemediaquery-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-39-hooks-usemediaquery-docs" class="tg tg-docs" type="checkbox" hidden />
   
   
 
@@ -8286,12 +7341,12 @@ hook will always return `false` when rendering on the server.</div>
           
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Demo Example</span>
+                <span class="ex-name">Demo</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const DemoExample = () =&gt; {
+              <pre><code>const Demo = () =&gt; {
   const isWide = useMediaQuery(&#39;(min-width: 480px)&#39;);
 
   return &lt;div&gt;Screen is wide: {isWide ? &#39;Yes&#39; : &#39;No&#39;}&lt;/div&gt;;
@@ -8300,6 +7355,43 @@ hook will always return `false` when rendering on the server.</div>
             </div>
         </div>
     
+        <div class="panel panel-docs">
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Docs</span>
+                <span class="badge ok">doc ok</span>
+              </div>
+              <div class="hint">./src/hooks/use_media_query.mdx</div>
+              <div>## Overview React hook that tracks state of a CSS media query. ## Usage ```jsx const Demo ...</div>
+              <div class="mdx-content"><pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
+import * as Stories from &#39;./use_media_query.stories&#39;;
+
+&lt;Meta of={Stories} /&gt;
+
+## Overview
+
+React hook that tracks state of a CSS media query.
+
+## Usage
+
+```jsx
+import { useMediaQuery } from &#39;@peculiar/react-components&#39;;
+
+const Demo = () =&gt; {
+  const isWide = useMediaQuery(&#39;(min-width: 480px)&#39;);
+
+  return &lt;div&gt;Screen is wide: {isWide ? &#39;Yes&#39; : &#39;No&#39;}&lt;/div&gt;;
+};
+```
+
+## Demo
+
+&lt;Canvas of={Stories.Demo} /&gt;
+</code></pre></div>
+            </div>
+        </div>
     
   </div>
 </article>
@@ -8318,10 +7410,10 @@ hook will always return `false` when rendering on the server.</div>
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> useMount</h2>
       <div class="badges">
-        <label for="c-41-hooks-usemount-props" class="badge ok as-toggle">9 prop types</label>
+        <label for="c-40-hooks-usemount-props" class="badge ok as-toggle">9 prop types</label>
         
-        <label for="c-41-hooks-usemount-stories" class="badge ok as-toggle">1 story</label>
-        
+        <label for="c-40-hooks-usemount-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-40-hooks-usemount-docs" class="badge ok as-toggle">1 doc</label>
         
       </div>
     </div>
@@ -8334,10 +7426,10 @@ hook will always return `false` when rendering on the server.</div>
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-41-hooks-usemount-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-40-hooks-usemount-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-40-hooks-usemount-docs" class="tg tg-docs" type="checkbox" hidden />
   
-  
-  <input id="c-41-hooks-usemount-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-40-hooks-usemount-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -8408,12 +7500,12 @@ toString: () =&gt; string</code></pre>
           
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Demo Example</span>
+                <span class="ex-name">Demo</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const DemoExample = () =&gt; {
+              <pre><code>const Demo = () =&gt; {
   const [mounted, setMounted] = useState(false);
 
   return (
@@ -8432,6 +7524,57 @@ toString: () =&gt; string</code></pre>
             </div>
         </div>
     
+        <div class="panel panel-docs">
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Docs</span>
+                <span class="badge ok">doc ok</span>
+              </div>
+              <div class="hint">./src/hooks/use_mount.mdx</div>
+              <div>## Overview React hook that runs a callback only once when the component mounts. ## Usage ...</div>
+              <div class="mdx-content"><pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
+import * as Stories from &#39;./use_mount.stories&#39;;
+
+&lt;Meta of={Stories} /&gt;
+
+## Overview
+
+React hook that runs a callback only once when the component mounts.
+
+## Usage
+
+```jsx
+import { useMount } from &#39;@peculiar/react-components&#39;;
+
+function Child() {
+  useMount(() =&gt; {
+    alert(&#39;I have been mounted&#39;);
+  });
+
+  return &lt;div&gt;&lt;/div&gt;;
+}
+
+export const Demo = () =&gt; {
+  const [mounted, setMounted] = useState(false);
+
+  return (
+    &lt;div&gt;
+      &lt;button onClick={() =&gt; setMounted((b) =&gt; !b)}&gt;{mounted ? &#39;Mounted&#39; : &#39;UnMounted&#39;}&lt;/button&gt;
+
+      {mounted ? &lt;Child /&gt; : null}
+    &lt;/div&gt;
+  );
+};
+```
+
+## Demo
+
+&lt;Canvas of={Stories.Demo} /&gt;
+</code></pre></div>
+            </div>
+        </div>
     
   </div>
 </article>
@@ -8451,9 +7594,9 @@ toString: () =&gt; string</code></pre>
       <h2><span class="status-dot dot-ok"></span> useToast</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-42-hooks-usetoast-info" class="badge info as-toggle">1 info</label>
-        <label for="c-42-hooks-usetoast-stories" class="badge ok as-toggle">1 story</label>
-        
+        <label for="c-41-hooks-usetoast-info" class="badge info as-toggle">1 info</label>
+        <label for="c-41-hooks-usetoast-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-41-hooks-usetoast-docs" class="badge ok as-toggle">1 doc</label>
         
       </div>
     </div>
@@ -8465,9 +7608,9 @@ toString: () =&gt; string</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-42-hooks-usetoast-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-42-hooks-usetoast-stories" class="tg tg-stories" type="checkbox" hidden />
-  
+  <input id="c-41-hooks-usetoast-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-41-hooks-usetoast-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-41-hooks-usetoast-docs" class="tg tg-docs" type="checkbox" hidden />
   
   
 
@@ -8497,20 +7640,98 @@ toString: () =&gt; string</code></pre>
           
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Demo Example</span>
+                <span class="ex-name">Demo</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const DemoExample = () =&gt; (
+              <pre><code>const Demo = () =&gt; (
   &lt;ToastProvider maxToasts={4}&gt;
-    &lt;ToastStatusExample /&gt;
+    &lt;ToastStatuses /&gt;
   &lt;/ToastProvider&gt;
 );</code></pre>
               
             </div>
         </div>
     
+        <div class="panel panel-docs">
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Docs</span>
+                <span class="badge ok">doc ok</span>
+              </div>
+              <div class="hint">./src/Toast/use_toast.mdx</div>
+              <div>## Overview The `useToast` hook is a React hook that allows components to easily display t...</div>
+              <div class="mdx-content"><pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
+import * as Stories from &#39;./use_toast.stories&#39;;
+
+&lt;Meta of={Stories} /&gt;
+
+## Overview
+
+The `useToast` hook is a React hook that allows components to easily display toast notifications. It provides a simple interface to add toast notifications with customizable messages, variants, and options like enabling/disabling icons and making the toast closable.
+
+**Warning**: Make sure to include `ToastProvider` at the root of your component tree to enable toast notifications throughout your application.
+
+## Usage
+
+```jsx
+import { useToast, ToastProvider } from &#39;@peculiar/react-components&#39;;
+
+const ToastStatuses = () =&gt; {
+  const { addToast, removeAllToasts } = useToast();
+  const statuses = [&#39;success&#39;, &#39;wrong&#39;, &#39;attention&#39;, &#39;pending&#39;];
+
+  return (
+    &lt;div
+      style={{
+        display: &#39;flex&#39;,
+        flexDirection: &#39;column&#39;,
+        alignItems: &#39;baseline&#39;,
+        gap: 10,
+      }}
+    &gt;
+      {statuses.map((status) =&gt; (
+        &lt;button
+          key={status}
+          type=&quot;button&quot;
+          onClick={() =&gt; {
+            addToast({
+              message: `${status} toast`,
+              variant: status,
+              disableIcon: false,
+              isClosable: true,
+            });
+          }}
+        &gt;
+          Show {status} toast
+        &lt;/button&gt;
+      ))}
+      &lt;button
+        type=&quot;button&quot;
+        onClick={removeAllToasts}
+      &gt;
+        Remove all toasts
+      &lt;/button&gt;
+    &lt;/div&gt;
+  );
+};
+
+export const Demo = () =&gt; (
+  &lt;ToastProvider maxToasts={4}&gt;
+    &lt;ToastStatuses /&gt;
+  &lt;/ToastProvider&gt;
+);
+```
+
+## Demo
+
+&lt;Canvas of={Stories.Demo} /&gt;
+</code></pre></div>
+            </div>
+        </div>
     
   </div>
 </article>
@@ -8530,9 +7751,9 @@ toString: () =&gt; string</code></pre>
       <h2><span class="status-dot dot-ok"></span> useWindowEventListener</h2>
       <div class="badges">
         <span class="badge">no API description</span>
-        <label for="c-43-hooks-usewindoweventlistener-info" class="badge info as-toggle">1 info</label>
-        <label for="c-43-hooks-usewindoweventlistener-stories" class="badge ok as-toggle">1 story</label>
-        
+        <label for="c-42-hooks-usewindoweventlistener-info" class="badge info as-toggle">1 info</label>
+        <label for="c-42-hooks-usewindoweventlistener-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-42-hooks-usewindoweventlistener-docs" class="badge ok as-toggle">1 doc</label>
         
       </div>
     </div>
@@ -8544,9 +7765,9 @@ toString: () =&gt; string</code></pre>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
-  <input id="c-43-hooks-usewindoweventlistener-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-43-hooks-usewindoweventlistener-stories" class="tg tg-stories" type="checkbox" hidden />
-  
+  <input id="c-42-hooks-usewindoweventlistener-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-42-hooks-usewindoweventlistener-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-42-hooks-usewindoweventlistener-docs" class="tg tg-docs" type="checkbox" hidden />
   
   
 
@@ -8576,12 +7797,12 @@ toString: () =&gt; string</code></pre>
           
             <div class="note ok">
               <div class="row">
-                <span class="ex-name">Demo Example</span>
+                <span class="ex-name">Demo</span>
                 <span class="badge ok">story ok</span>
               </div>
               
               
-              <pre><code>const DemoExample = () =&gt; {
+              <pre><code>const Demo = () =&gt; {
   const [count, setCount] = React.useState(0);
 
   const handleWindowClick = () =&gt; {
@@ -8601,275 +7822,59 @@ toString: () =&gt; string</code></pre>
             </div>
         </div>
     
+        <div class="panel panel-docs">
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Docs</span>
+                <span class="badge ok">doc ok</span>
+              </div>
+              <div class="hint">./src/hooks/use_window_event_listener.mdx</div>
+              <div>## Overview React hook that enables you to add event listeners to a window element within ...</div>
+              <div class="mdx-content"><pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
+import * as Stories from &#39;./use_window_event_listener.stories&#39;;
+
+&lt;Meta of={Stories} /&gt;
+
+## Overview
+
+React hook that enables you to add event listeners to a window element within a React component.
+
+## Usage
+
+```jsx
+import { useWindowEventListener } from &#39;@peculiar/react-components&#39;;
+
+export const Demo = () =&gt; {
+  const [count, setCount] = React.useState(0);
+
+  const handleWindowClick = () =&gt; {
+    setCount((prevState) =&gt; prevState + 1);
+  };
+
+  useWindowEventListener(&#39;click&#39;, handleWindowClick);
+
+  return (
+    &lt;p&gt;
+      Click window count: &amp;nbsp;
+      {count}
+    &lt;/p&gt;
+  );
+};
+```
+
+## Demo
+
+&lt;Canvas of={Stories.Demo} /&gt;
+</code></pre></div>
+            </div>
+        </div>
     
   </div>
 </article>
     </div>
-    <div class="error-groups" role="region" aria-label="API error groups">
-        <section class="group">
-          <input id="no-component-found-toggle" class="group-tg" type="checkbox" hidden />
-          <label for="no-component-found-toggle" class="group-header">
-            <span class="caret">▸</span>
-            <span class="group-title">No component found</span>
-            <span class="group-count">1</span>
-          </label>
-          <div class="group-cards">
-<article
-  
-  class="card 
-  has-error
-  has-info
-  no-story-error
-  no-story-warning
-  
-  no-doc-error"
-  role="listitem"
-  aria-label="Palette">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-err"></span> Palette</h2>
-      <div class="badges">
-        <label for="c-error-0-palette-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-0-palette-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-0-palette-stories" class="badge ok as-toggle">2 stories</label>
-        
-        
-      </div>
-    </div>
-    <div class="meta" title="./src/styles/palette.stories.tsx">palette · ./src/styles/palette.stories.tsx</div>
     
-    
-    
-  </div>
-
-  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-0-palette-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-0-palette-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-0-palette-stories" class="tg tg-stories" type="checkbox" hidden />
-  
-  
-  
-
-  <div class="panels">
-    
-        <div class="panel panel-err">
-          
-    <div class="note err">
-      <div class="note-title">API error</div>
-      <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
-src/styles/palette.stories.tsx: (8:0)
-&gt; 8 | export default {
-    | ^
-
-./src/styles/palette.stories.tsx:
-import React from &#39;react&#39;;
-import { Color } from &#39;@peculiar/color&#39;;
-import { Typography } from &#39;../Typography&#39;;
-import { defaultThemeLight } from &#39;./default_theme&#39;;
-import { colors as colorsTheme } from &#39;./foundations&#39;;
-import { contrastThreshold } from &#39;./utils&#39;;
-
-export default {
-  title: &#39;Palette&#39;,
-};
-
-export const ColorItemExample: React.FC&lt;{ title: string; colors: Record&lt;string, string&gt; }&gt; = (
-  props,
-) =&gt; {
-  const { title, colors } = props;
-
-  return (
-    &lt;div className=&quot;color_item_custom&quot;&gt;
-      &lt;h3&gt;{title}&lt;/h3&gt;
-      &lt;ul className=&quot;color_item_custom-list&quot;&gt;
-        {Object.keys(colors).map((key) =&gt; (
-          &lt;li
-            key={key}
-            className=&quot;color_item_custom-item&quot;
-          &gt;
-            &lt;div
-              className=&quot;color_item_custom-bg&quot;
-              style={{
-                background: colors[key],
-              }}
-            /&gt;
-            &lt;div&gt;
-              &lt;Typography&gt;{key}&lt;/Typography&gt;
-              &lt;Typography
-                color=&quot;gray-9&quot;
-                variant=&quot;b3&quot;
-              &gt;
-                {colors[key]}
-              &lt;/Typography&gt;
-            &lt;/div&gt;
-          &lt;/li&gt;
-        ))}
-      &lt;/ul&gt;
-    &lt;/div&gt;
-  );
-};
-
-export const PalettePlaygroundExample = () =&gt; {
-  const [color, setColor] = React.useState&lt;string&gt;(colorsTheme.primary.primary);
-  const palette = colorsTheme.generateColorPalette(&#39;custom&#39;, color);
-
-  const contrastColorRatio = new Color(color).getContrastRatio(defaultThemeLight.color.white);
-
-  const handleChange = (event: React.ChangeEvent&lt;HTMLInputElement&gt;) =&gt; {
-    setColor(event.target.value);
-  };
-
-  return (
-    &lt;&gt;
-      &lt;div className=&quot;color_item_custom-picker&quot;&gt;
-        &lt;input
-          type=&quot;color&quot;
-          defaultValue={color}
-          className=&quot;color_item_custom-picker_input&quot;
-          onChange={handleChange}
-        /&gt;
-        &lt;h4
-          style={{
-            color:
-              contrastColorRatio &gt; contrastThreshold
-                ? defaultThemeLight.color.white
-                : defaultThemeLight.color.black,
-          }}
-          className=&quot;color_item_custom-picker_text&quot;
-        &gt;
-          {color}
-        &lt;/h4&gt;
-      &lt;/div&gt;
-      &lt;ColorItemExample
-        title=&quot;Result&quot;
-        colors={palette}
-      /&gt;
-    &lt;/&gt;
-  );
-};
-</code></pre></div>
-    </div>
-        </div>
-    
-        <div class="panel panel-info">
-          
-    <div class="note info">
-      <div class="note-title">Info</div>
-      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
-    </div>
-        </div>
-    
-    
-        <div class="panel panel-stories">
-          
-          
-          
-          <div class="note ok">
-                <div class="row">
-                  <span class="ex-name">Imports</span>
-                </div>
-                <pre><code>import { Typography } from '@peculiar/react-components';</code></pre>
-              </div>
-          
-          
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Color Item Example</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const ColorItemExample = (
-  props,
-) =&gt; {
-  const { title, colors } = props;
-
-  return (
-    &lt;div className=&quot;color_item_custom&quot;&gt;
-      &lt;h3&gt;{title}&lt;/h3&gt;
-      &lt;ul className=&quot;color_item_custom-list&quot;&gt;
-        {Object.keys(colors).map((key) =&gt; (
-          &lt;li
-            key={key}
-            className=&quot;color_item_custom-item&quot;
-          &gt;
-            &lt;div
-              className=&quot;color_item_custom-bg&quot;
-              style={{
-                background: colors[key],
-              }}
-            /&gt;
-            &lt;div&gt;
-              &lt;Typography&gt;{key}&lt;/Typography&gt;
-              &lt;Typography
-                color=&quot;gray-9&quot;
-                variant=&quot;b3&quot;
-              &gt;
-                {colors[key]}
-              &lt;/Typography&gt;
-            &lt;/div&gt;
-          &lt;/li&gt;
-        ))}
-      &lt;/ul&gt;
-    &lt;/div&gt;
-  );
-};</code></pre>
-              
-            </div>
-            <div class="note ok">
-              <div class="row">
-                <span class="ex-name">Palette Playground Example</span>
-                <span class="badge ok">story ok</span>
-              </div>
-              
-              
-              <pre><code>const PalettePlaygroundExample = () =&gt; {
-  const [color, setColor] = React.useState&lt;string&gt;(colorsTheme.primary.primary);
-  const palette = colorsTheme.generateColorPalette(&#39;custom&#39;, color);
-
-  const contrastColorRatio = new Color(color).getContrastRatio(defaultThemeLight.color.white);
-
-  const handleChange = (event: React.ChangeEvent&lt;HTMLInputElement&gt;) =&gt; {
-    setColor(event.target.value);
-  };
-
-  return (
-    &lt;&gt;
-      &lt;div className=&quot;color_item_custom-picker&quot;&gt;
-        &lt;input
-          type=&quot;color&quot;
-          defaultValue={color}
-          className=&quot;color_item_custom-picker_input&quot;
-          onChange={handleChange}
-        /&gt;
-        &lt;h4
-          style={{
-            color:
-              contrastColorRatio &gt; contrastThreshold
-                ? defaultThemeLight.color.white
-                : defaultThemeLight.color.black,
-          }}
-          className=&quot;color_item_custom-picker_text&quot;
-        &gt;
-          {color}
-        &lt;/h4&gt;
-      &lt;/div&gt;
-      &lt;ColorItemExample
-        title=&quot;Result&quot;
-        colors={palette}
-      /&gt;
-    &lt;/&gt;
-  );
-};</code></pre>
-              
-            </div>
-        </div>
-    
-    
-  </div>
-</article></div>
-        </section>
-      </div>
     <h2 class="section-title">Unattached Docs</h2>
     <div class="grid" role="list">
       
@@ -9057,7 +8062,7 @@ To change the root element, pass the `cssVarsRoot` prop to `ThemeProvider` and s
         <div class="panel panel-content">
           <div class="mdx-content">
             <pre><code>import { Meta } from &#39;@storybook/addon-docs/blocks&#39;;
-import { ColorItemExample } from &#39;./palette.stories&#39;;
+import { ColorSwatches } from &#39;./palette.docs&#39;;
 import { colors } from &#39;./foundations&#39;;
 
 &lt;Meta title=&quot;Customization/Palette&quot; /&gt;
@@ -9068,31 +8073,31 @@ The palette enables you to modify the color of the components to suit your brand
 
 ## Colors
 
-&lt;ColorItemExample
+&lt;ColorSwatches
   title=&quot;Primary&quot;
   colors={colors.primary}
 /&gt;
-&lt;ColorItemExample
+&lt;ColorSwatches
   title=&quot;Secondary&quot;
   colors={colors.secondary}
 /&gt;
-&lt;ColorItemExample
+&lt;ColorSwatches
   title=&quot;Wrong&quot;
   colors={colors.wrong}
 /&gt;
-&lt;ColorItemExample
+&lt;ColorSwatches
   title=&quot;Attention&quot;
   colors={colors.attention}
 /&gt;
-&lt;ColorItemExample
+&lt;ColorSwatches
   title=&quot;Success&quot;
   colors={colors.success}
 /&gt;
-&lt;ColorItemExample
+&lt;ColorSwatches
   title=&quot;Grayscale&quot;
   colors={colors.grayscale}
 /&gt;
-&lt;ColorItemExample
+&lt;ColorSwatches
   title=&quot;Additional&quot;
   colors={colors.additional}
 /&gt;
@@ -9127,7 +8132,7 @@ The palette enables you to modify the color of the components to suit your brand
         <div class="panel panel-content">
           <div class="mdx-content">
             <pre><code>import { Meta } from &#39;@storybook/addon-docs/blocks&#39;;
-import { ColorItemExample } from &#39;./palette.stories&#39;;
+import { ColorSwatches } from &#39;./palette.docs&#39;;
 import { colors } from &#39;./foundations&#39;;
 
 &lt;Meta title=&quot;Customization/Dark mode&quot; /&gt;
@@ -9150,31 +8155,31 @@ function App() {
 
 ## Colors dark
 
-&lt;ColorItemExample
+&lt;ColorSwatches
   title=&quot;Primary&quot;
   colors={colors.primaryDark}
 /&gt;
-&lt;ColorItemExample
+&lt;ColorSwatches
   title=&quot;Secondary&quot;
   colors={colors.secondaryDark}
 /&gt;
-&lt;ColorItemExample
+&lt;ColorSwatches
   title=&quot;Wrong&quot;
   colors={colors.wrongDark}
 /&gt;
-&lt;ColorItemExample
+&lt;ColorSwatches
   title=&quot;Attention&quot;
   colors={colors.attentionDark}
 /&gt;
-&lt;ColorItemExample
+&lt;ColorSwatches
   title=&quot;Success&quot;
   colors={colors.successDark}
 /&gt;
-&lt;ColorItemExample
+&lt;ColorSwatches
   title=&quot;Grayscale&quot;
   colors={colors.grayscaleDark}
 /&gt;
-&lt;ColorItemExample
+&lt;ColorSwatches
   title=&quot;Additional&quot;
   colors={colors.additionalDark}
 /&gt;
@@ -9209,13 +8214,13 @@ function App() {
         <div class="panel panel-content">
           <div class="mdx-content">
             <pre><code>import { Meta } from &#39;@storybook/addon-docs/blocks&#39;;
-import { PalettePlaygroundExample } from &#39;./palette.stories&#39;;
+import { PalettePlayground } from &#39;./palette.docs&#39;;
 
 &lt;Meta title=&quot;Customization/Palette Playground&quot; /&gt;
 
 # Palette Playground
 
-&lt;PalettePlaygroundExample /&gt;
+&lt;PalettePlayground /&gt;
 </code></pre>
           </div>
         </div>
@@ -9300,733 +8305,6 @@ import {
     &lt;WarningIcon /&gt;
   &lt;/IconItem&gt;
 &lt;/IconGallery&gt;
-</code></pre>
-          </div>
-        </div>
-  </div>
-</article>
-<article
-  class="card is-doc no-doc-error"
-  role="listitem"
-  aria-label="Docs">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-ok"></span> Hooks/createDialog</h2>
-      <div class="badges">
-        
-        <label for="doc-6-hooks-createdialog-docs-content" class="badge ok as-toggle">view content</label>
-      </div>
-    </div>
-    <div class="meta" title="./src/hooks/create_dialog.mdx">hooks-createdialog--docs · ./src/hooks/create_dialog.mdx</div>
-    <div>## Overview Generic hook factory for managing dialog state. The `createDialog` function cr...</div>
-  </div>
-
-  <!-- Hidden toggles must be siblings BEFORE .panels -->
-  
-  <input id="doc-6-hooks-createdialog-docs-content" class="tg tg-content" type="checkbox" hidden />
-
-  <div class="panels">
-    
-    
-        <div class="panel panel-content">
-          <div class="mdx-content">
-            <pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
-import * as Stories from &#39;./create_dialog.stories&#39;;
-
-&lt;Meta title=&quot;Hooks/createDialog&quot; /&gt;
-
-## Overview
-
-Generic hook factory for managing dialog state. The `createDialog` function creates a reusable hook that manages the open/close state of a dialog component and provides parameters to the dialog when opened.
-
-## Usage
-
-The `createDialog` function is a factory that accepts a component function and returns a hook. The component function receives `openParams` (the parameters passed when opening the dialog) and a `close` function.
-
-```tsx
-import {
-  Dialog,
-  DialogTitle,
-  DialogContent,
-  DialogActions,
-  Button,
-  createDialog,
-} from &#39;@peculiar/react-components&#39;;
-
-interface IConfirmDialogParams {
-  message: string;
-  onConfirm: VoidFunction;
-}
-
-const useConfirmDialog = createDialog&lt;IConfirmDialogParams&gt;(({ openParams, close }) =&gt; {
-  const handleConfirm = () =&gt; {
-    openParams.onConfirm();
-    close();
-  };
-
-  return (
-    &lt;Dialog
-      open
-      onClose={close}
-    &gt;
-      &lt;DialogTitle&gt;Confirm Action&lt;/DialogTitle&gt;
-      &lt;DialogContent dividers={false}&gt;{openParams.message}&lt;/DialogContent&gt;
-      &lt;DialogActions&gt;
-        &lt;Button onClick={close}&gt;Cancel&lt;/Button&gt;
-        &lt;Button
-          variant=&quot;contained&quot;
-          onClick={handleConfirm}
-        &gt;
-          Confirm
-        &lt;/Button&gt;
-      &lt;/DialogActions&gt;
-    &lt;/Dialog&gt;
-  );
-});
-
-// Usage in component
-function MyComponent() {
-  const confirmDialog = useConfirmDialog();
-
-  return (
-    &lt;&gt;
-      &lt;Button
-        onClick={() =&gt; {
-          confirmDialog.open({
-            message: &#39;Are you sure?&#39;,
-            onConfirm: () =&gt; {
-              console.log(&#39;Confirmed!&#39;);
-            },
-          });
-        }}
-      &gt;
-        Open Dialog
-      &lt;/Button&gt;
-      {confirmDialog.dialog}
-    &lt;/&gt;
-  );
-}
-```
-
-## Demo
-
-&lt;Canvas of={Stories.ConfirmDialogExample} /&gt;
-</code></pre>
-          </div>
-        </div>
-  </div>
-</article>
-<article
-  class="card is-doc no-doc-error"
-  role="listitem"
-  aria-label="Docs">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-ok"></span> Hooks/useClipboard</h2>
-      <div class="badges">
-        
-        <label for="doc-7-hooks-useclipboard-docs-content" class="badge ok as-toggle">view content</label>
-      </div>
-    </div>
-    <div class="meta" title="./src/hooks/use_clipboard.mdx">hooks-useclipboard--docs · ./src/hooks/use_clipboard.mdx</div>
-    <div>## Overview React hook that provides copy to clipboard functionality. ## Usage ```jsx expo...</div>
-  </div>
-
-  <!-- Hidden toggles must be siblings BEFORE .panels -->
-  
-  <input id="doc-7-hooks-useclipboard-docs-content" class="tg tg-content" type="checkbox" hidden />
-
-  <div class="panels">
-    
-    
-        <div class="panel panel-content">
-          <div class="mdx-content">
-            <pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
-import * as Stories from &#39;./use_clipboard.stories&#39;;
-
-&lt;Meta title=&quot;Hooks/useClipboard&quot; /&gt;
-
-## Overview
-
-React hook that provides copy to clipboard functionality.
-
-## Usage
-
-```jsx
-import { useClipboard } from &#39;@peculiar/react-components&#39;;
-
-export const Demo = () =&gt; {
-  const { copy, isCopied } = useClipboard();
-
-  return (
-    &lt;button
-      type=&quot;button&quot;
-      onClick={() =&gt; copy(&#39;Text to copy&#39;)}
-    &gt;
-      {isCopied ? &#39;Copied&#39; : &#39;Click to copy&#39;}
-    &lt;/button&gt;
-  );
-};
-```
-
-## Demo
-
-&lt;Canvas of={Stories.DemoExample} /&gt;
-</code></pre>
-          </div>
-        </div>
-  </div>
-</article>
-<article
-  class="card is-doc no-doc-error"
-  role="listitem"
-  aria-label="Docs">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-ok"></span> Hooks/useControllableState</h2>
-      <div class="badges">
-        
-        <label for="doc-8-hooks-usecontrollablestate-docs-content" class="badge ok as-toggle">view content</label>
-      </div>
-    </div>
-    <div class="meta" title="./src/hooks/use_controllable.mdx">hooks-usecontrollablestate--docs · ./src/hooks/use_controllable.mdx</div>
-    <div>## Overview React hook that allows any component handle controlled and uncontrolled modes,...</div>
-  </div>
-
-  <!-- Hidden toggles must be siblings BEFORE .panels -->
-  
-  <input id="doc-8-hooks-usecontrollablestate-docs-content" class="tg tg-content" type="checkbox" hidden />
-
-  <div class="panels">
-    
-    
-        <div class="panel panel-content">
-          <div class="mdx-content">
-            <pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
-import * as Stories from &#39;./use_controllable.stories&#39;;
-
-&lt;Meta title=&quot;Hooks/useControllableState&quot; /&gt;
-
-## Overview
-
-React hook that allows any component handle controlled and uncontrolled modes, and provide control over its internal state.
-
-## Usage
-
-```jsx
-import { useControllableState } from &#39;@peculiar/react-components&#39;;
-
-export const Demo = () =&gt; {
-  const [value, setValue] = useControllableState({ defaultValue: 40 });
-
-  return (
-    &lt;div&gt;
-      &lt;button
-        onClick={() =&gt; setValue(value + 1)}
-        type=&quot;button&quot;
-      &gt;
-        +
-      &lt;/button&gt;
-      &lt;span&gt;{value}&lt;/span&gt;
-      &lt;button
-        onClick={() =&gt; setValue(value - 1)}
-        type=&quot;button&quot;
-      &gt;
-        -
-      &lt;/button&gt;
-    &lt;/div&gt;
-  );
-};
-```
-
-## Demo
-
-&lt;Canvas of={Stories.DemoExample} /&gt;
-</code></pre>
-          </div>
-        </div>
-  </div>
-</article>
-<article
-  class="card is-doc no-doc-error"
-  role="listitem"
-  aria-label="Docs">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-ok"></span> Hooks/useDebounceCallback</h2>
-      <div class="badges">
-        
-        <label for="doc-9-hooks-usedebouncecallback-docs-content" class="badge ok as-toggle">view content</label>
-      </div>
-    </div>
-    <div class="meta" title="./src/hooks/use_debounce_callback.mdx">hooks-usedebouncecallback--docs · ./src/hooks/use_debounce_callback.mdx</div>
-    <div>## Overview React hook that makes passed function debounced, otherwise acts like `useCallb...</div>
-  </div>
-
-  <!-- Hidden toggles must be siblings BEFORE .panels -->
-  
-  <input id="doc-9-hooks-usedebouncecallback-docs-content" class="tg tg-content" type="checkbox" hidden />
-
-  <div class="panels">
-    
-    
-        <div class="panel panel-content">
-          <div class="mdx-content">
-            <pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
-import * as Stories from &#39;./use_debounce_callback.stories&#39;;
-
-&lt;Meta title=&quot;Hooks/useDebounceCallback&quot; /&gt;
-
-## Overview
-
-React hook that makes passed function debounced, otherwise acts like `useCallback`.
-
-## Usage
-
-```jsx
-import { useDebounceCallback } from &#39;@peculiar/react-components&#39;;
-
-export const Demo = () =&gt; {
-  const [value, setValue] = React.useState(&#39;&#39;);
-  const setValueDebounced = useDebounceCallback(setValue, 300);
-
-  return (
-    &lt;&gt;
-      &lt;p&gt;Below state will update 300ms after last change.&lt;/p&gt;
-      &lt;p&gt;The input&amp;apos;s value is: {value}&lt;/p&gt;
-      &lt;input
-        type=&quot;text&quot;
-        onChange={(event) =&gt; {
-          setValueDebounced(event.target.value);
-        }}
-      /&gt;
-    &lt;/&gt;
-  );
-};
-```
-
-## Demo
-
-&lt;Canvas of={Stories.DemoExample} /&gt;
-</code></pre>
-          </div>
-        </div>
-  </div>
-</article>
-<article
-  class="card is-doc no-doc-error"
-  role="listitem"
-  aria-label="Docs">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-ok"></span> Hooks/useId</h2>
-      <div class="badges">
-        
-        <label for="doc-10-hooks-useid-docs-content" class="badge ok as-toggle">view content</label>
-      </div>
-    </div>
-    <div class="meta" title="./src/hooks/use_id.mdx">hooks-useid--docs · ./src/hooks/use_id.mdx</div>
-    <div>## Overview React hook for generating unique IDs that can be passed to accessibility attri...</div>
-  </div>
-
-  <!-- Hidden toggles must be siblings BEFORE .panels -->
-  
-  <input id="doc-10-hooks-useid-docs-content" class="tg tg-content" type="checkbox" hidden />
-
-  <div class="panels">
-    
-    
-        <div class="panel panel-content">
-          <div class="mdx-content">
-            <pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
-import * as Stories from &#39;./use_id.stories&#39;;
-
-&lt;Meta title=&quot;Hooks/useId&quot; /&gt;
-
-## Overview
-
-React hook for generating unique IDs that can be passed to accessibility attributes.
-
-## Usage
-
-```jsx
-import { useId } from &#39;@peculiar/react-components&#39;;
-
-const Demo = () =&gt; {
-  const id = useId();
-
-  return &lt;div&gt;ID is: {id}&lt;/div&gt;;
-};
-```
-
-## Demo
-
-&lt;Canvas of={Stories.DemoExample} /&gt;
-</code></pre>
-          </div>
-        </div>
-  </div>
-</article>
-<article
-  class="card is-doc no-doc-error"
-  role="listitem"
-  aria-label="Docs">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-ok"></span> Hooks/useIntersectionObserver</h2>
-      <div class="badges">
-        
-        <label for="doc-11-hooks-useintersectionobserver-docs-content" class="badge ok as-toggle">view content</label>
-      </div>
-    </div>
-    <div class="meta" title="./src/hooks/use_intersection_observer.mdx">hooks-useintersectionobserver--docs · ./src/hooks/use_intersection_observer.mdx</div>
-    <div>## Overview React hook detects visibility of a component on the viewport using the nativel...</div>
-  </div>
-
-  <!-- Hidden toggles must be siblings BEFORE .panels -->
-  
-  <input id="doc-11-hooks-useintersectionobserver-docs-content" class="tg tg-content" type="checkbox" hidden />
-
-  <div class="panels">
-    
-    
-        <div class="panel panel-content">
-          <div class="mdx-content">
-            <pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
-import * as Stories from &#39;./use_intersection_observer.stories&#39;;
-
-&lt;Meta title=&quot;Hooks/useIntersectionObserver&quot; /&gt;
-
-## Overview
-
-React hook detects visibility of a component on the viewport using the natively present in the browser.
-
-## Usage
-
-```jsx
-import { useIntersectionObserver } from &#39;@peculiar/react-components&#39;;
-
-const Section = (props: { title: string }) =&gt; {
-  const { title } = props;
-  const [refIntersecting, { isIntersecting }] = useIntersectionObserver();
-
-  console.log(`Render Section ${title}`, { isIntersecting });
-
-  return (
-    &lt;div
-      ref={refIntersecting}
-      style={{
-        height: &#39;20vh&#39;,
-        display: &#39;flex&#39;,
-        border: &#39;1px dashed #000&#39;,
-        fontSize: &#39;2rem&#39;,
-      }}
-    &gt;
-      &lt;div style={{ margin: &#39;auto&#39; }}&gt;
-        {title}
-      &lt;/div&gt;
-    &lt;/div&gt;
-  );
-};
-
-export const Demo = () =&gt; (
-  Array.from({ length: 5 }).map((_, index) =&gt; (
-    &lt;Section
-      key={index}
-      title={`${index + 1}`}
-    /&gt;
-  ))
-);
-```
-
-## Demo
-
-&lt;Canvas
-  of={Stories.DemoExample}
-  sourceState=&quot;none&quot;
-/&gt;
-</code></pre>
-          </div>
-        </div>
-  </div>
-</article>
-<article
-  class="card is-doc no-doc-error"
-  role="listitem"
-  aria-label="Docs">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-ok"></span> Hooks/useMediaQuery</h2>
-      <div class="badges">
-        
-        <label for="doc-12-hooks-usemediaquery-docs-content" class="badge ok as-toggle">view content</label>
-      </div>
-    </div>
-    <div class="meta" title="./src/hooks/use_media_query.mdx">hooks-usemediaquery--docs · ./src/hooks/use_media_query.mdx</div>
-    <div>## Overview React hook that tracks state of a CSS media query. ## Usage ```jsx const Demo ...</div>
-  </div>
-
-  <!-- Hidden toggles must be siblings BEFORE .panels -->
-  
-  <input id="doc-12-hooks-usemediaquery-docs-content" class="tg tg-content" type="checkbox" hidden />
-
-  <div class="panels">
-    
-    
-        <div class="panel panel-content">
-          <div class="mdx-content">
-            <pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
-import * as Stories from &#39;./use_media_query.stories&#39;;
-
-&lt;Meta title=&quot;Hooks/useMediaQuery&quot; /&gt;
-
-## Overview
-
-React hook that tracks state of a CSS media query.
-
-## Usage
-
-```jsx
-import { useMediaQuery } from &#39;@peculiar/react-components&#39;;
-
-const Demo = () =&gt; {
-  const isWide = useMediaQuery(&#39;(min-width: 480px)&#39;);
-
-  return &lt;div&gt;Screen is wide: {isWide ? &#39;Yes&#39; : &#39;No&#39;}&lt;/div&gt;;
-};
-```
-
-## Demo
-
-&lt;Canvas of={Stories.DemoExample} /&gt;
-</code></pre>
-          </div>
-        </div>
-  </div>
-</article>
-<article
-  class="card is-doc no-doc-error"
-  role="listitem"
-  aria-label="Docs">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-ok"></span> Hooks/useMount</h2>
-      <div class="badges">
-        
-        <label for="doc-13-hooks-usemount-docs-content" class="badge ok as-toggle">view content</label>
-      </div>
-    </div>
-    <div class="meta" title="./src/hooks/use_mount.mdx">hooks-usemount--docs · ./src/hooks/use_mount.mdx</div>
-    <div>## Overview React hook that runs a callback only once when the component mounts. ## Usage ...</div>
-  </div>
-
-  <!-- Hidden toggles must be siblings BEFORE .panels -->
-  
-  <input id="doc-13-hooks-usemount-docs-content" class="tg tg-content" type="checkbox" hidden />
-
-  <div class="panels">
-    
-    
-        <div class="panel panel-content">
-          <div class="mdx-content">
-            <pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
-import * as Stories from &#39;./use_mount.stories&#39;;
-
-&lt;Meta title=&quot;Hooks/useMount&quot; /&gt;
-
-## Overview
-
-React hook that runs a callback only once when the component mounts.
-
-## Usage
-
-```jsx
-import { useMount } from &#39;@peculiar/react-components&#39;;
-
-function Child() {
-  useMount(() =&gt; {
-    alert(&#39;I have been mounted&#39;);
-  });
-
-  return &lt;div&gt;&lt;/div&gt;;
-}
-
-export const Demo = () =&gt; {
-  const [mounted, setMounted] = useState(false);
-
-  return (
-    &lt;div&gt;
-      &lt;button onClick={() =&gt; setMounted((b) =&gt; !b)}&gt;{mounted ? &#39;Mounted&#39; : &#39;UnMounted&#39;}&lt;/button&gt;
-
-      {mounted ? &lt;Child /&gt; : null}
-    &lt;/div&gt;
-  );
-};
-```
-
-## Demo
-
-&lt;Canvas of={Stories.DemoExample} /&gt;
-</code></pre>
-          </div>
-        </div>
-  </div>
-</article>
-<article
-  class="card is-doc no-doc-error"
-  role="listitem"
-  aria-label="Docs">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-ok"></span> Hooks/useToast</h2>
-      <div class="badges">
-        
-        <label for="doc-14-hooks-usetoast-docs-content" class="badge ok as-toggle">view content</label>
-      </div>
-    </div>
-    <div class="meta" title="./src/Toast/use_toast.mdx">hooks-usetoast--docs · ./src/Toast/use_toast.mdx</div>
-    <div>## Overview The `useToast` hook is a React hook that allows components to easily display t...</div>
-  </div>
-
-  <!-- Hidden toggles must be siblings BEFORE .panels -->
-  
-  <input id="doc-14-hooks-usetoast-docs-content" class="tg tg-content" type="checkbox" hidden />
-
-  <div class="panels">
-    
-    
-        <div class="panel panel-content">
-          <div class="mdx-content">
-            <pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
-import * as Stories from &#39;./use_toast.stories&#39;;
-
-&lt;Meta title=&quot;Hooks/useToast&quot; /&gt;
-
-## Overview
-
-The `useToast` hook is a React hook that allows components to easily display toast notifications. It provides a simple interface to add toast notifications with customizable messages, variants, and options like enabling/disabling icons and making the toast closable.
-
-**Warning**: Make sure to include `ToastProvider` at the root of your component tree to enable toast notifications throughout your application.
-
-## Usage
-
-```jsx
-import { useToast, ToastProvider } from &#39;@peculiar/react-components&#39;;
-
-const ToastStatusExample = () =&gt; {
-  const { addToast, removeAllToasts } = useToast();
-  const statuses = [&#39;success&#39;, &#39;wrong&#39;, &#39;attention&#39;, &#39;pending&#39;];
-
-  return (
-    &lt;div
-      style={{
-        display: &#39;flex&#39;,
-        flexDirection: &#39;column&#39;,
-        alignItems: &#39;baseline&#39;,
-        gap: 10,
-      }}
-    &gt;
-      {statuses.map((status) =&gt; (
-        &lt;button
-          key={status}
-          type=&quot;button&quot;
-          onClick={() =&gt; {
-            addToast({
-              message: `${status} toast`,
-              variant: status,
-              disableIcon: false,
-              isClosable: true,
-            });
-          }}
-        &gt;
-          Show {status} toast
-        &lt;/button&gt;
-      ))}
-      &lt;button
-        type=&quot;button&quot;
-        onClick={removeAllToasts}
-      &gt;
-        Remove all toasts
-      &lt;/button&gt;
-    &lt;/div&gt;
-  );
-};
-
-export const Demo = () =&gt; (
-  &lt;ToastProvider maxToasts={4}&gt;
-    &lt;ToastStatusExample /&gt;
-  &lt;/ToastProvider&gt;
-);
-```
-
-## Demo
-
-&lt;Canvas of={Stories.DemoExample} /&gt;
-</code></pre>
-          </div>
-        </div>
-  </div>
-</article>
-<article
-  class="card is-doc no-doc-error"
-  role="listitem"
-  aria-label="Docs">
-  <div class="head">
-    <div class="title">
-      <h2><span class="status-dot dot-ok"></span> Hooks/useWindowEventListener</h2>
-      <div class="badges">
-        
-        <label for="doc-15-hooks-usewindoweventlistener-docs-content" class="badge ok as-toggle">view content</label>
-      </div>
-    </div>
-    <div class="meta" title="./src/hooks/use_window_event_listener.mdx">hooks-usewindoweventlistener--docs · ./src/hooks/use_window_event_listener.mdx</div>
-    <div>## Overview React hook that enables you to add event listeners to a window element within ...</div>
-  </div>
-
-  <!-- Hidden toggles must be siblings BEFORE .panels -->
-  
-  <input id="doc-15-hooks-usewindoweventlistener-docs-content" class="tg tg-content" type="checkbox" hidden />
-
-  <div class="panels">
-    
-    
-        <div class="panel panel-content">
-          <div class="mdx-content">
-            <pre><code>import { Meta, Canvas } from &#39;@storybook/addon-docs/blocks&#39;;
-import * as Stories from &#39;./use_window_event_listener.stories&#39;;
-
-&lt;Meta title=&quot;Hooks/useWindowEventListener&quot; /&gt;
-
-## Overview
-
-React hook that enables you to add event listeners to a window element within a React component.
-
-## Usage
-
-```jsx
-import { useWindowEventListener } from &#39;@peculiar/react-components&#39;;
-
-export const Demo = () =&gt; {
-  const [count, setCount] = React.useState(0);
-
-  const handleWindowClick = () =&gt; {
-    setCount((prevState) =&gt; prevState + 1);
-  };
-
-  useWindowEventListener(&#39;click&#39;, handleWindowClick);
-
-  return (
-    &lt;p&gt;
-      Click window count: &amp;nbsp;
-      {count}
-    &lt;/p&gt;
-  );
-};
-```
-
-## Demo
-
-&lt;Canvas of={Stories.DemoExample} /&gt;
 </code></pre>
           </div>
         </div>

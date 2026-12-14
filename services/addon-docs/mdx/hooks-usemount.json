@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-usemount": {
+      "id": "hooks-usemount",
+      "name": "hooks-usemount",
+      "docs": {
+        "hooks-usemount--docs": {
+          "id": "hooks-usemount--docs",
+          "name": "Docs",
+          "path": "./src/hooks/use_mount.mdx",
+          "title": "Hooks/useMount",
+          "content": "import { Meta, Canvas } from '@storybook/addon-docs/blocks';\nimport * as Stories from './use_mount.stories';\n\n<Meta of={Stories} />\n\n## Overview\n\nReact hook that runs a callback only once when the component mounts.\n\n## Usage\n\n```jsx\nimport { useMount } from '@peculiar/react-components';\n\nfunction Child() {\n  useMount(() => {\n    alert('I have been mounted');\n  });\n\n  return <div></div>;\n}\n\nexport const Demo = () => {\n  const [mounted, setMounted] = useState(false);\n\n  return (\n    <div>\n      <button onClick={() => setMounted((b) => !b)}>{mounted ? 'Mounted' : 'UnMounted'}</button>\n\n      {mounted ? <Child /> : null}\n    </div>\n  );\n};\n```\n\n## Demo\n\n<Canvas of={Stories.Demo} />\n",
+          "summary": "## Overview React hook that runs a callback only once when the component mounts. ## Usage ..."
+        }
+      }
+    }
+  }
+}
