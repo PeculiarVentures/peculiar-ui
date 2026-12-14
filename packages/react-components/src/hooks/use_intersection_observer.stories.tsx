@@ -36,7 +36,7 @@ const Section = (props: { title: string }) => {
   );
 };
 
-export const DemoExample = () =>
+export const Demo = () =>
   Array.from({
     length: 5,
   }).map((_, index) => (

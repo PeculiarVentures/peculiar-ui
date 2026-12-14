@@ -7,7 +7,7 @@ const meta = {
 
 export default meta;
 
-export const DemoExample = () => {
+export const Demo = () => {
   const isWide = useMediaQuery('(min-width: 480px)');
 
   return <div>Screen is wide: {isWide ? 'Yes' : 'No'}</div>;

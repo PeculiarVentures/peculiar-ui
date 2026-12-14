@@ -54,7 +54,6 @@
   "devDependencies": {
     "@storybook-community/storybook-dark-mode": "^8.0.0",
     "@storybook/addon-docs": "^11.0.5",
-    "@storybook/react": "^11.0.5",
     "@storybook/react-vite": "^11.0.5",
     "storybook": "^11.0.5",
     "vite": "^8.3.5"

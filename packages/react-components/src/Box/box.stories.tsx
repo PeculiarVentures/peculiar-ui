@@ -1,9 +1,18 @@
-import type { Meta, StoryObj } from '@storybook/react';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Box } from './index';
 
 const meta: Meta<typeof Box> = {
   title: 'Components/Box',
   component: Box,
+  tags: ['autodocs'],
+  parameters: {
+    docs: {
+      description: {
+        component:
+          'The Box component serves as a wrapper component for quickly changing `background` and `border` properties.',
+      },
+    },
+  },
   args: {
     children: 'Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur',
     borderWidth: 4,
@@ -29,14 +38,16 @@ type TStory = StoryObj<typeof Box>;
 
 export const Playground: TStory = {};
 
-export const BackgroundColorExample = () => (
+/** Use the `background` prop to change the background color. */
+export const Background = () => (
   <>
     <Box background="attention">Attention</Box>
     <Box background="gray-6">Gray 6</Box>
   </>
 );
 
-export const BorderColorExample = () => (
+/** Use the `borderColor` prop to change the border color. */
+export const BorderColor = () => (
   <>
     <Box
       borderColor="secondary"
@@ -55,7 +66,7 @@ export const BorderColorExample = () => (
   </>
 );
 
-export const BorderStyleExample = () => (
+export const BorderStyle = () => (
   <>
     <Box
       borderColor="primary"
@@ -74,7 +85,7 @@ export const BorderStyleExample = () => (
   </>
 );
 
-export const BorderPositionExample = () => (
+export const BorderPosition = () => (
   <>
     <Box
       borderColor="primary"
@@ -134,7 +145,8 @@ export const BorderPositionExample = () => (
   </>
 );
 
-export const BoxShadowExample = () => (
+/** Use the `boxShadow` prop to change the shadow. */
+export const Shadow = () => (
   <>
     <Box boxShadow="light-low">Light-low</Box>
     <Box boxShadow="light-medium">Light-medium</Box>

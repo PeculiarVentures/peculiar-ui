@@ -7,7 +7,7 @@ const meta = {
 
 export default meta;
 
-const ToastStatusExample = () => {
+const ToastStatuses = () => {
   const { addToast, removeAllToasts } = useToast();
   const statuses: IBaseToastType['variant'][] = ['success', 'wrong', 'attention', 'pending'];
 
@@ -46,8 +46,8 @@ const ToastStatusExample = () => {
   );
 };
 
-export const DemoExample = () => (
+export const Demo = () => (
   <ToastProvider maxToasts={4}>
-    <ToastStatusExample />
+    <ToastStatuses />
   </ToastProvider>
 );

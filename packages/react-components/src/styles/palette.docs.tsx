@@ -5,11 +5,7 @@ import { defaultThemeLight } from './default_theme';
 import { colors as colorsTheme } from './foundations';
 import { contrastThreshold } from './utils';
 
-export default {
-  title: 'Palette',
-};
-
-export const ColorItemExample: React.FC<{ title: string; colors: Record<string, string> }> = (
+export const ColorSwatches: React.FC<{ title: string; colors: Record<string, string> }> = (
   props,
 ) => {
   const { title, colors } = props;
@@ -45,7 +41,7 @@ export const ColorItemExample: React.FC<{ title: string; colors: Record<string, 
   );
 };
 
-export const PalettePlaygroundExample = () => {
+export const PalettePlayground = () => {
   const [color, setColor] = React.useState<string>(colorsTheme.primary.primary);
   const palette = colorsTheme.generateColorPalette('custom', color);
 
@@ -76,7 +72,7 @@ export const PalettePlaygroundExample = () => {
           {color}
         </h4>
       </div>
-      <ColorItemExample
+      <ColorSwatches
         title="Result"
         colors={palette}
       />

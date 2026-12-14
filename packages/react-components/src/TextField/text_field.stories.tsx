@@ -1,9 +1,17 @@
-import type { Meta, StoryObj } from '@storybook/react';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { TextField } from './index';
 
 const meta: Meta<typeof TextField> = {
   title: 'Components/TextField',
   component: TextField,
+  tags: ['autodocs'],
+  parameters: {
+    docs: {
+      description: {
+        component: 'Text fields let users enter and edit text.',
+      },
+    },
+  },
   args: {
     placeholder: 'Placeholder',
   },
@@ -26,7 +34,7 @@ type TStory = StoryObj<typeof TextField>;
 
 export const Playground: TStory = {};
 
-export const FormExample = () => (
+export const FormProps = () => (
   <>
     <TextField
       defaultValue="Hello World"
@@ -55,7 +63,8 @@ export const FormExample = () => (
   </>
 );
 
-export const SizeExample = () => (
+/** Use the `size` prop to change the size of the text field: `small`, `medium` (default) or `large`. */
+export const Sizes = () => (
   <>
     <TextField
       size="small"
@@ -75,14 +84,16 @@ export const SizeExample = () => (
   </>
 );
 
-export const ColorExample = () => (
+/** Supports only the `secondary` color. */
+export const Color = () => (
   <TextField
     placeholder="Color"
     defaultValue="Secondary"
   />
 );
 
-export const ValidationExample = () => (
+/** The `error` prop toggles the error state. Use `errorText` to tell the user what is wrong. */
+export const Validation = () => (
   <TextField
     error
     errorText="Incorrect entry."

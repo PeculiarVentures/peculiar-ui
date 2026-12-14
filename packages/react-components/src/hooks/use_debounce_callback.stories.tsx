@@ -8,7 +8,7 @@ const meta = {
 
 export default meta;
 
-export const DemoExample = () => {
+export const Demo = () => {
   const [value, setValue] = React.useState('');
   const setValueDebounced = useDebounceCallback(setValue, 300);
 

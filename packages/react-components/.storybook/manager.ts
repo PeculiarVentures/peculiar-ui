@@ -10,8 +10,3 @@ addons.setConfig({
   isToolshown: true,
   theme: themeLight,
 });
-
-// `*Example` stories exist only to be embedded in MDX docs pages.
-addons.register('peculiar/hide-examples', (api) => {
-  void api.setFilter('hide-examples', (item) => !item.name.includes('Example'));
-});

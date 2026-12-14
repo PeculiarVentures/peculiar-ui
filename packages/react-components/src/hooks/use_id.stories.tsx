@@ -7,7 +7,7 @@ const meta = {
 
 export default meta;
 
-export const DemoExample = () => {
+export const Demo = () => {
   const id = useId();
 
   return <div>ID is: {id}</div>;

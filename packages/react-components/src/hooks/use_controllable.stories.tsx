@@ -7,7 +7,7 @@ const meta = {
 
 export default meta;
 
-export const DemoExample = () => {
+export const Demo = () => {
   const [value, setValue] = useControllableState({
     defaultValue: 40,
   });
