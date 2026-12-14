@@ -1,9 +1,18 @@
-import type { Meta, StoryObj } from '@storybook/react';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Typography } from './index';
 
 const meta: Meta<typeof Typography> = {
   title: 'Components/Typography',
   component: Typography,
+  tags: ['autodocs'],
+  parameters: {
+    docs: {
+      description: {
+        component:
+          'Use typography to present your design and content as clearly and efficiently as possible.',
+      },
+    },
+  },
   args: {
     children: 'Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quos blanditiis tenetur',
   },
@@ -24,7 +33,7 @@ type TStory = StoryObj<typeof Typography>;
 
 export const Playground: TStory = {};
 
-export const VariantExample = () => (
+export const Variants = () => (
   <>
     <Typography variant="h1">h1. Heading</Typography>
     <Typography variant="h2">h2. Heading</Typography>
@@ -57,7 +66,8 @@ export const VariantExample = () => (
   </>
 );
 
-export const ColorExample = () => (
+/** Use the `color` prop to change the color of the text. */
+export const Colors = () => (
   <>
     <Typography
       color="primary"
@@ -86,7 +96,8 @@ export const ColorExample = () => (
   </>
 );
 
-export const TruncateExample = () => (
+/** Pass the `noWrap` prop to render an ellipsis when the text exceeds the width of its container. */
+export const Truncate = () => (
   <Typography noWrap>
     Lorem ipsum is placeholder text commonly used in the graphic, print, and publishing industries
     for previewing layouts and visual mockups.

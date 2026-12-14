@@ -16,7 +16,7 @@ function Child() {
   return <div></div>;
 }
 
-export const DemoExample = () => {
+export const Demo = () => {
   const [mounted, setMounted] = useState(false);
 
   return (

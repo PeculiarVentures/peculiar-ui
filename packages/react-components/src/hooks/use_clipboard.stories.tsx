@@ -7,7 +7,7 @@ const meta = {
 
 export default meta;
 
-export const DemoExample = () => {
+export const Demo = () => {
   const { copy, isCopied } = useClipboard();
 
   return (

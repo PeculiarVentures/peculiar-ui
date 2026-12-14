@@ -1,6 +1,6 @@
 import React from 'react';
 import type { DocsContextProps } from '@storybook/addon-docs/blocks';
-import type { Preview, Decorator } from '@storybook/react';
+import type { Preview, Decorator } from '@storybook/react-vite';
 import { useDarkMode, DARK_MODE_EVENT_NAME } from '@storybook-community/storybook-dark-mode';
 import { DocsContainer } from '@storybook/addon-docs/blocks';
 import { addons } from 'storybook/preview-api';

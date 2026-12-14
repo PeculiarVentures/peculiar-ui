@@ -1,5 +1,5 @@
 import { Meta } from '@storybook/addon-docs/blocks';
-import { ColorItemExample } from './palette.stories';
+import { ColorSwatches } from './palette.docs';
 import { colors } from './foundations';
 
 <Meta title="Customization/Dark mode" />
@@ -22,31 +22,31 @@ function App() {
 
 ## Colors dark
 
-<ColorItemExample
+<ColorSwatches
   title="Primary"
   colors={colors.primaryDark}
 />
-<ColorItemExample
+<ColorSwatches
   title="Secondary"
   colors={colors.secondaryDark}
 />
-<ColorItemExample
+<ColorSwatches
   title="Wrong"
   colors={colors.wrongDark}
 />
-<ColorItemExample
+<ColorSwatches
   title="Attention"
   colors={colors.attentionDark}
 />
-<ColorItemExample
+<ColorSwatches
   title="Success"
   colors={colors.successDark}
 />
-<ColorItemExample
+<ColorSwatches
   title="Grayscale"
   colors={colors.grayscaleDark}
 />
-<ColorItemExample
+<ColorSwatches
   title="Additional"
   colors={colors.additionalDark}
 />

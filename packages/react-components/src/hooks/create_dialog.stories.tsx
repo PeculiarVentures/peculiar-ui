@@ -41,7 +41,7 @@ const useConfirmDialog = createDialog<IConfirmDialogParams>(({ openParams, close
   );
 });
 
-export const ConfirmDialogExample = () => {
+export const ConfirmDialog = () => {
   const confirmDialog = useConfirmDialog();
 
   return (

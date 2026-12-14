@@ -1,7 +1,7 @@
 import { Meta, Canvas } from '@storybook/addon-docs/blocks';
 import * as Stories from './use_toast.stories';
 
-<Meta title="Hooks/useToast" />
+<Meta of={Stories} />
 
 ## Overview
 
@@ -14,7 +14,7 @@ The `useToast` hook is a React hook that allows components to easily display toa
 ```jsx
 import { useToast, ToastProvider } from '@peculiar/react-components';
 
-const ToastStatusExample = () => {
+const ToastStatuses = () => {
   const { addToast, removeAllToasts } = useToast();
   const statuses = ['success', 'wrong', 'attention', 'pending'];
 
@@ -55,11 +55,11 @@ const ToastStatusExample = () => {
 
 export const Demo = () => (
   <ToastProvider maxToasts={4}>
-    <ToastStatusExample />
+    <ToastStatuses />
   </ToastProvider>
 );
 ```
 
 ## Demo
 
-<Canvas of={Stories.DemoExample} />
+<Canvas of={Stories.Demo} />

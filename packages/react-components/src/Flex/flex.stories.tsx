@@ -1,10 +1,19 @@
-import type { Meta, StoryObj } from '@storybook/react';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Box } from '../Box';
 import { FlexContainer, Flex } from './index';
 
 const meta: Meta<typeof FlexContainer> = {
   title: 'Components/Flex',
   component: FlexContainer,
+  subcomponents: { Flex },
+  tags: ['autodocs'],
+  parameters: {
+    docs: {
+      description: {
+        component: 'A flexbox layout: `FlexContainer` lays out its `Flex` children.',
+      },
+    },
+  },
   args: {
     children: (
       <>
@@ -27,11 +36,12 @@ const meta: Meta<typeof FlexContainer> = {
 
 export default meta;
 
-type TStory = StoryObj<typeof Flex>;
+type TStory = StoryObj<typeof FlexContainer>;
 
 export const Playground: TStory = {};
 
-export const AutoLayoutExample = () => (
+/** Auto-layout gives equal space to all items. When you set the width of one item, the others resize to match it. */
+export const AutoLayout = () => (
   <FlexContainer gap={20}>
     <Flex
       size="grow"
@@ -59,7 +69,8 @@ export const AutoLayoutExample = () => (
   </FlexContainer>
 );
 
-export const VariableWidthExample = () => (
+/** With `size="auto"` an item sizes itself to the width of its content. */
+export const VariableWidth = () => (
   <FlexContainer gap={20}>
     <Flex
       size="auto"
@@ -87,7 +98,7 @@ export const VariableWidthExample = () => (
   </FlexContainer>
 );
 
-export const ColumnExample = () => (
+export const Column = () => (
   <FlexContainer
     gap={10}
     direction="column"

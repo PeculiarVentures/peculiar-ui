@@ -1,10 +1,18 @@
-import type { Meta, StoryObj } from '@storybook/react';
+import type { Meta, StoryObj } from '@storybook/react-vite';
 import { CloseIcon, PlusIcon } from '../icons';
 import { Button } from './index';
 
 const meta: Meta<typeof Button> = {
   title: 'Components/Button',
   component: Button,
+  tags: ['autodocs'],
+  parameters: {
+    docs: {
+      description: {
+        component: 'Buttons allow users to take actions, and make choices, with a single tap.',
+      },
+    },
+  },
   args: {
     children: 'Action',
   },
@@ -31,14 +39,15 @@ type TStory = StoryObj<typeof Button>;
 
 export const Playground: TStory = {};
 
-export const TextExample = () => (
+/** The default `text` variant. */
+export const Text = () => (
   <>
     <Button>Text</Button>
     <Button disabled>Disabled</Button>
   </>
 );
 
-export const ContainedExample = () => (
+export const Contained = () => (
   <>
     <Button variant="contained">Contained</Button>
     <Button
@@ -50,7 +59,7 @@ export const ContainedExample = () => (
   </>
 );
 
-export const OutlinedExample = () => (
+export const Outlined = () => (
   <>
     <Button variant="outlined">Outlined</Button>
     <Button
@@ -62,7 +71,8 @@ export const OutlinedExample = () => (
   </>
 );
 
-export const SizeExample = () => (
+/** Use the `size` prop to change the size of the button: `small`, `medium` (default) or `large`. */
+export const Sizes = () => (
   <>
     <Button
       variant="contained"
@@ -85,7 +95,8 @@ export const SizeExample = () => (
   </>
 );
 
-export const DefaultColorExample = () => (
+/** Use the `color` prop to change the color of the button: `default` (default), `primary`, `secondary`, `wrong` or `white`. */
+export const DefaultColor = () => (
   <>
     <Button>Text</Button>
     <Button variant="contained">Contained</Button>
@@ -93,7 +104,7 @@ export const DefaultColorExample = () => (
   </>
 );
 
-export const PrimaryColorExample = () => (
+export const PrimaryColor = () => (
   <>
     <Button color="primary">Text</Button>
     <Button
@@ -111,7 +122,7 @@ export const PrimaryColorExample = () => (
   </>
 );
 
-export const SecondaryColorExample = () => (
+export const SecondaryColor = () => (
   <>
     <Button color="secondary">Text</Button>
     <Button
@@ -129,7 +140,7 @@ export const SecondaryColorExample = () => (
   </>
 );
 
-export const WrongColorExample = () => (
+export const WrongColor = () => (
   <>
     <Button color="wrong">Text</Button>
     <Button
@@ -147,8 +158,12 @@ export const WrongColorExample = () => (
   </>
 );
 
-export const WhiteColorExample = () => (
-  <>
+/** Meant for dark backgrounds. */
+export const WhiteColor = () => (
+  <div
+    className="bg-dark"
+    style={{ display: 'flex', gap: 10, padding: 10 }}
+  >
     <Button color="white">Text</Button>
     <Button
       color="white"
@@ -162,10 +177,11 @@ export const WhiteColorExample = () => (
     >
       Outlined
     </Button>
-  </>
+  </div>
 );
 
-export const IconExample = () => (
+/** Use `startIcon` or `endIcon` to place an icon before or after the label. */
+export const WithIcons = () => (
   <>
     <Button
       color="primary"
