@@ -106,7 +106,7 @@ build
 
 # Storybook
 .awcache
-public
+storybook-static
 
 # OS generated files
 .DS_Store

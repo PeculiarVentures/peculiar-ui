@@ -3,15 +3,15 @@ import { themeLight } from './themes';
 
 addons.setConfig({
   isFullscreen: false,
-  showPanel: true,
-  panelPosition: 'bottom',
+  layout: {
+    showPanel: true,
+    panelPosition: 'bottom',
+  },
   isToolshown: true,
   theme: themeLight,
-  sidebar: {
-    filters: {
-      patterns: (item) => {
-        return !item.name.includes('Example');
-      },
-    },
-  },
+});
+
+// `*Example` stories exist only to be embedded in MDX docs pages.
+addons.register('peculiar/hide-examples', (api) => {
+  void api.setFilter('hide-examples', (item) => !item.name.includes('Example'));
 });

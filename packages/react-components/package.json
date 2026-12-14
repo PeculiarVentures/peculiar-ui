@@ -33,7 +33,7 @@
   },
   "scripts": {
     "dev": "storybook dev -p 3000",
-    "build:storybook": "storybook build -o public"
+    "build:storybook": "storybook build"
   },
   "dependencies": {
     "@emotion/cache": "^11.14.0",
@@ -52,11 +52,11 @@
     "react-transition-group": "^4.4.5"
   },
   "devDependencies": {
-    "@storybook/addon-docs": "^10.6.5",
-    "@storybook/react": "^10.6.5",
-    "@storybook/react-vite": "^10.6.5",
-    "storybook": "^10.6.5",
-    "storybook-dark-mode": "^5.0.0",
+    "@storybook-community/storybook-dark-mode": "^8.0.0",
+    "@storybook/addon-docs": "^11.0.5",
+    "@storybook/react": "^11.0.5",
+    "@storybook/react-vite": "^11.0.5",
+    "storybook": "^11.0.5",
     "vite": "^8.3.5"
   },
   "peerDependencies": {

@@ -54,7 +54,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: storybook
-          path: packages/react-components/public
+          path: packages/react-components/storybook-static
           if-no-files-found: error
           retention-days: 1
 
