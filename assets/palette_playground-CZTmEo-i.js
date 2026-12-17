@@ -1,3 +1,0 @@
-import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{l as t,u as n}from"./blocks-HPav_CT2.js";import{t as r}from"./jsx-runtime-BG4KOiPz.js";import{i,r as a}from"./react-Bg8UoiFE.js";import{n as o,r as s}from"./palette.docs-CFs6Uv0v.js";function c(e){let n={h1:`h1`,...i(),...e.components};return(0,u.jsxs)(u.Fragment,{children:[(0,u.jsx)(t,{title:`Customization/Palette Playground`}),`
-`,(0,u.jsx)(n.h1,{id:`palette-playground`,children:`Palette Playground`}),`
-`,(0,u.jsx)(o,{})]})}function l(e={}){let{wrapper:t}={...i(),...e.components};return t?(0,u.jsx)(t,{...e,children:(0,u.jsx)(c,{...e})}):c(e)}var u;function d(){return(d=e((()=>{u=r(),a(),n(),s()})))()}d();export{l as default};
