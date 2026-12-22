@@ -87,37 +87,7 @@
             "name": "wrap",
             "required": false,
             "type": {
-              "name": "enum",
-              "raw": "\"-moz-initial\" | \"inherit\" | \"initial\" | \"revert\" | \"revert-layer\" | \"unset\" | \"nowrap\" | \"wrap\" | \"wrap-reverse\"",
-              "value": [
-                {
-                  "value": "\"-moz-initial\""
-                },
-                {
-                  "value": "\"inherit\""
-                },
-                {
-                  "value": "\"initial\""
-                },
-                {
-                  "value": "\"revert\""
-                },
-                {
-                  "value": "\"revert-layer\""
-                },
-                {
-                  "value": "\"unset\""
-                },
-                {
-                  "value": "\"nowrap\""
-                },
-                {
-                  "value": "\"wrap\""
-                },
-                {
-                  "value": "\"wrap-reverse\""
-                }
-              ]
+              "name": "FlexWrap"
             },
             "description": "Defines the `flex-wrap` style property.",
             "defaultValue": null,
@@ -227,7 +197,20 @@
               }
             ]
           }
-        }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "Attributes",
+              "PropsWithRef"
+            ],
+            "count": 264
+          }
+        ]
       },
       "subcomponents": {
         "Flex": {
@@ -325,7 +308,20 @@
                   }
                 ]
               }
-            }
+            },
+            "hiddenProps": [
+              {
+                "fileName": "../../node_modules/@types/react/index.d.ts",
+                "types": [
+                  "DOMAttributes",
+                  "AriaAttributes",
+                  "HTMLAttributes",
+                  "Attributes",
+                  "PropsWithRef"
+                ],
+                "count": 264
+              }
+            ]
           },
           "argTypes": {
             "children": {
@@ -438,23 +434,12 @@
           "description": "Defines the `flex-wrap` style property.",
           "type": {
             "required": false,
-            "raw": "\"-moz-initial\" | \"inherit\" | \"initial\" | \"revert\" | \"revert-layer\" | \"unset\" | \"nowrap\" | \"wrap\" | \"wrap-reverse\"",
-            "name": "enum",
-            "value": [
-              "-moz-initial",
-              "inherit",
-              "initial",
-              "revert",
-              "revert-layer",
-              "unset",
-              "nowrap",
-              "wrap",
-              "wrap-reverse"
-            ]
+            "name": "other",
+            "value": "FlexWrap"
           },
           "table": {
             "type": {
-              "summary": "\"-moz-initial\" | \"inherit\" | \"initial\" | \"revert\" | \"revert-layer\" | \"unset\" | \"nowrap\" | \"wrap\" | \"wrap-reverse\""
+              "summary": "FlexWrap"
             }
           }
         },

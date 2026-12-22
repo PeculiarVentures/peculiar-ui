@@ -367,7 +367,20 @@
               }
             ]
           }
-        }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "Attributes",
+              "RefAttributes"
+            ],
+            "count": 260
+          }
+        ]
       },
       "argTypes": {
         "disabled": {

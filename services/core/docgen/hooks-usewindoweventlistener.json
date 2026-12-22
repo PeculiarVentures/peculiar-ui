@@ -9,7 +9,66 @@
         "displayName": "useWindowEventListener",
         "exportName": "useWindowEventListener",
         "filePath": "src/hooks/index.ts",
-        "props": {}
+        "props": {},
+        "typeParams": "T extends keyof WindowEventMap",
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/typescript/lib/lib.es2015.core.d.ts",
+            "types": [
+              "String"
+            ],
+            "count": 19
+          },
+          {
+            "fileName": "../../node_modules/typescript/lib/lib.es2015.iterable.d.ts",
+            "types": [
+              "String"
+            ],
+            "count": 1
+          },
+          {
+            "fileName": "../../node_modules/typescript/lib/lib.es2017.string.d.ts",
+            "types": [
+              "String"
+            ],
+            "count": 2
+          },
+          {
+            "fileName": "../../node_modules/typescript/lib/lib.es2019.string.d.ts",
+            "types": [
+              "String"
+            ],
+            "count": 4
+          },
+          {
+            "fileName": "../../node_modules/typescript/lib/lib.es2020.string.d.ts",
+            "types": [
+              "String"
+            ],
+            "count": 1
+          },
+          {
+            "fileName": "../../node_modules/typescript/lib/lib.es2021.string.d.ts",
+            "types": [
+              "String"
+            ],
+            "count": 1
+          },
+          {
+            "fileName": "../../node_modules/typescript/lib/lib.es2022.string.d.ts",
+            "types": [
+              "String"
+            ],
+            "count": 1
+          },
+          {
+            "fileName": "../../node_modules/typescript/lib/lib.es5.d.ts",
+            "types": [
+              "String"
+            ],
+            "count": 21
+          }
+        ]
       },
       "argTypes": {}
     }

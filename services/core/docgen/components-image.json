@@ -94,7 +94,21 @@
               }
             ]
           }
-        }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "ImgHTMLAttributes",
+              "Attributes",
+              "RefAttributes"
+            ],
+            "count": 275
+          }
+        ]
       },
       "argTypes": {
         "src": {

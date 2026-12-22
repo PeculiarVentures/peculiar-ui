@@ -333,7 +333,21 @@
               }
             ]
           }
-        }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "ButtonHTMLAttributes",
+              "Attributes",
+              "PropsWithRef"
+            ],
+            "count": 272
+          }
+        ]
       },
       "argTypes": {
         "circled": {

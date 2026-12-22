@@ -269,7 +269,21 @@
               }
             ]
           }
-        }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "Attributes",
+              "LabelHTMLAttributes",
+              "RefAttributes"
+            ],
+            "count": 261
+          }
+        ]
       },
       "argTypes": {
         "checked": {

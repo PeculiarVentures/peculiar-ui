@@ -133,7 +133,8 @@
             "name": "multiple",
             "required": false,
             "type": {
-              "name": "boolean"
+              "name": "boolean",
+              "declared": "Multiple"
             },
             "description": "If `true`, `value` must be an array and the menu will support multiple selections.",
             "defaultValue": {
@@ -729,7 +730,8 @@
               }
             ]
           }
-        }
+        },
+        "typeParams": "T, Multiple extends boolean | undefined = false"
       },
       "argTypes": {
         "id": {

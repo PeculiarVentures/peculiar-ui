@@ -14,7 +14,8 @@
             "name": "component",
             "required": true,
             "type": {
-              "name": "ElementType<any, keyof IntrinsicElements>"
+              "name": "ElementType<any, keyof IntrinsicElements>",
+              "declared": "C"
             },
             "description": "The component used for the root node.\nEither a string to use a HTML element or a component.",
             "defaultValue": null,
@@ -248,7 +249,8 @@
               }
             ]
           }
-        }
+        },
+        "typeParams": "C extends React.ElementType"
       },
       "argTypes": {
         "component": {

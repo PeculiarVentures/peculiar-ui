@@ -689,7 +689,20 @@
               }
             ]
           }
-        }
+        },
+        "hiddenProps": [
+          {
+            "fileName": "../../node_modules/@types/react/index.d.ts",
+            "types": [
+              "DOMAttributes",
+              "AriaAttributes",
+              "HTMLAttributes",
+              "Attributes",
+              "PropsWithRef"
+            ],
+            "count": 264
+          }
+        ]
       },
       "argTypes": {
         "children": {
