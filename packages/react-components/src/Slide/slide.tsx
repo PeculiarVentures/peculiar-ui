@@ -5,6 +5,7 @@ import { Transition } from 'react-transition-group';
 import type { TBaseTransitionProps } from '../Fade/fade';
 import { useMergedRef } from '../hooks';
 import { getElementRef } from '../utils/get_element_ref';
+import { reflow } from '../utils/reflow';
 
 interface IBaseProps {
   /**
@@ -60,9 +61,7 @@ export const Slide = React.forwardRef<any, TSlideProps>((props, ref) => {
 
   const handleEnter = (isAppearing: boolean) => {
     if (nodeRef.current) {
-      // reading a dimension prop will cause the browser to recalculate,
-      // which will let our animations work
-      void nodeRef.current.offsetHeight;
+      reflow(nodeRef.current);
     }
 
     if (onEnter) {

@@ -6,6 +6,7 @@ import isPropValid from '@emotion/is-prop-valid';
 import styled from '@emotion/styled';
 import { Transition } from 'react-transition-group';
 import type { TBaseTransitionProps } from '../Fade/fade';
+import { reflow } from '../utils/reflow';
 
 /**
  * Types.
@@ -143,9 +144,7 @@ export const Collapse: React.FC<TCollapseProps> = (props) => {
     if (nodeRef.current) {
       nodeRef.current.style[size] = `${getWrapperSize()}px`;
 
-      // reading a dimension prop will cause the browser to recalculate,
-      // which will let our animations work
-      void nodeRef.current.offsetHeight;
+      reflow(nodeRef.current);
     }
 
     if (onExit) {

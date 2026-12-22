@@ -4,6 +4,7 @@ import * as React from 'react';
 import { Transition } from 'react-transition-group';
 import { useMergedRef } from '../hooks';
 import { getElementRef } from '../utils/get_element_ref';
+import { reflow } from '../utils/reflow';
 
 // The props of Transition<HTMLElement> (TransitionProps), taken from the package root:
 // ESM declarations can't import the extensionless react-transition-group/Transition
@@ -72,9 +73,7 @@ export const Fade = React.forwardRef<any, TFadeProps>((props, ref) => {
 
   const handleEnter = (isAppearing: boolean) => {
     if (nodeRef.current) {
-      // reading a dimension prop will cause the browser to recalculate,
-      // which will let our animations work
-      void nodeRef.current.offsetHeight;
+      reflow(nodeRef.current);
     }
 
     if (onEnter) {

@@ -43,18 +43,18 @@
     "@peculiar/color": "^2.0.0",
     "@popperjs/core": "^2.11.8",
     "@types/react-transition-group": "^4.4.12",
-    "csstype": "^3.2.3",
+    "csstype": "^3.2.4",
     "deepmerge": "^4.3.1",
     "flat": "^6.0.1",
-    "focus-trap": "^8.2.4",
+    "focus-trap": "^8.2.6",
     "nanoid": "^5.1.16",
     "react-popper": "^2.3.0",
     "react-transition-group": "^4.4.5"
   },
   "devDependencies": {
     "@storybook-community/storybook-dark-mode": "^8.0.0",
-    "@storybook/addon-docs": "^11.0.5",
-    "@storybook/react-vite": "^11.0.5",
+    "@storybook/addon-docs": "^11.0.7",
+    "@storybook/react-vite": "^11.0.7",
     "storybook": "^11.0.5",
     "vite": "^8.4.4"
   },
