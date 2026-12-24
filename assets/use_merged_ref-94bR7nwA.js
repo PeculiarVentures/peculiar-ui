@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{At as t}from"./iframe-CY2KsKkg.js";var n;function r(){return(r=e((()=>{t(),n=(...e)=>t=>e.forEach(e=>{typeof e==`function`?e(t):e&&typeof e==`object`&&(e.current=t)})})))()}export{n,r as t};

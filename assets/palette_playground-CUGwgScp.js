@@ -1,3 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{J as t,Q as n,Z as r,dt as i,q as a}from"./iframe-CY2KsKkg.js";import{n as o,r as s}from"./palette.docs-BcLQq0ET.js";function c(e){let t={h1:`h1`,...n(),...e.components};return u.jsxs(u.Fragment,{children:[u.jsx(a,{title:`Customization/Palette Playground`}),`
-`,u.jsx(t.h1,{id:`palette-playground`,children:`Palette Playground`}),`
-`,u.jsx(o,{})]})}function l(e={}){let{wrapper:t}={...n(),...e.components};return t?u.jsx(t,{...e,children:u.jsx(c,{...e})}):c(e)}var u;function d(){return(d=e((()=>{u=i(),r(),t(),s()})))()}d();export{l as default};

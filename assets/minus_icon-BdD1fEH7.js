@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";import{At as t,dt as n}from"./iframe-CY2KsKkg.js";var r,i;function a(){return(a=e((()=>{t(),r=n(),i=e=>r.jsx(`svg`,{...e,xmlns:`http://www.w3.org/2000/svg`,fill:`none`,viewBox:`0 0 24 24`,width:`24px`,height:`24px`,children:r.jsx(`path`,{stroke:`currentColor`,strokeWidth:`1.5`,d:`M6 12h12`})})})))()}export{a as n,i as t};
