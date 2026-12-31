@@ -53,10 +53,10 @@
   },
   "devDependencies": {
     "@storybook-community/storybook-dark-mode": "^8.0.0",
-    "@storybook/addon-docs": "^11.0.7",
-    "@storybook/react-vite": "^11.0.7",
+    "@storybook/addon-docs": "^11.1.2",
+    "@storybook/react-vite": "^11.1.2",
     "storybook": "^11.0.5",
-    "vite": "^8.4.5"
+    "vite": "^8.4.6"
   },
   "peerDependencies": {
     "@types/react": "^18.0.0 || ^19.0.0",
