@@ -1,0 +1,9 @@
+import{a,n,r}from"./rolldown-runtime-Dxh6kD9_.js";import{At as t,dt as i}from"./iframe-Cme-EKnJ.js";var e,o;function s(){return(s=n((()=>{e=class{mapping;observer;constructor(){this.mapping=new Map}init(){return this.observer||=new IntersectionObserver(a=>{for(let n of a){let a=this.mapping.get(n.target);a&&a(n.isIntersecting)}}),this.observer}assertObserver(){if(!this.observer)throw Error(`You need to initialize the observer before`)}add(a,n){this.assertObserver(),this.mapping.set(a,n),this.observer.observe(a)}destroy(){this.assertObserver(),this.mapping.clear(),this.observer.disconnect()}remove(a){this.assertObserver(),this.mapping.delete(a),this.observer.unobserve(a)}},o=new e})))()}function c(){let a=l.useRef(null),[n,r]=l.useState(!1);return l.useEffect(()=>()=>{a.current&&o.remove(a.current)},[]),[l.useCallback(n=>{n&&(o.init(),a.current=n,o.add(n,r))},[]),{isIntersecting:n}]}var l;function u(){return(u=n((()=>{l=a(t(),1),s()})))()}var d=r({Demo:()=>h,__namedExportsOrder:()=>g,default:()=>p}),f,p,m,h,g;function _(){return(_=n((()=>{u(),f=i(),p={title:`Hooks/useIntersectionObserver`,component:c},m=a=>{let{title:n}=a,[r,{isIntersecting:t}]=c();return console.log(`Render Section ${n}`,{isIntersecting:t}),f.jsx(`div`,{ref:r,style:{height:`20vh`,display:`flex`,border:`1px dashed #000`,fontSize:`2rem`},children:f.jsx(`div`,{style:{margin:`auto`},children:n})})},h=()=>Array.from({length:5}).map((a,n)=>f.jsx(m,{title:`${n+1}`},`${n+1}`)),g=[`Demo`],h.parameters={...h.parameters,docs:{...h.parameters?.docs,source:{originalSource:`() =>
+  Array.from({
+    length: 5,
+  }).map((_, index) => (
+    <Section
+      key={\`\${index + 1}\`}
+      title={\`\${index + 1}\`}
+    />
+  ))`,...h.parameters?.docs?.source}}}})))()}export{_ as n,d as r,h as t};

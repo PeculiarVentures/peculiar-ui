@@ -1,0 +1,1 @@
+import{t}from"./rolldown-runtime-Dxh6kD9_.js";import{ft as e}from"./iframe-Cme-EKnJ.js";var n=t((t=>{var n=e();t.createRoot=n.createRoot,t.hydrateRoot=n.hydrateRoot}));export{n as t};

@@ -1,0 +1,1 @@
+import{a,n}from"./rolldown-runtime-Dxh6kD9_.js";import{At as t}from"./iframe-Cme-EKnJ.js";import{n as i,r}from"./use_enhanced_effect-DPKu5U_e.js";function e(a){let n=o.useRef(a);return r(()=>{n.current=a}),o.useCallback((...a)=>(0,n.current)(...a),[])}var o;function s(){return(s=n((()=>{o=a(t(),1),i()})))()}export{e as n,s as t};

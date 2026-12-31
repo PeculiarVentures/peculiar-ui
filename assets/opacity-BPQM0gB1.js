@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-Dxh6kD9_.js";var t,e;function r(){return(r=n((()=>{t={switch:{hover:.18,focus:.23,active:.3}},e={switch:{hover:.35,focus:.45,active:.55}}})))()}export{r as n,t as r,e as t};

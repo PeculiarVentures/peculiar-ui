@@ -1,0 +1,5 @@
+import{a,n,r}from"./rolldown-runtime-Dxh6kD9_.js";import{At as s,dt as i}from"./iframe-Cme-EKnJ.js";import{n as e,r as o,t}from"./use_enhanced_effect-DPKu5U_e.js";function c(a,n){let[r,s]=l.useState(()=>n===void 0?!t&&window.matchMedia(a).matches:n);return o(()=>{let n=window.matchMedia(a),r=()=>{s(n.matches)};return r(),n.addListener(r),()=>{n.removeListener(r)}},[a]),r}var l;function u(){return(u=n((()=>{l=a(s(),1),e()})))()}var d=r({Demo:()=>m,__namedExportsOrder:()=>h,default:()=>p}),f,p,m,h;function g(){return(g=n((()=>{u(),f=i(),p={title:`Hooks/useMediaQuery`,component:c},m=()=>{let a=c(`(min-width: 480px)`);return f.jsxs(`div`,{children:[`Screen is wide: `,a?`Yes`:`No`]})},h=[`Demo`],m.parameters={...m.parameters,docs:{...m.parameters?.docs,source:{originalSource:`() => {
+  const isWide = useMediaQuery('(min-width: 480px)');
+
+  return <div>Screen is wide: {isWide ? 'Yes' : 'No'}</div>;
+}`,...m.parameters?.docs?.source}}}})))()}export{g as n,d as r,m as t};

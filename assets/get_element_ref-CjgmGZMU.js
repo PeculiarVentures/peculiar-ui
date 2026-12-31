@@ -1,0 +1,1 @@
+import{a,n}from"./rolldown-runtime-Dxh6kD9_.js";import{At as t}from"./iframe-Cme-EKnJ.js";function r(a){return Number.parseInt(i.version,10)>=19?a.props.ref:a.ref}var i;function e(){return(e=n((()=>{i=a(t(),1)})))()}export{e as n,r as t};
